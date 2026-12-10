@@ -1,8 +1,7 @@
 ---
-title: "James 1 WEB | Read the Bible Online"
+title: "James 1"
 linkTitle: "1"
-description: >
-  Read James 1 Online | James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings...
+description: "James 1 (WEB): James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings..."
 weight: 1
 ---
 
