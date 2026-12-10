@@ -1,8 +1,7 @@
 ---
-title: "Joshua 23 WEB | Read the Bible Online"
+title: "Joshua 23"
 linkTitle: "23"
-description: >
-  Read Joshua 23 Online | After many days, when Yahweh had given rest to Israel from their enemies all around, and Joshua was old and well advanced in years...
+description: "Joshua 23 (WEB): After many days, when Yahweh had given rest to Israel from their enemies all around, and Joshua was old and well advanced in years..."
 weight: 23
 ---
 

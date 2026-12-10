@@ -1,8 +1,7 @@
 ---
-title: "Joshua 3 WEB | Read the Bible Online"
+title: "Joshua 3"
 linkTitle: "3"
-description: >
-  Read Joshua 3 Online | Joshua got up early in the morning; and they moved from Shittim and came to the Jordan, he and all the children of Israel. They camped there before they crossed over...
+description: "Joshua 3 (WEB): Joshua got up early in the morning; and they moved from Shittim and came to the Jordan, he and all the children of Israel. They camped there before they crossed over..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Joshua 1 WEB | Read the Bible Online"
+title: "Joshua 1"
 linkTitle: "1"
-description: >
-  Read Joshua 1 Online | Now after the death of Moses the servant of Yahweh, Yahweh spoke to Joshua the son of Nun, Moses’ servant, saying...
+description: "Joshua 1 (WEB): Now after the death of Moses the servant of Yahweh, Yahweh spoke to Joshua the son of Nun, Moses’ servant, saying..."
 weight: 1
 ---
 

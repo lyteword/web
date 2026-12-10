@@ -1,8 +1,7 @@
 ---
-title: "Joshua 17 WEB | Read the Bible Online"
+title: "Joshua 17"
 linkTitle: "17"
-description: >
-  Read Joshua 17 Online | This was the lot for the tribe of Manasseh, for he was the firstborn of Joseph. As for Machir the firstborn of Manasseh, the father of Gilead, because he was a man of war, therefore he had Gilead and Bashan...
+description: "Joshua 17 (WEB): This was the lot for the tribe of Manasseh, for he was the firstborn of Joseph. As for Machir the firstborn of Manasseh, the father of Gilead, because he was a man of war, therefore he had Gilead and Bashan..."
 weight: 17
 ---
 
