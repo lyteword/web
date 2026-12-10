@@ -1,8 +1,7 @@
 ---
-title: "Nahum 3 WEB | Read the Bible Online"
+title: "Nahum 3"
 linkTitle: "3"
-description: >
-  Read Nahum 3 Online | Woe to the bloody city! It is all full of lies and robbery—no end to the prey...
+description: "Nahum 3 (WEB): Woe to the bloody city! It is all full of lies and robbery—no end to the prey..."
 weight: 3
 ---
 
