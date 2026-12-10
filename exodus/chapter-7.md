@@ -1,8 +1,7 @@
 ---
-title: "Exodus 7 WEB | Read the Bible Online"
+title: "Exodus 7"
 linkTitle: "7"
-description: >
-  Read Exodus 7 Online | Yahweh said to Moses, “Behold, I have made you as God to Pharaoh; and Aaron your brother shall be your prophet...
+description: "Exodus 7 (WEB): Yahweh said to Moses, “Behold, I have made you as God to Pharaoh; and Aaron your brother shall be your prophet..."
 weight: 7
 ---
 

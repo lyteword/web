@@ -1,8 +1,7 @@
 ---
-title: "Exodus 24 WEB | Read the Bible Online"
+title: "Exodus 24"
 linkTitle: "24"
-description: >
-  Read Exodus 24 Online | He said to Moses, “Come up to Yahweh, you, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship from a distance...
+description: "Exodus 24 (WEB): He said to Moses, “Come up to Yahweh, you, and Aaron, Nadab, and Abihu, and seventy of the elders of Israel; and worship from a distance..."
 weight: 24
 ---
 

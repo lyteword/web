@@ -1,8 +1,7 @@
 ---
-title: "Exodus 12 WEB | Read the Bible Online"
+title: "Exodus 12"
 linkTitle: "12"
-description: >
-  Read Exodus 12 Online | Yahweh spoke to Moses and Aaron in the land of Egypt, saying...
+description: "Exodus 12 (WEB): Yahweh spoke to Moses and Aaron in the land of Egypt, saying..."
 weight: 12
 ---
 

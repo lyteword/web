@@ -1,8 +1,7 @@
 ---
-title: "Exodus 25 WEB | Read the Bible Online"
+title: "Exodus 25"
 linkTitle: "25"
-description: >
-  Read Exodus 25 Online | Yahweh spoke to Moses, saying...
+description: "Exodus 25 (WEB): Yahweh spoke to Moses, saying..."
 weight: 25
 ---
 

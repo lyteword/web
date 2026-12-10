@@ -1,8 +1,7 @@
 ---
-title: "Exodus 36 WEB | Read the Bible Online"
+title: "Exodus 36"
 linkTitle: "36"
-description: >
-  Read Exodus 36 Online | “Bezalel and Oholiab shall work with every wise-hearted man, in whom Yahweh has put wisdom and understanding to know how to do all the work for the service of the sanctuary, according to all that Yahweh has commanded....
+description: "Exodus 36 (WEB): “Bezalel and Oholiab shall work with every wise-hearted man, in whom Yahweh has put wisdom and understanding to know how to do all the work for the service of the sanctuary, according to all that Yahweh has commanded...."
 weight: 36
 ---
 

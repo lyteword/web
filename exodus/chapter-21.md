@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 WEB | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | “Now these are the ordinances which you shall set before them...
+description: "Exodus 21 (WEB): “Now these are the ordinances which you shall set before them..."
 weight: 21
 ---
 
