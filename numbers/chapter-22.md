@@ -1,8 +1,7 @@
 ---
-title: "Numbers 22 WEB | Read the Bible Online"
+title: "Numbers 22"
 linkTitle: "22"
-description: >
-  Read Numbers 22 Online | The children of Israel traveled, and encamped in the plains of Moab beyond the Jordan at Jericho...
+description: "Numbers 22 (WEB): The children of Israel traveled, and encamped in the plains of Moab beyond the Jordan at Jericho..."
 weight: 22
 ---
 

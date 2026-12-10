@@ -1,8 +1,7 @@
 ---
-title: "Numbers 1 WEB | Read the Bible Online"
+title: "Numbers 1"
 linkTitle: "1"
-description: >
-  Read Numbers 1 Online | Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying...
+description: "Numbers 1 (WEB): Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying..."
 weight: 1
 ---
 

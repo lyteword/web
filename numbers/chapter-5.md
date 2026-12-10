@@ -1,8 +1,7 @@
 ---
-title: "Numbers 5 WEB | Read the Bible Online"
+title: "Numbers 5"
 linkTitle: "5"
-description: >
-  Read Numbers 5 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 5 (WEB): Yahweh spoke to Moses, saying..."
 weight: 5
 ---
 

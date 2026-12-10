@@ -1,8 +1,7 @@
 ---
-title: "Numbers 7 WEB | Read the Bible Online"
+title: "Numbers 7"
 linkTitle: "7"
-description: >
-  Read Numbers 7 Online | On the day that Moses had finished setting up the tabernacle, and had anointed it and sanctified it with all its furniture, and the altar with all its vessels, and had anointed and sanctified them...
+description: "Numbers 7 (WEB): On the day that Moses had finished setting up the tabernacle, and had anointed it and sanctified it with all its furniture, and the altar with all its vessels, and had anointed and sanctified them..."
 weight: 7
 ---
 

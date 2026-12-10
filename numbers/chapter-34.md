@@ -1,8 +1,7 @@
 ---
-title: "Numbers 34 WEB | Read the Bible Online"
+title: "Numbers 34"
 linkTitle: "34"
-description: >
-  Read Numbers 34 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 34 (WEB): Yahweh spoke to Moses, saying..."
 weight: 34
 ---
 

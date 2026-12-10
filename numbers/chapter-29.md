@@ -1,8 +1,7 @@
 ---
-title: "Numbers 29 WEB | Read the Bible Online"
+title: "Numbers 29"
 linkTitle: "29"
-description: >
-  Read Numbers 29 Online | “‘In the seventh month, on the first day of the month, you shall have a holy convocation; you shall do no regular work. It is a day of blowing of trumpets to you...
+description: "Numbers 29 (WEB): “‘In the seventh month, on the first day of the month, you shall have a holy convocation; you shall do no regular work. It is a day of blowing of trumpets to you..."
 weight: 29
 ---
 

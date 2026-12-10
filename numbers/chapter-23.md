@@ -1,8 +1,7 @@
 ---
-title: "Numbers 23 WEB | Read the Bible Online"
+title: "Numbers 23"
 linkTitle: "23"
-description: >
-  Read Numbers 23 Online | Balaam said to Balak, “Build here seven altars for me, and prepare here seven bulls and seven rams for me....
+description: "Numbers 23 (WEB): Balaam said to Balak, “Build here seven altars for me, and prepare here seven bulls and seven rams for me...."
 weight: 23
 ---
 

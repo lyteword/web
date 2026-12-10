@@ -1,8 +1,7 @@
 ---
-title: "Numbers 3 WEB | Read the Bible Online"
+title: "Numbers 3"
 linkTitle: "3"
-description: >
-  Read Numbers 3 Online | Now this is the history of the generations of Aaron and Moses in the day that Yahweh spoke with Moses in Mount Sinai...
+description: "Numbers 3 (WEB): Now this is the history of the generations of Aaron and Moses in the day that Yahweh spoke with Moses in Mount Sinai..."
 weight: 3
 ---
 

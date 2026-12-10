@@ -1,8 +1,7 @@
 ---
-title: "Numbers 28 WEB | Read the Bible Online"
+title: "Numbers 28"
 linkTitle: "28"
-description: >
-  Read Numbers 28 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 28 (WEB): Yahweh spoke to Moses, saying..."
 weight: 28
 ---
 
