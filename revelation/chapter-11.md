@@ -1,8 +1,7 @@
 ---
-title: "Revelation 11 WEB | Read the Bible Online"
+title: "Revelation 11"
 linkTitle: "11"
-description: >
-  Read Revelation 11 Online | A reed like a rod was given to me. Someone said, “Rise and measure God’s temple, and the altar, and those who worship in it...
+description: "Revelation 11 (WEB): A reed like a rod was given to me. Someone said, “Rise and measure God’s temple, and the altar, and those who worship in it..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Revelation 22 WEB | Read the Bible Online"
+title: "Revelation 22"
 linkTitle: "22"
-description: >
-  Read Revelation 22 Online | He showed me a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb...
+description: "Revelation 22 (WEB): He showed me a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb..."
 weight: 22
 ---
 

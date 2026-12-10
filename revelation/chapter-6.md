@@ -1,8 +1,7 @@
 ---
-title: "Revelation 6 WEB | Read the Bible Online"
+title: "Revelation 6"
 linkTitle: "6"
-description: >
-  Read Revelation 6 Online | I saw that the Lamb opened one of the seven seals, and I heard one of the four living creatures saying, as with a voice of thunder, “Come and see!...
+description: "Revelation 6 (WEB): I saw that the Lamb opened one of the seven seals, and I heard one of the four living creatures saying, as with a voice of thunder, “Come and see!..."
 weight: 6
 ---
 

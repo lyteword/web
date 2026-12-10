@@ -1,8 +1,7 @@
 ---
-title: "Revelation 12 WEB | Read the Bible Online"
+title: "Revelation 12"
 linkTitle: "12"
-description: >
-  Read Revelation 12 Online | A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars...
+description: "Revelation 12 (WEB): A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars..."
 weight: 12
 ---
 

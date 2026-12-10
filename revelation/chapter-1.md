@@ -1,8 +1,7 @@
 ---
-title: "Revelation 1 WEB | Read the Bible Online"
+title: "Revelation 1"
 linkTitle: "1"
-description: >
-  Read Revelation 1 Online | This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John...
+description: "Revelation 1 (WEB): This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John..."
 weight: 1
 ---
 

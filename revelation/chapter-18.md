@@ -1,8 +1,7 @@
 ---
-title: "Revelation 18 WEB | Read the Bible Online"
+title: "Revelation 18"
 linkTitle: "18"
-description: >
-  Read Revelation 18 Online | After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory...
+description: "Revelation 18 (WEB): After these things, I saw another angel coming down out of the sky, having great authority. The earth was illuminated with his glory..."
 weight: 18
 ---
 

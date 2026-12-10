@@ -1,8 +1,7 @@
 ---
-title: "Revelation 5 WEB | Read the Bible Online"
+title: "Revelation 5"
 linkTitle: "5"
-description: >
-  Read Revelation 5 Online | I saw, in the right hand of him who sat on the throne, a book written inside and outside, sealed shut with seven seals...
+description: "Revelation 5 (WEB): I saw, in the right hand of him who sat on the throne, a book written inside and outside, sealed shut with seven seals..."
 weight: 5
 ---
 

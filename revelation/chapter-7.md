@@ -1,8 +1,7 @@
 ---
-title: "Revelation 7 WEB | Read the Bible Online"
+title: "Revelation 7"
 linkTitle: "7"
-description: >
-  Read Revelation 7 Online | After this, I saw four angels standing at the four corners of the earth, holding the four winds of the earth, so that no wind would blow on the earth, or on the sea, or on any tree...
+description: "Revelation 7 (WEB): After this, I saw four angels standing at the four corners of the earth, holding the four winds of the earth, so that no wind would blow on the earth, or on the sea, or on any tree..."
 weight: 7
 ---
 
