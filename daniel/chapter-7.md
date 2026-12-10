@@ -1,8 +1,7 @@
 ---
-title: "Daniel 7 WEB | Read the Bible Online"
+title: "Daniel 7"
 linkTitle: "7"
-description: >
-  Read Daniel 7 Online | In the first year of Belshazzar king of Babylon, Daniel had a dream and visions of his head while on his bed. Then he wrote the dream and told the sum of the matters...
+description: "Daniel 7 (WEB): In the first year of Belshazzar king of Babylon, Daniel had a dream and visions of his head while on his bed. Then he wrote the dream and told the sum of the matters..."
 weight: 7
 ---
 

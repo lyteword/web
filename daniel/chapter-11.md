@@ -1,8 +1,7 @@
 ---
-title: "Daniel 11 WEB | Read the Bible Online"
+title: "Daniel 11"
 linkTitle: "11"
-description: >
-  Read Daniel 11 Online | “As for me, in the first year of Darius the Mede, I stood up to confirm and strengthen him...
+description: "Daniel 11 (WEB): “As for me, in the first year of Darius the Mede, I stood up to confirm and strengthen him..."
 weight: 11
 ---
 
