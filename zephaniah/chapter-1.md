@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 1 WEB | Read the Bible Online"
+title: "Zephaniah 1"
 linkTitle: "1"
-description: >
-  Read Zephaniah 1 Online | Yahweh’s word which came to Zephaniah, the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah...
+description: "Zephaniah 1 (WEB): Yahweh’s word which came to Zephaniah, the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah..."
 weight: 1
 ---
 
