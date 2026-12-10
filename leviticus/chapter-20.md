@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 WEB | Read the Bible Online"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Read Leviticus 20 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 20 (WEB): Yahweh spoke to Moses, saying..."
 weight: 20
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 17 WEB | Read the Bible Online"
+title: "Leviticus 17"
 linkTitle: "17"
-description: >
-  Read Leviticus 17 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 17 (WEB): Yahweh spoke to Moses, saying..."
 weight: 17
 ---
 

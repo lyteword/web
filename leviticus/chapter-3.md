@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 3 WEB | Read the Bible Online"
+title: "Leviticus 3"
 linkTitle: "3"
-description: >
-  Read Leviticus 3 Online | “‘If his offering is a sacrifice of peace offerings, if he offers it from the herd, whether male or female, he shall offer it without defect before Yahweh...
+description: "Leviticus 3 (WEB): “‘If his offering is a sacrifice of peace offerings, if he offers it from the herd, whether male or female, he shall offer it without defect before Yahweh..."
 weight: 3
 ---
 

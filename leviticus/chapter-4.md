@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 4 WEB | Read the Bible Online"
+title: "Leviticus 4"
 linkTitle: "4"
-description: >
-  Read Leviticus 4 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 4 (WEB): Yahweh spoke to Moses, saying..."
 weight: 4
 ---
 

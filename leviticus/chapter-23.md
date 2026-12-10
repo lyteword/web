@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 23 WEB | Read the Bible Online"
+title: "Leviticus 23"
 linkTitle: "23"
-description: >
-  Read Leviticus 23 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 23 (WEB): Yahweh spoke to Moses, saying..."
 weight: 23
 ---
 

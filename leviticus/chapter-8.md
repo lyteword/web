@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 8 WEB | Read the Bible Online"
+title: "Leviticus 8"
 linkTitle: "8"
-description: >
-  Read Leviticus 8 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 8 (WEB): Yahweh spoke to Moses, saying..."
 weight: 8
 ---
 

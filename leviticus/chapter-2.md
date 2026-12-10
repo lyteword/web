@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 2 WEB | Read the Bible Online"
+title: "Leviticus 2"
 linkTitle: "2"
-description: >
-  Read Leviticus 2 Online | “‘When anyone offers an offering of a meal offering to Yahweh, his offering shall be of fine flour. He shall pour oil on it, and put frankincense on it...
+description: "Leviticus 2 (WEB): “‘When anyone offers an offering of a meal offering to Yahweh, his offering shall be of fine flour. He shall pour oil on it, and put frankincense on it..."
 weight: 2
 ---
 

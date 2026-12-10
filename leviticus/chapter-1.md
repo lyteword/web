@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 1 WEB | Read the Bible Online"
+title: "Leviticus 1"
 linkTitle: "1"
-description: >
-  Read Leviticus 1 Online | Yahweh called to Moses, and spoke to him from the Tent of Meeting, saying...
+description: "Leviticus 1 (WEB): Yahweh called to Moses, and spoke to him from the Tent of Meeting, saying..."
 weight: 1
 ---
 
