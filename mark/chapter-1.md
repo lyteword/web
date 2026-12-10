@@ -1,8 +1,7 @@
 ---
-title: "Mark 1 WEB | Read the Bible Online"
+title: "Mark 1"
 linkTitle: "1"
-description: >
-  Read Mark 1 Online | The beginning of the Good News of Jesus Christ, the Son of God...
+description: "Mark 1 (WEB): The beginning of the Good News of Jesus Christ, the Son of God..."
 weight: 1
 ---
 

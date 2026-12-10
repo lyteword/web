@@ -1,8 +1,7 @@
 ---
-title: "Mark 11 WEB | Read the Bible Online"
+title: "Mark 11"
 linkTitle: "11"
-description: >
-  Read Mark 11 Online | When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples...
+description: "Mark 11 (WEB): When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples..."
 weight: 11
 ---
 
