@@ -1,8 +1,7 @@
 ---
-title: "Ezra 1 WEB | Read the Bible Online"
+title: "Ezra 1"
 linkTitle: "1"
-description: >
-  Read Ezra 1 Online | Now in the first year of Cyrus king of Persia, that Yahweh’s word by Jeremiah’s mouth might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying...
+description: "Ezra 1 (WEB): Now in the first year of Cyrus king of Persia, that Yahweh’s word by Jeremiah’s mouth might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying..."
 weight: 1
 ---
 
