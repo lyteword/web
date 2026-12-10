@@ -1,8 +1,7 @@
 ---
-title: "Matthew 26 WEB | Read the Bible Online"
+title: "Matthew 26"
 linkTitle: "26"
-description: >
-  Read Matthew 26 Online | When Jesus had finished all these words, he said to his disciples...
+description: "Matthew 26 (WEB): When Jesus had finished all these words, he said to his disciples..."
 weight: 26
 ---
 

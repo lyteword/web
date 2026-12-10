@@ -1,8 +1,7 @@
 ---
-title: "Matthew 6 WEB | Read the Bible Online"
+title: "Matthew 6"
 linkTitle: "6"
-description: >
-  Read Matthew 6 Online | “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven...
+description: "Matthew 6 (WEB): “Be careful that you don’t do your charitable giving before men, to be seen by them, or else you have no reward from your Father who is in heaven..."
 weight: 6
 ---
 

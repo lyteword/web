@@ -1,8 +1,7 @@
 ---
-title: "Matthew 8 WEB | Read the Bible Online"
+title: "Matthew 8"
 linkTitle: "8"
-description: >
-  Read Matthew 8 Online | When he came down from the mountain, great multitudes followed him...
+description: "Matthew 8 (WEB): When he came down from the mountain, great multitudes followed him..."
 weight: 8
 ---
 

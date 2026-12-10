@@ -1,8 +1,7 @@
 ---
-title: "Matthew 21 WEB | Read the Bible Online"
+title: "Matthew 21"
 linkTitle: "21"
-description: >
-  Read Matthew 21 Online | When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples...
+description: "Matthew 21 (WEB): When they came near to Jerusalem and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples..."
 weight: 21
 ---
 

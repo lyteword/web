@@ -1,8 +1,7 @@
 ---
-title: "Matthew 18 WEB | Read the Bible Online"
+title: "Matthew 18"
 linkTitle: "18"
-description: >
-  Read Matthew 18 Online | In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?...
+description: "Matthew 18 (WEB): In that hour the disciples came to Jesus, saying, “Who then is greatest in the Kingdom of Heaven?..."
 weight: 18
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 15 WEB | Read the Bible Online"
+title: "Matthew 15"
 linkTitle: "15"
-description: >
-  Read Matthew 15 Online | Then Pharisees and scribes came to Jesus from Jerusalem, saying...
+description: "Matthew 15 (WEB): Then Pharisees and scribes came to Jesus from Jerusalem, saying..."
 weight: 15
 ---
 

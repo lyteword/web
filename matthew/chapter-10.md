@@ -1,8 +1,7 @@
 ---
-title: "Matthew 10 WEB | Read the Bible Online"
+title: "Matthew 10"
 linkTitle: "10"
-description: >
-  Read Matthew 10 Online | He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness...
+description: "Matthew 10 (WEB): He called to himself his twelve disciples, and gave them authority over unclean spirits, to cast them out, and to heal every disease and every sickness..."
 weight: 10
 ---
 

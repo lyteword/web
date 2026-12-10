@@ -1,8 +1,7 @@
 ---
-title: "Matthew 7 WEB | Read the Bible Online"
+title: "Matthew 7"
 linkTitle: "7"
-description: >
-  Read Matthew 7 Online | “Don’t judge, so that you won’t be judged...
+description: "Matthew 7 (WEB): “Don’t judge, so that you won’t be judged..."
 weight: 7
 ---
 

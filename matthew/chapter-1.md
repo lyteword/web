@@ -1,8 +1,7 @@
 ---
-title: "Matthew 1 WEB | Read the Bible Online"
+title: "Matthew 1"
 linkTitle: "1"
-description: >
-  Read Matthew 1 Online | The book of the genealogy of Jesus Christ, the son of David, the son of Abraham...
+description: "Matthew 1 (WEB): The book of the genealogy of Jesus Christ, the son of David, the son of Abraham..."
 weight: 1
 ---
 

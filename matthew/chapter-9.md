@@ -1,8 +1,7 @@
 ---
-title: "Matthew 9 WEB | Read the Bible Online"
+title: "Matthew 9"
 linkTitle: "9"
-description: >
-  Read Matthew 9 Online | He entered into a boat and crossed over, and came into his own city...
+description: "Matthew 9 (WEB): He entered into a boat and crossed over, and came into his own city..."
 weight: 9
 ---
 
