@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 14 WEB | Read the Bible Online"
+title: "1 Chronicles 14"
 linkTitle: "14"
-description: >
-  Read 1 Chronicles 14 Online | Hiram king of Tyre sent messengers to David with cedar trees, masons, and carpenters, to build him a house...
+description: "1 Chronicles 14 (WEB): Hiram king of Tyre sent messengers to David with cedar trees, masons, and carpenters, to build him a house..."
 weight: 14
 ---
 

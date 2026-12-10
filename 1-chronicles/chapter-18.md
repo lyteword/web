@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 18 WEB | Read the Bible Online"
+title: "1 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 1 Chronicles 18 Online | After this, David defeated the Philistines and subdued them, and took Gath and its towns out of the hand of the Philistines...
+description: "1 Chronicles 18 (WEB): After this, David defeated the Philistines and subdued them, and took Gath and its towns out of the hand of the Philistines..."
 weight: 18
 ---
 

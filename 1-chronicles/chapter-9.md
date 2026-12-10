@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 9 WEB | Read the Bible Online"
+title: "1 Chronicles 9"
 linkTitle: "9"
-description: >
-  Read 1 Chronicles 9 Online | So all Israel were listed by genealogies; and behold, they are written in the book of the kings of Israel. Judah was carried away captive to Babylon for their disobedience...
+description: "1 Chronicles 9 (WEB): So all Israel were listed by genealogies; and behold, they are written in the book of the kings of Israel. Judah was carried away captive to Babylon for their disobedience..."
 weight: 9
 ---
 

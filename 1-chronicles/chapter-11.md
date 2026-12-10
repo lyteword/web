@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 11 WEB | Read the Bible Online"
+title: "1 Chronicles 11"
 linkTitle: "11"
-description: >
-  Read 1 Chronicles 11 Online | Then all Israel gathered themselves to David to Hebron, saying, “Behold, we are your bone and your flesh...
+description: "1 Chronicles 11 (WEB): Then all Israel gathered themselves to David to Hebron, saying, “Behold, we are your bone and your flesh..."
 weight: 11
 ---
 

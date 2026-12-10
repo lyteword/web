@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 12 WEB | Read the Bible Online"
+title: "1 Chronicles 12"
 linkTitle: "12"
-description: >
-  Read 1 Chronicles 12 Online | Now these are those who came to David to Ziklag while he was a fugitive from Saul the son of Kish. They were among the mighty men, his helpers in war...
+description: "1 Chronicles 12 (WEB): Now these are those who came to David to Ziklag while he was a fugitive from Saul the son of Kish. They were among the mighty men, his helpers in war..."
 weight: 12
 ---
 
