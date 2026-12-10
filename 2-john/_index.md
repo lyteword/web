@@ -1,14 +1,8 @@
 ---
-title: "2 John WEB | Read the Bible Online"
+title: "2 John"
 linkTitle: "2 John"
+description: "Read 2 John in the World English Bible (WEB)."
+group: "New Testament"
 weight: 63
-description: >
-  Read 2 John from the World English Bible (WEB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# 2 John
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}
