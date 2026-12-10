@@ -1,8 +1,7 @@
 ---
-title: "Haggai 2 WEB | Read the Bible Online"
+title: "Haggai 2"
 linkTitle: "2"
-description: >
-  Read Haggai 2 Online | In the seventh month, in the twenty-first day of the month, Yahweh’s word came by Haggai the prophet, saying...
+description: "Haggai 2 (WEB): In the seventh month, in the twenty-first day of the month, Yahweh’s word came by Haggai the prophet, saying..."
 weight: 2
 ---
 
