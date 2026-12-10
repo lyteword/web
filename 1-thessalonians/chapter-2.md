@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 2 WEB | Read the Bible Online"
+title: "1 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 1 Thessalonians 2 Online | For you yourselves know, brothers, our visit to you wasn’t in vain...
+description: "1 Thessalonians 2 (WEB): For you yourselves know, brothers, our visit to you wasn’t in vain..."
 weight: 2
 ---
 
