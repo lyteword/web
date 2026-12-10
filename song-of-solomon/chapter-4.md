@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 4 WEB | Read the Bible Online"
+title: "Song of Solomon 4"
 linkTitle: "4"
-description: >
-  Read Song Of Solomon 4 Online | Behold, you are beautiful, my love. Behold, you are beautiful. Your eyes are like doves behind your veil. Your hair is as a flock of goats, that descend from Mount Gilead...
+description: "Song of Solomon 4 (WEB): Behold, you are beautiful, my love. Behold, you are beautiful. Your eyes are like doves behind your veil. Your hair is as a flock of goats, that descend from Mount Gilead..."
 weight: 4
 ---
 

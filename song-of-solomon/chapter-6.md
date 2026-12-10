@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 6 WEB | Read the Bible Online"
+title: "Song of Solomon 6"
 linkTitle: "6"
-description: >
-  Read Song Of Solomon 6 Online | Where has your beloved gone, you fairest among women? Where has your beloved turned, that we may seek him with you...
+description: "Song of Solomon 6 (WEB): Where has your beloved gone, you fairest among women? Where has your beloved turned, that we may seek him with you..."
 weight: 6
 ---
 
