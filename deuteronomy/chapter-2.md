@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 2 WEB | Read the Bible Online"
+title: "Deuteronomy 2"
 linkTitle: "2"
-description: >
-  Read Deuteronomy 2 Online | Then we turned, and took our journey into the wilderness by the way to the Red Sea, as Yahweh spoke to me; and we encircled Mount Seir many days...
+description: "Deuteronomy 2 (WEB): Then we turned, and took our journey into the wilderness by the way to the Red Sea, as Yahweh spoke to me; and we encircled Mount Seir many days..."
 weight: 2
 ---
 

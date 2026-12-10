@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 15 WEB | Read the Bible Online"
+title: "Deuteronomy 15"
 linkTitle: "15"
-description: >
-  Read Deuteronomy 15 Online | At the end of every seven years, you shall cancel debts...
+description: "Deuteronomy 15 (WEB): At the end of every seven years, you shall cancel debts..."
 weight: 15
 ---
 

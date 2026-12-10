@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 22 WEB | Read the Bible Online"
+title: "Deuteronomy 22"
 linkTitle: "22"
-description: >
-  Read Deuteronomy 22 Online | You shall not see your brother’s ox or his sheep go astray and hide yourself from them. You shall surely bring them again to your brother...
+description: "Deuteronomy 22 (WEB): You shall not see your brother’s ox or his sheep go astray and hide yourself from them. You shall surely bring them again to your brother..."
 weight: 22
 ---
 

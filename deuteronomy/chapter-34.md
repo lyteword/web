@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 34 WEB | Read the Bible Online"
+title: "Deuteronomy 34"
 linkTitle: "34"
-description: >
-  Read Deuteronomy 34 Online | Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is opposite Jericho. Yahweh showed him all the land of Gilead to Dan...
+description: "Deuteronomy 34 (WEB): Moses went up from the plains of Moab to Mount Nebo, to the top of Pisgah, that is opposite Jericho. Yahweh showed him all the land of Gilead to Dan..."
 weight: 34
 ---
 

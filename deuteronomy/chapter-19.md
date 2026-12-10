@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 19 WEB | Read the Bible Online"
+title: "Deuteronomy 19"
 linkTitle: "19"
-description: >
-  Read Deuteronomy 19 Online | When Yahweh your God cuts off the nations whose land Yahweh your God gives you, and you succeed them and dwell in their cities and in their houses...
+description: "Deuteronomy 19 (WEB): When Yahweh your God cuts off the nations whose land Yahweh your God gives you, and you succeed them and dwell in their cities and in their houses..."
 weight: 19
 ---
 
