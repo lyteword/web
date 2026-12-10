@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 10 WEB | Read the Bible Online"
+title: "Isaiah 10"
 linkTitle: "10"
-description: >
-  Read Isaiah 10 Online | Woe to those who decree unrighteous decrees, and to the writers who write oppressive decrees...
+description: "Isaiah 10 (WEB): Woe to those who decree unrighteous decrees, and to the writers who write oppressive decrees..."
 weight: 10
 ---
 

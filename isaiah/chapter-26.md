@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 26 WEB | Read the Bible Online"
+title: "Isaiah 26"
 linkTitle: "26"
-description: >
-  Read Isaiah 26 Online | In that day, this song will be sung in the land of Judah: “We have a strong city. God appoints salvation for walls and bulwarks...
+description: "Isaiah 26 (WEB): In that day, this song will be sung in the land of Judah: “We have a strong city. God appoints salvation for walls and bulwarks..."
 weight: 26
 ---
 

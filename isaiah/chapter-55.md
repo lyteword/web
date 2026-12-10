@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 55 WEB | Read the Bible Online"
+title: "Isaiah 55"
 linkTitle: "55"
-description: >
-  Read Isaiah 55 Online | “Hey! Come, everyone who thirsts, to the waters! Come, he who has no money, buy, and eat! Yes, come, buy wine and milk without money and without price...
+description: "Isaiah 55 (WEB): “Hey! Come, everyone who thirsts, to the waters! Come, he who has no money, buy, and eat! Yes, come, buy wine and milk without money and without price..."
 weight: 55
 ---
 

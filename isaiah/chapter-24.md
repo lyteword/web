@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 24 WEB | Read the Bible Online"
+title: "Isaiah 24"
 linkTitle: "24"
-description: >
-  Read Isaiah 24 Online | Behold, Yahweh makes the earth empty, makes it waste, turns it upside down, and scatters its inhabitants...
+description: "Isaiah 24 (WEB): Behold, Yahweh makes the earth empty, makes it waste, turns it upside down, and scatters its inhabitants..."
 weight: 24
 ---
 

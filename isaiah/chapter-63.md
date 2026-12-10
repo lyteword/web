@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 63 WEB | Read the Bible Online"
+title: "Isaiah 63"
 linkTitle: "63"
-description: >
-  Read Isaiah 63 Online | Who is this who comes from Edom, with dyed garments from Bozrah? Who is this who is glorious in his clothing, marching in the greatness of his strength? “It is I who speak in righteousness, mighty to save....
+description: "Isaiah 63 (WEB): Who is this who comes from Edom, with dyed garments from Bozrah? Who is this who is glorious in his clothing, marching in the greatness of his strength? “It is I who speak in righteousness, mighty to save...."
 weight: 63
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 53 WEB | Read the Bible Online"
+title: "Isaiah 53"
 linkTitle: "53"
-description: >
-  Read Isaiah 53 Online | Who has believed our message? To whom has Yahweh’s arm been revealed...
+description: "Isaiah 53 (WEB): Who has believed our message? To whom has Yahweh’s arm been revealed..."
 weight: 53
 ---
 

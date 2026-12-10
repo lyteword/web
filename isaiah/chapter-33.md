@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 33 WEB | Read the Bible Online"
+title: "Isaiah 33"
 linkTitle: "33"
-description: >
-  Read Isaiah 33 Online | Woe to you who destroy, but you weren’t destroyed, and who betray, but nobody betrayed you! When you have finished destroying, you will be destroyed; and when you have finished betrayal, you will be betrayed...
+description: "Isaiah 33 (WEB): Woe to you who destroy, but you weren’t destroyed, and who betray, but nobody betrayed you! When you have finished destroying, you will be destroyed; and when you have finished betrayal, you will be betrayed..."
 weight: 33
 ---
 

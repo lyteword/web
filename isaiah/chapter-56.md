@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 56 WEB | Read the Bible Online"
+title: "Isaiah 56"
 linkTitle: "56"
-description: >
-  Read Isaiah 56 Online | Yahweh says: “Maintain justice and do what is right, for my salvation is near and my righteousness will soon be revealed...
+description: "Isaiah 56 (WEB): Yahweh says: “Maintain justice and do what is right, for my salvation is near and my righteousness will soon be revealed..."
 weight: 56
 ---
 

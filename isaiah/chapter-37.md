@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 37 WEB | Read the Bible Online"
+title: "Isaiah 37"
 linkTitle: "37"
-description: >
-  Read Isaiah 37 Online | When King Hezekiah heard it, he tore his clothes, covered himself with sackcloth, and went into Yahweh’s house...
+description: "Isaiah 37 (WEB): When King Hezekiah heard it, he tore his clothes, covered himself with sackcloth, and went into Yahweh’s house..."
 weight: 37
 ---
 

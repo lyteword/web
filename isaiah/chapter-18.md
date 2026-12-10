@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 18 WEB | Read the Bible Online"
+title: "Isaiah 18"
 linkTitle: "18"
-description: >
-  Read Isaiah 18 Online | Ah, the land of the rustling of wings, which is beyond the rivers of Ethiopia...
+description: "Isaiah 18 (WEB): Ah, the land of the rustling of wings, which is beyond the rivers of Ethiopia..."
 weight: 18
 ---
 

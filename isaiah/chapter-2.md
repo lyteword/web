@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 2 WEB | Read the Bible Online"
+title: "Isaiah 2"
 linkTitle: "2"
-description: >
-  Read Isaiah 2 Online | This is what Isaiah the son of Amoz saw concerning Judah and Jerusalem...
+description: "Isaiah 2 (WEB): This is what Isaiah the son of Amoz saw concerning Judah and Jerusalem..."
 weight: 2
 ---
 

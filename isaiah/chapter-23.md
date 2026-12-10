@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 23 WEB | Read the Bible Online"
+title: "Isaiah 23"
 linkTitle: "23"
-description: >
-  Read Isaiah 23 Online | The burden of Tyre. Howl, you ships of Tarshish! For it is laid waste, so that there is no house, no entering in. From the land of Kittim it is revealed to them...
+description: "Isaiah 23 (WEB): The burden of Tyre. Howl, you ships of Tarshish! For it is laid waste, so that there is no house, no entering in. From the land of Kittim it is revealed to them..."
 weight: 23
 ---
 
