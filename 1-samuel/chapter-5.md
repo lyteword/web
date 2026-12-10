@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 5 WEB | Read the Bible Online"
+title: "1 Samuel 5"
 linkTitle: "5"
-description: >
-  Read 1 Samuel 5 Online | Now the Philistines had taken God’s ark, and they brought it from Ebenezer to Ashdod...
+description: "1 Samuel 5 (WEB): Now the Philistines had taken God’s ark, and they brought it from Ebenezer to Ashdod..."
 weight: 5
 ---
 

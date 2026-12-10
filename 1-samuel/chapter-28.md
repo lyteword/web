@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 28 WEB | Read the Bible Online"
+title: "1 Samuel 28"
 linkTitle: "28"
-description: >
-  Read 1 Samuel 28 Online | In those days, the Philistines gathered their armies together for warfare, to fight with Israel. Achish said to David, “Know assuredly that you will go out with me in the army, you and your men....
+description: "1 Samuel 28 (WEB): In those days, the Philistines gathered their armies together for warfare, to fight with Israel. Achish said to David, “Know assuredly that you will go out with me in the army, you and your men...."
 weight: 28
 ---
 

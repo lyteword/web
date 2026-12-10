@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 8 WEB | Read the Bible Online"
+title: "1 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 1 Samuel 8 Online | When Samuel was old, he made his sons judges over Israel...
+description: "1 Samuel 8 (WEB): When Samuel was old, he made his sons judges over Israel..."
 weight: 8
 ---
 

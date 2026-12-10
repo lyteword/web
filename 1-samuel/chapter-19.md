@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 19 WEB | Read the Bible Online"
+title: "1 Samuel 19"
 linkTitle: "19"
-description: >
-  Read 1 Samuel 19 Online | Saul spoke to Jonathan his son and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David...
+description: "1 Samuel 19 (WEB): Saul spoke to Jonathan his son and to all his servants, that they should kill David. But Jonathan, Saul’s son, greatly delighted in David..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 31 WEB | Read the Bible Online"
+title: "1 Samuel 31"
 linkTitle: "31"
-description: >
-  Read 1 Samuel 31 Online | Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa...
+description: "1 Samuel 31 (WEB): Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa..."
 weight: 31
 ---
 
