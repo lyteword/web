@@ -1,8 +1,7 @@
 ---
-title: "Judges 20 WEB | Read the Bible Online"
+title: "Judges 20"
 linkTitle: "20"
-description: >
-  Read Judges 20 Online | Then all the children of Israel went out, and the congregation was assembled as one man, from Dan even to Beersheba, with the land of Gilead, to Yahweh at Mizpah...
+description: "Judges 20 (WEB): Then all the children of Israel went out, and the congregation was assembled as one man, from Dan even to Beersheba, with the land of Gilead, to Yahweh at Mizpah..."
 weight: 20
 ---
 

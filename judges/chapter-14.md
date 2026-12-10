@@ -1,8 +1,7 @@
 ---
-title: "Judges 14 WEB | Read the Bible Online"
+title: "Judges 14"
 linkTitle: "14"
-description: >
-  Read Judges 14 Online | Samson went down to Timnah, and saw a woman in Timnah of the daughters of the Philistines...
+description: "Judges 14 (WEB): Samson went down to Timnah, and saw a woman in Timnah of the daughters of the Philistines..."
 weight: 14
 ---
 

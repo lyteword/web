@@ -1,8 +1,7 @@
 ---
-title: "Judges 15 WEB | Read the Bible Online"
+title: "Judges 15"
 linkTitle: "15"
-description: >
-  Read Judges 15 Online | But after a while, in the time of wheat harvest, Samson visited his wife with a young goat. He said, “I will go in to my wife’s room.” But her father wouldn’t allow him to go in...
+description: "Judges 15 (WEB): But after a while, in the time of wheat harvest, Samson visited his wife with a young goat. He said, “I will go in to my wife’s room.” But her father wouldn’t allow him to go in..."
 weight: 15
 ---
 
