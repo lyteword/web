@@ -1,16 +1,8 @@
 ---
-title: "Joel WEB | Read the Bible Online"
+title: "Joel"
 linkTitle: "Joel"
+description: "Read Joel in the World English Bible (WEB)."
+group: "Old Testament"
 weight: 29
-description: >
-  Read Joel from the World English Bible (WEB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Joel
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< /cards >}}

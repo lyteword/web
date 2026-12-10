@@ -1,8 +1,7 @@
 ---
-title: "Joel 2 WEB | Read the Bible Online"
+title: "Joel 2"
 linkTitle: "2"
-description: >
-  Read Joel 2 Online | Blow the trumpet in Zion, and sound an alarm in my holy mountain! Let all the inhabitants of the land tremble, for the day of Yahweh comes, for it is close at hand...
+description: "Joel 2 (WEB): Blow the trumpet in Zion, and sound an alarm in my holy mountain! Let all the inhabitants of the land tremble, for the day of Yahweh comes, for it is close at hand..."
 weight: 2
 ---
 
