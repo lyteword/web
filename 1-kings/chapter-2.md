@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 2 WEB | Read the Bible Online"
+title: "1 Kings 2"
 linkTitle: "2"
-description: >
-  Read 1 Kings 2 Online | Now the days of David came near that he should die; and he commanded Solomon his son, saying...
+description: "1 Kings 2 (WEB): Now the days of David came near that he should die; and he commanded Solomon his son, saying..."
 weight: 2
 ---
 

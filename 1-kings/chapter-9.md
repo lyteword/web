@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 9 WEB | Read the Bible Online"
+title: "1 Kings 9"
 linkTitle: "9"
-description: >
-  Read 1 Kings 9 Online | When Solomon had finished the building of Yahweh’s house, the king’s house, and all Solomon’s desire which he was pleased to do...
+description: "1 Kings 9 (WEB): When Solomon had finished the building of Yahweh’s house, the king’s house, and all Solomon’s desire which he was pleased to do..."
 weight: 9
 ---
 

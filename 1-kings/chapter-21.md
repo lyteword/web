@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 21 WEB | Read the Bible Online"
+title: "1 Kings 21"
 linkTitle: "21"
-description: >
-  Read 1 Kings 21 Online | After these things, Naboth the Jezreelite had a vineyard which was in Jezreel, next to the palace of Ahab king of Samaria...
+description: "1 Kings 21 (WEB): After these things, Naboth the Jezreelite had a vineyard which was in Jezreel, next to the palace of Ahab king of Samaria..."
 weight: 21
 ---
 

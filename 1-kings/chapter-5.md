@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 5 WEB | Read the Bible Online"
+title: "1 Kings 5"
 linkTitle: "5"
-description: >
-  Read 1 Kings 5 Online | Hiram king of Tyre sent his servants to Solomon, for he had heard that they had anointed him king in the place of his father, and Hiram had always loved David...
+description: "1 Kings 5 (WEB): Hiram king of Tyre sent his servants to Solomon, for he had heard that they had anointed him king in the place of his father, and Hiram had always loved David..."
 weight: 5
 ---
 
