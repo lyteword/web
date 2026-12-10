@@ -1,8 +1,7 @@
 ---
-title: "Mark 9 WEB | Read the Bible Online"
+title: "Mark 9"
 linkTitle: "9"
-description: >
-  Read Mark 9 Online | He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power....
+description: "Mark 9 (WEB): He said to them, “Most certainly I tell you, there are some standing here who will in no way taste death until they see God’s Kingdom come with power...."
 weight: 9
 ---
 

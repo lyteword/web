@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 38 WEB | Read the Bible Online"
+title: "Isaiah 38"
 linkTitle: "38"
-description: >
-  Read Isaiah 38 Online | In those days Hezekiah was sick and near death. Isaiah the prophet, the son of Amoz, came to him, and said to him, “Yahweh says, ‘Set your house in order, for you will die, and not live.’...
+description: "Isaiah 38 (WEB): In those days Hezekiah was sick and near death. Isaiah the prophet, the son of Amoz, came to him, and said to him, “Yahweh says, ‘Set your house in order, for you will die, and not live.’..."
 weight: 38
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 11 WEB | Read the Bible Online"
+title: "Matthew 11"
 linkTitle: "11"
-description: >
-  Read Matthew 11 Online | When Jesus had finished directing his twelve disciples, he departed from there to teach and preach in their cities...
+description: "Matthew 11 (WEB): When Jesus had finished directing his twelve disciples, he departed from there to teach and preach in their cities..."
 weight: 11
 ---
 

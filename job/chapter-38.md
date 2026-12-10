@@ -1,8 +1,7 @@
 ---
-title: "Job 38 WEB | Read the Bible Online"
+title: "Job 38"
 linkTitle: "38"
-description: >
-  Read Job 38 Online | Then Yahweh answered Job out of the whirlwind...
+description: "Job 38 (WEB): Then Yahweh answered Job out of the whirlwind..."
 weight: 38
 ---
 

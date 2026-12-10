@@ -1,14 +1,8 @@
 ---
-title: "Jude WEB | Read the Bible Online"
+title: "Jude"
 linkTitle: "Jude"
+description: "Read Jude in the World English Bible (WEB)."
+group: "New Testament"
 weight: 65
-description: >
-  Read Jude from the World English Bible (WEB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Jude
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}

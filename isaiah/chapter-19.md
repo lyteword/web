@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 19 WEB | Read the Bible Online"
+title: "Isaiah 19"
 linkTitle: "19"
-description: >
-  Read Isaiah 19 Online | The burden of Egypt. “Behold, Yahweh rides on a swift cloud, and comes to Egypt. The idols of Egypt will tremble at his presence; and the heart of Egypt will melt within it...
+description: "Isaiah 19 (WEB): The burden of Egypt. “Behold, Yahweh rides on a swift cloud, and comes to Egypt. The idols of Egypt will tremble at his presence; and the heart of Egypt will melt within it..."
 weight: 19
 ---
 

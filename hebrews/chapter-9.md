@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 9 WEB | Read the Bible Online"
+title: "Hebrews 9"
 linkTitle: "9"
-description: >
-  Read Hebrews 9 Online | Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary...
+description: "Hebrews 9 (WEB): Now indeed even the first covenant had ordinances of divine service and an earthly sanctuary..."
 weight: 9
 ---
 

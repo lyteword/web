@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 2 WEB | Read the Bible Online"
+title: "Proverbs 2"
 linkTitle: "2"
-description: >
-  Read Proverbs 2 Online | My son, if you will receive my words, and store up my commandments within you...
+description: "Proverbs 2 (WEB): My son, if you will receive my words, and store up my commandments within you..."
 weight: 2
 ---
 

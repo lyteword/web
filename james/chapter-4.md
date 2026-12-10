@@ -1,8 +1,7 @@
 ---
-title: "James 4 WEB | Read the Bible Online"
+title: "James 4"
 linkTitle: "4"
-description: >
-  Read James 4 Online | Where do wars and fightings among you come from? Don’t they come from your pleasures that war in your members...
+description: "James 4 (WEB): Where do wars and fightings among you come from? Don’t they come from your pleasures that war in your members..."
 weight: 4
 ---
 

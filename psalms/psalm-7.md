@@ -1,8 +1,7 @@
 ---
-title: "Psalm 7 WEB | Read the Bible Online"
+title: "Psalm 7"
 linkTitle: "7"
-description: >
-  Read Psalm 7 Online | Yahweh, my God, I take refuge in you. Save me from all those who pursue me, and deliver me...
+description: "Psalm 7 (WEB): Yahweh, my God, I take refuge in you. Save me from all those who pursue me, and deliver me..."
 weight: 7
 ---
 

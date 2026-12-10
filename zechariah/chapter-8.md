@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 8 WEB | Read the Bible Online"
+title: "Zechariah 8"
 linkTitle: "8"
-description: >
-  Read Zechariah 8 Online | The word of Yahweh of Armies came to me...
+description: "Zechariah 8 (WEB): The word of Yahweh of Armies came to me..."
 weight: 8
 ---
 

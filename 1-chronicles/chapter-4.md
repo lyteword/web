@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 4 WEB | Read the Bible Online"
+title: "1 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 1 Chronicles 4 Online | The sons of Judah: Perez, Hezron, Carmi, Hur, and Shobal...
+description: "1 Chronicles 4 (WEB): The sons of Judah: Perez, Hezron, Carmi, Hur, and Shobal..."
 weight: 4
 ---
 

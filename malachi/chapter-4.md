@@ -1,8 +1,7 @@
 ---
-title: "Malachi 4 WEB | Read the Bible Online"
+title: "Malachi 4"
 linkTitle: "4"
-description: >
-  Read Malachi 4 Online | “For behold, the day comes, burning like a furnace, when all the proud and all who work wickedness will be stubble. The day that comes will burn them up,” says Yahweh of Armies, “so that it will leave them neither root nor branch...
+description: "Malachi 4 (WEB): “For behold, the day comes, burning like a furnace, when all the proud and all who work wickedness will be stubble. The day that comes will burn them up,” says Yahweh of Armies, “so that it will leave them neither root nor branch..."
 weight: 4
 ---
 

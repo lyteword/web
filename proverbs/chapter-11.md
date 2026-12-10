@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 11 WEB | Read the Bible Online"
+title: "Proverbs 11"
 linkTitle: "11"
-description: >
-  Read Proverbs 11 Online | A false balance is an abomination to Yahweh, but accurate weights are his delight...
+description: "Proverbs 11 (WEB): A false balance is an abomination to Yahweh, but accurate weights are his delight..."
 weight: 11
 ---
 

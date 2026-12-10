@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 26 WEB | Read the Bible Online"
+title: "Deuteronomy 26"
 linkTitle: "26"
-description: >
-  Read Deuteronomy 26 Online | It shall be, when you have come in to the land which Yahweh your God gives you for an inheritance, possess it, and dwell in it...
+description: "Deuteronomy 26 (WEB): It shall be, when you have come in to the land which Yahweh your God gives you for an inheritance, possess it, and dwell in it..."
 weight: 26
 ---
 

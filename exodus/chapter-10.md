@@ -1,8 +1,7 @@
 ---
-title: "Exodus 10 WEB | Read the Bible Online"
+title: "Exodus 10"
 linkTitle: "10"
-description: >
-  Read Exodus 10 Online | Yahweh said to Moses, “Go in to Pharaoh, for I have hardened his heart and the heart of his servants, that I may show these my signs among them...
+description: "Exodus 10 (WEB): Yahweh said to Moses, “Go in to Pharaoh, for I have hardened his heart and the heart of his servants, that I may show these my signs among them..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 38 WEB | Read the Bible Online"
+title: "Ezekiel 38"
 linkTitle: "38"
-description: >
-  Read Ezekiel 38 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 38 (WEB): Yahweh’s word came to me, saying..."
 weight: 38
 ---
 

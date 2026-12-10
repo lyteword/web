@@ -1,8 +1,7 @@
 ---
-title: "Joel 1 WEB | Read the Bible Online"
+title: "Joel 1"
 linkTitle: "1"
-description: >
-  Read Joel 1 Online | Yahweh’s word that came to Joel, the son of Pethuel...
+description: "Joel 1 (WEB): Yahweh’s word that came to Joel, the son of Pethuel..."
 weight: 1
 ---
 

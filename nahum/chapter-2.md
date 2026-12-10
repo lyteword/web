@@ -1,8 +1,7 @@
 ---
-title: "Nahum 2 WEB | Read the Bible Online"
+title: "Nahum 2"
 linkTitle: "2"
-description: >
-  Read Nahum 2 Online | He who dashes in pieces has come up against you. Keep the fortress! Watch the way! Strengthen your waist! Fortify your power mightily...
+description: "Nahum 2 (WEB): He who dashes in pieces has come up against you. Keep the fortress! Watch the way! Strengthen your waist! Fortify your power mightily..."
 weight: 2
 ---
 

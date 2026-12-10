@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 22 WEB | Read the Bible Online"
+title: "Isaiah 22"
 linkTitle: "22"
-description: >
-  Read Isaiah 22 Online | The burden of the valley of vision. What ails you now, that you have all gone up to the housetops...
+description: "Isaiah 22 (WEB): The burden of the valley of vision. What ails you now, that you have all gone up to the housetops..."
 weight: 22
 ---
 

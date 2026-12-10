@@ -1,8 +1,7 @@
 ---
-title: "Exodus 27 WEB | Read the Bible Online"
+title: "Exodus 27"
 linkTitle: "27"
-description: >
-  Read Exodus 27 Online | “You shall make the altar of acacia wood, five cubits long, and five cubits wide. The altar shall be square. Its height shall be three cubits.[^77...
+description: "Exodus 27 (WEB): “You shall make the altar of acacia wood, five cubits long, and five cubits wide. The altar shall be square. Its height shall be three cubits.[^77..."
 weight: 27
 ---
 

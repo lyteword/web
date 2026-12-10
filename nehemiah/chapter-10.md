@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 10 WEB | Read the Bible Online"
+title: "Nehemiah 10"
 linkTitle: "10"
-description: >
-  Read Nehemiah 10 Online | Now those who sealed were: Nehemiah the governor, the son of Hacaliah, and Zedekiah...
+description: "Nehemiah 10 (WEB): Now those who sealed were: Nehemiah the governor, the son of Hacaliah, and Zedekiah..."
 weight: 10
 ---
 

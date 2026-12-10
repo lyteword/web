@@ -1,8 +1,7 @@
 ---
-title: "Psalm 126 WEB | Read the Bible Online"
+title: "Psalm 126"
 linkTitle: "126"
-description: >
-  Read Psalm 126 Online | When Yahweh brought back those who returned to Zion, we were like those who dream...
+description: "Psalm 126 (WEB): When Yahweh brought back those who returned to Zion, we were like those who dream..."
 weight: 126
 ---
 

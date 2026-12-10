@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 13 WEB | Read the Bible Online"
+title: "Leviticus 13"
 linkTitle: "13"
-description: >
-  Read Leviticus 13 Online | Yahweh spoke to Moses and to Aaron, saying...
+description: "Leviticus 13 (WEB): Yahweh spoke to Moses and to Aaron, saying..."
 weight: 13
 ---
 

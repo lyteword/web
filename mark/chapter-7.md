@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 WEB | Read the Bible Online"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Read Mark 7 Online | Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem...
+description: "Mark 7 (WEB): Then the Pharisees and some of the scribes gathered together to him, having come from Jerusalem..."
 weight: 7
 ---
 

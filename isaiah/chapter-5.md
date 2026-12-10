@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 5 WEB | Read the Bible Online"
+title: "Isaiah 5"
 linkTitle: "5"
-description: >
-  Read Isaiah 5 Online | Let me sing for my well beloved a song of my beloved about his vineyard. My beloved had a vineyard on a very fruitful hill...
+description: "Isaiah 5 (WEB): Let me sing for my well beloved a song of my beloved about his vineyard. My beloved had a vineyard on a very fruitful hill..."
 weight: 5
 ---
 

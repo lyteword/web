@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 20 WEB | Read the Bible Online"
+title: "Ezekiel 20"
 linkTitle: "20"
-description: >
-  Read Ezekiel 20 Online | In the seventh year, in the fifth month, the tenth day of the month, some of the elders of Israel came to inquire of Yahweh, and sat before me...
+description: "Ezekiel 20 (WEB): In the seventh year, in the fifth month, the tenth day of the month, some of the elders of Israel came to inquire of Yahweh, and sat before me..."
 weight: 20
 ---
 

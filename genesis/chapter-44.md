@@ -1,8 +1,7 @@
 ---
-title: "Genesis 44 WEB | Read the Bible Online"
+title: "Genesis 44"
 linkTitle: "44"
-description: >
-  Read Genesis 44 Online | He commanded the steward of his house, saying, “Fill the men’s sacks with food, as much as they can carry, and put each man’s money in his sack’s mouth...
+description: "Genesis 44 (WEB): He commanded the steward of his house, saying, “Fill the men’s sacks with food, as much as they can carry, and put each man’s money in his sack’s mouth..."
 weight: 44
 ---
 

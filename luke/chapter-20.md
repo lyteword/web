@@ -1,8 +1,7 @@
 ---
-title: "Luke 20 WEB | Read the Bible Online"
+title: "Luke 20"
 linkTitle: "20"
-description: >
-  Read Luke 20 Online | On one of those days, as he was teaching the people in the temple and preaching the Good News, the priests and scribes came to him with the elders...
+description: "Luke 20 (WEB): On one of those days, as he was teaching the people in the temple and preaching the Good News, the priests and scribes came to him with the elders..."
 weight: 20
 ---
 

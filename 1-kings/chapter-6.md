@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 6 WEB | Read the Bible Online"
+title: "1 Kings 6"
 linkTitle: "6"
-description: >
-  Read 1 Kings 6 Online | In the four hundred and eightieth year after the children of Israel had come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month Ziv, which is the second month, he began to build Yahweh’s house...
+description: "1 Kings 6 (WEB): In the four hundred and eightieth year after the children of Israel had come out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month Ziv, which is the second month, he began to build Yahweh’s house..."
 weight: 6
 ---
 

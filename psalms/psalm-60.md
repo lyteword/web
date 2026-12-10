@@ -1,8 +1,7 @@
 ---
-title: "Psalm 60 WEB | Read the Bible Online"
+title: "Psalm 60"
 linkTitle: "60"
-description: >
-  Read Psalm 60 Online | God, you have rejected us. You have broken us down. You have been angry. Restore us, again...
+description: "Psalm 60 (WEB): God, you have rejected us. You have broken us down. You have been angry. Restore us, again..."
 weight: 60
 ---
 

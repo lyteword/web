@@ -1,8 +1,7 @@
 ---
-title: "Matthew 25 WEB | Read the Bible Online"
+title: "Matthew 25"
 linkTitle: "25"
-description: >
-  Read Matthew 25 Online | “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom...
+description: "Matthew 25 (WEB): “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom..."
 weight: 25
 ---
 

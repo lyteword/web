@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 3 WEB | Read the Bible Online"
+title: "Zephaniah 3"
 linkTitle: "3"
-description: >
-  Read Zephaniah 3 Online | Woe to her who is rebellious and polluted, the oppressing city...
+description: "Zephaniah 3 (WEB): Woe to her who is rebellious and polluted, the oppressing city..."
 weight: 3
 ---
 

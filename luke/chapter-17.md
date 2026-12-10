@@ -1,8 +1,7 @@
 ---
-title: "Luke 17 WEB | Read the Bible Online"
+title: "Luke 17"
 linkTitle: "17"
-description: >
-  Read Luke 17 Online | He said to the disciples, “It is impossible that no occasions of stumbling should come, but woe to him through whom they come...
+description: "Luke 17 (WEB): He said to the disciples, “It is impossible that no occasions of stumbling should come, but woe to him through whom they come..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 29 WEB | Read the Bible Online"
+title: "2 Chronicles 29"
 linkTitle: "29"
-description: >
-  Read 2 Chronicles 29 Online | Hezekiah began to reign when he was twenty-five years old, and he reigned twenty-nine years in Jerusalem. His mother’s name was Abijah, the daughter of Zechariah...
+description: "2 Chronicles 29 (WEB): Hezekiah began to reign when he was twenty-five years old, and he reigned twenty-nine years in Jerusalem. His mother’s name was Abijah, the daughter of Zechariah..."
 weight: 29
 ---
 

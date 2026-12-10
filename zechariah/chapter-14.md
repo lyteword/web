@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 14 WEB | Read the Bible Online"
+title: "Zechariah 14"
 linkTitle: "14"
-description: >
-  Read Zechariah 14 Online | Behold, a day of Yahweh comes, when your plunder will be divided within you...
+description: "Zechariah 14 (WEB): Behold, a day of Yahweh comes, when your plunder will be divided within you..."
 weight: 14
 ---
 

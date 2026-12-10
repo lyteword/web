@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 WEB | Read the Bible Online"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Read Psalm 14 Online | The fool has said in his heart, “There is no God.” They are corrupt. They have done abominable deeds. There is no one who does good...
+description: "Psalm 14 (WEB): The fool has said in his heart, “There is no God.” They are corrupt. They have done abominable deeds. There is no one who does good..."
 weight: 14
 ---
 

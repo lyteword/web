@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 5 WEB | Read the Bible Online"
+title: "Song of Solomon 5"
 linkTitle: "5"
-description: >
-  Read Song Of Solomon 5 Online | I have come into my garden, my sister, my bride. I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk...
+description: "Song of Solomon 5 (WEB): I have come into my garden, my sister, my bride. I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk..."
 weight: 5
 ---
 

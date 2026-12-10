@@ -1,8 +1,7 @@
 ---
-title: "Psalm 15 WEB | Read the Bible Online"
+title: "Psalm 15"
 linkTitle: "15"
-description: >
-  Read Psalm 15 Online | Yahweh, who shall dwell in your sanctuary? Who shall live on your holy hill...
+description: "Psalm 15 (WEB): Yahweh, who shall dwell in your sanctuary? Who shall live on your holy hill..."
 weight: 15
 ---
 

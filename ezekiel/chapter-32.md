@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 32 WEB | Read the Bible Online"
+title: "Ezekiel 32"
 linkTitle: "32"
-description: >
-  Read Ezekiel 32 Online | In the twelfth year, in the twelfth month, in the first day of the month, Yahweh’s word came to me, saying...
+description: "Ezekiel 32 (WEB): In the twelfth year, in the twelfth month, in the first day of the month, Yahweh’s word came to me, saying..."
 weight: 32
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Romans 1 WEB | Read the Bible Online"
+title: "Romans 1"
 linkTitle: "1"
-description: >
-  Read Romans 1 Online | Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God...
+description: "Romans 1 (WEB): Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God..."
 weight: 1
 ---
 

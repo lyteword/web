@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 3 WEB | Read the Bible Online"
+title: "Isaiah 3"
 linkTitle: "3"
-description: >
-  Read Isaiah 3 Online | For, behold, the Lord, Yahweh of Armies, takes away from Jerusalem and from Judah supply and support, the whole supply of bread, and the whole supply of water...
+description: "Isaiah 3 (WEB): For, behold, the Lord, Yahweh of Armies, takes away from Jerusalem and from Judah supply and support, the whole supply of bread, and the whole supply of water..."
 weight: 3
 ---
 

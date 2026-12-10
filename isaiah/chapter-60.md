@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 60 WEB | Read the Bible Online"
+title: "Isaiah 60"
 linkTitle: "60"
-description: >
-  Read Isaiah 60 Online | “Arise, shine; for your light has come, and Yahweh’s glory has risen on you...
+description: "Isaiah 60 (WEB): “Arise, shine; for your light has come, and Yahweh’s glory has risen on you..."
 weight: 60
 ---
 

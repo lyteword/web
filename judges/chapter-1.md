@@ -1,8 +1,7 @@
 ---
-title: "Judges 1 WEB | Read the Bible Online"
+title: "Judges 1"
 linkTitle: "1"
-description: >
-  Read Judges 1 Online | After the death of Joshua, the children of Israel asked of Yahweh, saying, “Who should go up for us first against the Canaanites, to fight against them?...
+description: "Judges 1 (WEB): After the death of Joshua, the children of Israel asked of Yahweh, saying, “Who should go up for us first against the Canaanites, to fight against them?..."
 weight: 1
 ---
 

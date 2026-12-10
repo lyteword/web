@@ -1,8 +1,7 @@
 ---
-title: "Job 11 WEB | Read the Bible Online"
+title: "Job 11"
 linkTitle: "11"
-description: >
-  Read Job 11 Online | Then Zophar, the Naamathite, answered...
+description: "Job 11 (WEB): Then Zophar, the Naamathite, answered..."
 weight: 11
 ---
 

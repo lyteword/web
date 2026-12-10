@@ -1,8 +1,7 @@
 ---
-title: "Genesis 22 WEB | Read the Bible Online"
+title: "Genesis 22"
 linkTitle: "22"
-description: >
-  Read Genesis 22 Online | After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am....
+description: "Genesis 22 (WEB): After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am...."
 weight: 22
 ---
 

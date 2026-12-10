@@ -1,8 +1,7 @@
 ---
-title: "Exodus 31 WEB | Read the Bible Online"
+title: "Exodus 31"
 linkTitle: "31"
-description: >
-  Read Exodus 31 Online | Yahweh spoke to Moses, saying...
+description: "Exodus 31 (WEB): Yahweh spoke to Moses, saying..."
 weight: 31
 ---
 

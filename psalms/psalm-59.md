@@ -1,8 +1,7 @@
 ---
-title: "Psalm 59 WEB | Read the Bible Online"
+title: "Psalm 59"
 linkTitle: "59"
-description: >
-  Read Psalm 59 Online | Deliver me from my enemies, my God. Set me on high from those who rise up against me...
+description: "Psalm 59 (WEB): Deliver me from my enemies, my God. Set me on high from those who rise up against me..."
 weight: 59
 ---
 

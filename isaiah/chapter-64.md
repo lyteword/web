@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 64 WEB | Read the Bible Online"
+title: "Isaiah 64"
 linkTitle: "64"
-description: >
-  Read Isaiah 64 Online | Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence...
+description: "Isaiah 64 (WEB): Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence..."
 weight: 64
 ---
 

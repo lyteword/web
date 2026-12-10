@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 1 WEB | Read the Bible Online"
+title: "1 Peter 1"
 linkTitle: "1"
-description: >
-  Read 1 Peter 1 Online | Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia...
+description: "1 Peter 1 (WEB): Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia..."
 weight: 1
 ---
 

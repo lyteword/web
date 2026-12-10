@@ -1,8 +1,7 @@
 ---
-title: "Acts 11 WEB | Read the Bible Online"
+title: "Acts 11"
 linkTitle: "11"
-description: >
-  Read Acts 11 Online | Now the apostles and the brothers who were in Judea heard that the Gentiles had also received the word of God...
+description: "Acts 11 (WEB): Now the apostles and the brothers who were in Judea heard that the Gentiles had also received the word of God..."
 weight: 11
 ---
 

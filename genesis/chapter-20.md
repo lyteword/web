@@ -1,8 +1,7 @@
 ---
-title: "Genesis 20 WEB | Read the Bible Online"
+title: "Genesis 20"
 linkTitle: "20"
-description: >
-  Read Genesis 20 Online | Abraham traveled from there toward the land of the South, and lived between Kadesh and Shur. He lived as a foreigner in Gerar...
+description: "Genesis 20 (WEB): Abraham traveled from there toward the land of the South, and lived between Kadesh and Shur. He lived as a foreigner in Gerar..."
 weight: 20
 ---
 

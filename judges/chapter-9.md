@@ -1,8 +1,7 @@
 ---
-title: "Judges 9 WEB | Read the Bible Online"
+title: "Judges 9"
 linkTitle: "9"
-description: >
-  Read Judges 9 Online | Abimelech the son of Jerubbaal went to Shechem to his mother’s brothers, and spoke with them and with all the family of the house of his mother’s father, saying...
+description: "Judges 9 (WEB): Abimelech the son of Jerubbaal went to Shechem to his mother’s brothers, and spoke with them and with all the family of the house of his mother’s father, saying..."
 weight: 9
 ---
 

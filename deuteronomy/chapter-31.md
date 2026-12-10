@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 31 WEB | Read the Bible Online"
+title: "Deuteronomy 31"
 linkTitle: "31"
-description: >
-  Read Deuteronomy 31 Online | Moses went and spoke these words to all Israel...
+description: "Deuteronomy 31 (WEB): Moses went and spoke these words to all Israel..."
 weight: 31
 ---
 

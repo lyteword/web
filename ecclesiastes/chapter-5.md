@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 5 WEB | Read the Bible Online"
+title: "Ecclesiastes 5"
 linkTitle: "5"
-description: >
-  Read Ecclesiastes 5 Online | Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil...
+description: "Ecclesiastes 5 (WEB): Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil..."
 weight: 5
 ---
 

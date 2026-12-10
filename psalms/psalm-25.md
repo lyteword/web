@@ -1,8 +1,7 @@
 ---
-title: "Psalm 25 WEB | Read the Bible Online"
+title: "Psalm 25"
 linkTitle: "25"
-description: >
-  Read Psalm 25 Online | To you, Yahweh, I lift up my soul...
+description: "Psalm 25 (WEB): To you, Yahweh, I lift up my soul..."
 weight: 25
 ---
 

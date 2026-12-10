@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 31 WEB | Read the Bible Online"
+title: "Proverbs 31"
 linkTitle: "31"
-description: >
-  Read Proverbs 31 Online | The words of King Lemuel—the revelation which his mother taught him...
+description: "Proverbs 31 (WEB): The words of King Lemuel—the revelation which his mother taught him..."
 weight: 31
 ---
 

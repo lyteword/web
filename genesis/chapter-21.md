@@ -1,8 +1,7 @@
 ---
-title: "Genesis 21 WEB | Read the Bible Online"
+title: "Genesis 21"
 linkTitle: "21"
-description: >
-  Read Genesis 21 Online | Yahweh visited Sarah as he had said, and Yahweh did to Sarah as he had spoken...
+description: "Genesis 21 (WEB): Yahweh visited Sarah as he had said, and Yahweh did to Sarah as he had spoken..."
 weight: 21
 ---
 

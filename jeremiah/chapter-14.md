@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 14 WEB | Read the Bible Online"
+title: "Jeremiah 14"
 linkTitle: "14"
-description: >
-  Read Jeremiah 14 Online | This is Yahweh’s word that came to Jeremiah concerning the drought...
+description: "Jeremiah 14 (WEB): This is Yahweh’s word that came to Jeremiah concerning the drought..."
 weight: 14
 ---
 

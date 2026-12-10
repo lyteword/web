@@ -1,8 +1,7 @@
 ---
-title: "Psalm 137 WEB | Read the Bible Online"
+title: "Psalm 137"
 linkTitle: "137"
-description: >
-  Read Psalm 137 Online | By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion...
+description: "Psalm 137 (WEB): By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion..."
 weight: 137
 ---
 

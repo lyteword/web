@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 WEB | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | “You also, son of man, take a tile, and lay it before yourself, and portray on it a city, even Jerusalem...
+description: "Ezekiel 4 (WEB): “You also, son of man, take a tile, and lay it before yourself, and portray on it a city, even Jerusalem..."
 weight: 4
 ---
 

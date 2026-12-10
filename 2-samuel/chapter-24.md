@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 24 WEB | Read the Bible Online"
+title: "2 Samuel 24"
 linkTitle: "24"
-description: >
-  Read 2 Samuel 24 Online | Again Yahweh’s anger burned against Israel, and he moved David against them, saying, “Go, count Israel and Judah....
+description: "2 Samuel 24 (WEB): Again Yahweh’s anger burned against Israel, and he moved David against them, saying, “Go, count Israel and Judah...."
 weight: 24
 ---
 

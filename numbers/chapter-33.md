@@ -1,8 +1,7 @@
 ---
-title: "Numbers 33 WEB | Read the Bible Online"
+title: "Numbers 33"
 linkTitle: "33"
-description: >
-  Read Numbers 33 Online | These are the journeys of the children of Israel, when they went out of the land of Egypt by their armies under the hand of Moses and Aaron...
+description: "Numbers 33 (WEB): These are the journeys of the children of Israel, when they went out of the land of Egypt by their armies under the hand of Moses and Aaron..."
 weight: 33
 ---
 

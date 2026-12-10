@@ -1,8 +1,7 @@
 ---
-title: "Psalm 62 WEB | Read the Bible Online"
+title: "Psalm 62"
 linkTitle: "62"
-description: >
-  Read Psalm 62 Online | My soul rests in God alone. My salvation is from him...
+description: "Psalm 62 (WEB): My soul rests in God alone. My salvation is from him..."
 weight: 62
 ---
 

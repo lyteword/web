@@ -1,8 +1,7 @@
 ---
-title: "Exodus 37 WEB | Read the Bible Online"
+title: "Exodus 37"
 linkTitle: "37"
-description: >
-  Read Exodus 37 Online | Bezalel made the ark of acacia wood. Its length was two and a half cubits, and its width a cubit and a half, and a cubit and a half its height...
+description: "Exodus 37 (WEB): Bezalel made the ark of acacia wood. Its length was two and a half cubits, and its width a cubit and a half, and a cubit and a half its height..."
 weight: 37
 ---
 

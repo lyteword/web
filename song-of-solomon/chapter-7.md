@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 7 WEB | Read the Bible Online"
+title: "Song of Solomon 7"
 linkTitle: "7"
-description: >
-  Read Song Of Solomon 7 Online | How beautiful are your feet in sandals, prince’s daughter! Your rounded thighs are like jewels, the work of the hands of a skillful workman...
+description: "Song of Solomon 7 (WEB): How beautiful are your feet in sandals, prince’s daughter! Your rounded thighs are like jewels, the work of the hands of a skillful workman..."
 weight: 7
 ---
 

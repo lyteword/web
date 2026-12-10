@@ -1,8 +1,7 @@
 ---
-title: "Judges 3 WEB | Read the Bible Online"
+title: "Judges 3"
 linkTitle: "3"
-description: >
-  Read Judges 3 Online | Now these are the nations which Yahweh left, to test Israel by them, even as many as had not known all the wars of Canaan...
+description: "Judges 3 (WEB): Now these are the nations which Yahweh left, to test Israel by them, even as many as had not known all the wars of Canaan..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 4 WEB | Read the Bible Online"
+title: "Hebrews 4"
 linkTitle: "4"
-description: >
-  Read Hebrews 4 Online | Let’s fear therefore, lest perhaps anyone of you should seem to have come short of a promise of entering into his rest...
+description: "Hebrews 4 (WEB): Let’s fear therefore, lest perhaps anyone of you should seem to have come short of a promise of entering into his rest..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 WEB | Read the Bible Online"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Read Proverbs 8 Online | Doesn’t wisdom cry out? Doesn’t understanding raise her voice...
+description: "Proverbs 8 (WEB): Doesn’t wisdom cry out? Doesn’t understanding raise her voice..."
 weight: 8
 ---
 

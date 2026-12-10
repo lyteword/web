@@ -1,8 +1,7 @@
 ---
-title: "John 19 WEB | Read the Bible Online"
+title: "John 19"
 linkTitle: "19"
-description: >
-  Read John 19 Online | So Pilate then took Jesus and flogged him...
+description: "John 19 (WEB): So Pilate then took Jesus and flogged him..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 40 WEB | Read the Bible Online"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Read Job 40 Online | Moreover Yahweh answered Job...
+description: "Job 40 (WEB): Moreover Yahweh answered Job..."
 weight: 40
 ---
 

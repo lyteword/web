@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 18 WEB | Read the Bible Online"
+title: "1 Samuel 18"
 linkTitle: "18"
-description: >
-  Read 1 Samuel 18 Online | When he had finished speaking to Saul, the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul...
+description: "1 Samuel 18 (WEB): When he had finished speaking to Saul, the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul..."
 weight: 18
 ---
 

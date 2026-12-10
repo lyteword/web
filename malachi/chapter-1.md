@@ -1,8 +1,7 @@
 ---
-title: "Malachi 1 WEB | Read the Bible Online"
+title: "Malachi 1"
 linkTitle: "1"
-description: >
-  Read Malachi 1 Online | A revelation, Yahweh’s word to Israel by Malachi...
+description: "Malachi 1 (WEB): A revelation, Yahweh’s word to Israel by Malachi..."
 weight: 1
 ---
 

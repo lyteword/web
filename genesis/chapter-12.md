@@ -1,8 +1,7 @@
 ---
-title: "Genesis 12 WEB | Read the Bible Online"
+title: "Genesis 12"
 linkTitle: "12"
-description: >
-  Read Genesis 12 Online | Now Yahweh said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you...
+description: "Genesis 12 (WEB): Now Yahweh said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you..."
 weight: 12
 ---
 

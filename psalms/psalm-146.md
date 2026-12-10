@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 WEB | Read the Bible Online"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Read Psalm 146 Online | Praise Yah! Praise Yahweh, my soul...
+description: "Psalm 146 (WEB): Praise Yah! Praise Yahweh, my soul..."
 weight: 146
 ---
 

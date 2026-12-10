@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 3 WEB | Read the Bible Online"
+title: "Ezekiel 3"
 linkTitle: "3"
-description: >
-  Read Ezekiel 3 Online | He said to me, “Son of man, eat what you find. Eat this scroll, and go, speak to the house of Israel....
+description: "Ezekiel 3 (WEB): He said to me, “Son of man, eat what you find. Eat this scroll, and go, speak to the house of Israel...."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 19 WEB | Read the Bible Online"
+title: "2 Samuel 19"
 linkTitle: "19"
-description: >
-  Read 2 Samuel 19 Online | Joab was told, “Behold, the king weeps and mourns for Absalom....
+description: "2 Samuel 19 (WEB): Joab was told, “Behold, the king weeps and mourns for Absalom...."
 weight: 19
 ---
 

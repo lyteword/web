@@ -1,8 +1,7 @@
 ---
-title: "Psalm 138 WEB | Read the Bible Online"
+title: "Psalm 138"
 linkTitle: "138"
-description: >
-  Read Psalm 138 Online | I will give you thanks with my whole heart. Before the gods, I will sing praises to you...
+description: "Psalm 138 (WEB): I will give you thanks with my whole heart. Before the gods, I will sing praises to you..."
 weight: 138
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 10 WEB | Read the Bible Online"
+title: "1 Chronicles 10"
 linkTitle: "10"
-description: >
-  Read 1 Chronicles 10 Online | Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa...
+description: "1 Chronicles 10 (WEB): Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain on Mount Gilboa..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 37 WEB | Read the Bible Online"
+title: "Job 37"
 linkTitle: "37"
-description: >
-  Read Job 37 Online | “Yes, at this my heart trembles, and is moved out of its place...
+description: "Job 37 (WEB): “Yes, at this my heart trembles, and is moved out of its place..."
 weight: 37
 ---
 

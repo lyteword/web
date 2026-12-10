@@ -1,8 +1,7 @@
 ---
-title: "Job 23 WEB | Read the Bible Online"
+title: "Job 23"
 linkTitle: "23"
-description: >
-  Read Job 23 Online | Then Job answered...
+description: "Job 23 (WEB): Then Job answered..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 8 WEB | Read the Bible Online"
+title: "Deuteronomy 8"
 linkTitle: "8"
-description: >
-  Read Deuteronomy 8 Online | You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which Yahweh swore to your fathers...
+description: "Deuteronomy 8 (WEB): You shall observe to do all the commandments which I command you today, that you may live, and multiply, and go in and possess the land which Yahweh swore to your fathers..."
 weight: 8
 ---
 

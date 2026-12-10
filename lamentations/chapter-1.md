@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 1 WEB | Read the Bible Online"
+title: "Lamentations 1"
 linkTitle: "1"
-description: >
-  Read Lamentations 1 Online | How the city sits solitary, that was full of people! She has become as a widow, who was great among the nations! She who was a princess among the provinces has become a slave...
+description: "Lamentations 1 (WEB): How the city sits solitary, that was full of people! She has become as a widow, who was great among the nations! She who was a princess among the provinces has become a slave..."
 weight: 1
 ---
 

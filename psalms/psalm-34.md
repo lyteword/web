@@ -1,8 +1,7 @@
 ---
-title: "Psalm 34 WEB | Read the Bible Online"
+title: "Psalm 34"
 linkTitle: "34"
-description: >
-  Read Psalm 34 Online | I will bless Yahweh at all times. His praise will always be in my mouth...
+description: "Psalm 34 (WEB): I will bless Yahweh at all times. His praise will always be in my mouth..."
 weight: 34
 ---
 

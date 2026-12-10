@@ -1,8 +1,7 @@
 ---
-title: "Galatians 2 WEB | Read the Bible Online"
+title: "Galatians 2"
 linkTitle: "2"
-description: >
-  Read Galatians 2 Online | Then after a period of fourteen years I went up again to Jerusalem with Barnabas, taking Titus also with me...
+description: "Galatians 2 (WEB): Then after a period of fourteen years I went up again to Jerusalem with Barnabas, taking Titus also with me..."
 weight: 2
 ---
 

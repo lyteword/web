@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 7 WEB | Read the Bible Online"
+title: "2 Kings 7"
 linkTitle: "7"
-description: >
-  Read 2 Kings 7 Online | Elisha said, “Hear Yahweh’s word. Yahweh says, ‘Tomorrow about this time a seah of fine flour will be sold for a shekel, and two seahs of barley for a shekel, in the gate of Samaria.’...
+description: "2 Kings 7 (WEB): Elisha said, “Hear Yahweh’s word. Yahweh says, ‘Tomorrow about this time a seah of fine flour will be sold for a shekel, and two seahs of barley for a shekel, in the gate of Samaria.’..."
 weight: 7
 ---
 

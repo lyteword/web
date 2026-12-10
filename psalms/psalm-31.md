@@ -1,8 +1,7 @@
 ---
-title: "Psalm 31 WEB | Read the Bible Online"
+title: "Psalm 31"
 linkTitle: "31"
-description: >
-  Read Psalm 31 Online | In you, Yahweh, I take refuge. Let me never be disappointed. Deliver me in your righteousness...
+description: "Psalm 31 (WEB): In you, Yahweh, I take refuge. Let me never be disappointed. Deliver me in your righteousness..."
 weight: 31
 ---
 

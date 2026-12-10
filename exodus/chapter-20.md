@@ -1,8 +1,7 @@
 ---
-title: "Exodus 20 WEB | Read the Bible Online"
+title: "Exodus 20"
 linkTitle: "20"
-description: >
-  Read Exodus 20 Online | God spoke all these words, saying...
+description: "Exodus 20 (WEB): God spoke all these words, saying..."
 weight: 20
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 WEB | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | A prayer of Habakkuk, the prophet, set to victorious music...
+description: "Habakkuk 3 (WEB): A prayer of Habakkuk, the prophet, set to victorious music..."
 weight: 3
 ---
 

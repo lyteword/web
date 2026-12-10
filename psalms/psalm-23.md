@@ -1,8 +1,7 @@
 ---
-title: "Psalm 23 WEB | Read the Bible Online"
+title: "Psalm 23"
 linkTitle: "23"
-description: >
-  Read Psalm 23 Online | Yahweh is my shepherd; I shall lack nothing...
+description: "Psalm 23 (WEB): Yahweh is my shepherd; I shall lack nothing..."
 weight: 23
 ---
 

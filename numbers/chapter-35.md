@@ -1,8 +1,7 @@
 ---
-title: "Numbers 35 WEB | Read the Bible Online"
+title: "Numbers 35"
 linkTitle: "35"
-description: >
-  Read Numbers 35 Online | Yahweh spoke to Moses in the plains of Moab by the Jordan at Jericho, saying...
+description: "Numbers 35 (WEB): Yahweh spoke to Moses in the plains of Moab by the Jordan at Jericho, saying..."
 weight: 35
 ---
 

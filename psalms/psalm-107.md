@@ -1,8 +1,7 @@
 ---
-title: "Psalm 107 WEB | Read the Bible Online"
+title: "Psalm 107"
 linkTitle: "107"
-description: >
-  Read Psalm 107 Online | Give thanks to Yahweh, for he is good, for his loving kindness endures forever...
+description: "Psalm 107 (WEB): Give thanks to Yahweh, for he is good, for his loving kindness endures forever..."
 weight: 107
 ---
 

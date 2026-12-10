@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 40 WEB | Read the Bible Online"
+title: "Isaiah 40"
 linkTitle: "40"
-description: >
-  Read Isaiah 40 Online | “Comfort, comfort my people,” says your God...
+description: "Isaiah 40 (WEB): “Comfort, comfort my people,” says your God..."
 weight: 40
 ---
 

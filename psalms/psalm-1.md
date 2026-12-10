@@ -1,8 +1,7 @@
 ---
-title: "Psalm 1 WEB | Read the Bible Online"
+title: "Psalm 1"
 linkTitle: "1"
-description: >
-  Read Psalm 1 Online | Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers...
+description: "Psalm 1 (WEB): Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers..."
 weight: 1
 ---
 

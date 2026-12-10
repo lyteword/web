@@ -1,8 +1,7 @@
 ---
-title: "1 John 2 WEB | Read the Bible Online"
+title: "1 John 2"
 linkTitle: "2"
-description: >
-  Read 1 John 2 Online | My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous...
+description: "1 John 2 (WEB): My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 32 WEB | Read the Bible Online"
+title: "Exodus 32"
 linkTitle: "32"
-description: >
-  Read Exodus 32 Online | When the people saw that Moses delayed coming down from the mountain, the people gathered themselves together to Aaron, and said to him, “Come, make us gods, which shall go before us; for as for this Moses, the man who brought us up out of the land of Egypt, we don’t know what has become of him....
+description: "Exodus 32 (WEB): When the people saw that Moses delayed coming down from the mountain, the people gathered themselves together to Aaron, and said to him, “Come, make us gods, which shall go before us; for as for this Moses, the man who brought us up out of the land of Egypt, we don’t know what has become of him...."
 weight: 32
 ---
 

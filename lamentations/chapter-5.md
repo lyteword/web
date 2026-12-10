@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 5 WEB | Read the Bible Online"
+title: "Lamentations 5"
 linkTitle: "5"
-description: >
-  Read Lamentations 5 Online | Remember, Yahweh, what has come on us. Look, and see our reproach...
+description: "Lamentations 5 (WEB): Remember, Yahweh, what has come on us. Look, and see our reproach..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 16 WEB | Read the Bible Online"
+title: "Jeremiah 16"
 linkTitle: "16"
-description: >
-  Read Jeremiah 16 Online | Then Yahweh’s word came to me, saying...
+description: "Jeremiah 16 (WEB): Then Yahweh’s word came to me, saying..."
 weight: 16
 ---
 

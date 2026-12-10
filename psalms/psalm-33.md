@@ -1,8 +1,7 @@
 ---
-title: "Psalm 33 WEB | Read the Bible Online"
+title: "Psalm 33"
 linkTitle: "33"
-description: >
-  Read Psalm 33 Online | Rejoice in Yahweh, you righteous! Praise is fitting for the upright...
+description: "Psalm 33 (WEB): Rejoice in Yahweh, you righteous! Praise is fitting for the upright..."
 weight: 33
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 147 WEB | Read the Bible Online"
+title: "Psalm 147"
 linkTitle: "147"
-description: >
-  Read Psalm 147 Online | Praise Yah, for it is good to sing praises to our God; for it is pleasant and fitting to praise him...
+description: "Psalm 147 (WEB): Praise Yah, for it is good to sing praises to our God; for it is pleasant and fitting to praise him..."
 weight: 147
 ---
 

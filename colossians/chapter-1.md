@@ -1,8 +1,7 @@
 ---
-title: "Colossians 1 WEB | Read the Bible Online"
+title: "Colossians 1"
 linkTitle: "1"
-description: >
-  Read Colossians 1 Online | Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother...
+description: "Colossians 1 (WEB): Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother..."
 weight: 1
 ---
 

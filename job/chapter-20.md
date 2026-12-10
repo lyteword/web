@@ -1,8 +1,7 @@
 ---
-title: "Job 20 WEB | Read the Bible Online"
+title: "Job 20"
 linkTitle: "20"
-description: >
-  Read Job 20 Online | Then Zophar the Naamathite answered...
+description: "Job 20 (WEB): Then Zophar the Naamathite answered..."
 weight: 20
 ---
 

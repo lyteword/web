@@ -1,8 +1,7 @@
 ---
-title: "Exodus 34 WEB | Read the Bible Online"
+title: "Exodus 34"
 linkTitle: "34"
-description: >
-  Read Exodus 34 Online | Yahweh said to Moses, “Chisel two stone tablets like the first. I will write on the tablets the words that were on the first tablets, which you broke...
+description: "Exodus 34 (WEB): Yahweh said to Moses, “Chisel two stone tablets like the first. I will write on the tablets the words that were on the first tablets, which you broke..."
 weight: 34
 ---
 

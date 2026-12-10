@@ -1,8 +1,7 @@
 ---
-title: "Luke 13 WEB | Read the Bible Online"
+title: "Luke 13"
 linkTitle: "13"
-description: >
-  Read Luke 13 Online | Now there were some present at the same time who told him about the Galileans whose blood Pilate had mixed with their sacrifices...
+description: "Luke 13 (WEB): Now there were some present at the same time who told him about the Galileans whose blood Pilate had mixed with their sacrifices..."
 weight: 13
 ---
 

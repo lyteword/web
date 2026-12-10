@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 30 WEB | Read the Bible Online"
+title: "Ezekiel 30"
 linkTitle: "30"
-description: >
-  Read Ezekiel 30 Online | Yahweh’s word came again to me, saying...
+description: "Ezekiel 30 (WEB): Yahweh’s word came again to me, saying..."
 weight: 30
 ---
 

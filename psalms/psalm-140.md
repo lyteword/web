@@ -1,8 +1,7 @@
 ---
-title: "Psalm 140 WEB | Read the Bible Online"
+title: "Psalm 140"
 linkTitle: "140"
-description: >
-  Read Psalm 140 Online | Deliver me, Yahweh, from evil men. Preserve me from violent men...
+description: "Psalm 140 (WEB): Deliver me, Yahweh, from evil men. Preserve me from violent men..."
 weight: 140
 ---
 

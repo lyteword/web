@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 20 WEB | Read the Bible Online"
+title: "1 Samuel 20"
 linkTitle: "20"
-description: >
-  Read 1 Samuel 20 Online | David fled from Naioth in Ramah, and came and said to Jonathan, “What have I done? What is my iniquity? What is my sin before your father, that he seeks my life?...
+description: "1 Samuel 20 (WEB): David fled from Naioth in Ramah, and came and said to Jonathan, “What have I done? What is my iniquity? What is my sin before your father, that he seeks my life?..."
 weight: 20
 ---
 

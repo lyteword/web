@@ -1,8 +1,7 @@
 ---
-title: "Psalm 105 WEB | Read the Bible Online"
+title: "Psalm 105"
 linkTitle: "105"
-description: >
-  Read Psalm 105 Online | Give thanks to Yahweh! Call on his name! Make his doings known among the peoples...
+description: "Psalm 105 (WEB): Give thanks to Yahweh! Call on his name! Make his doings known among the peoples..."
 weight: 105
 ---
 

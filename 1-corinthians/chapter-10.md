@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 10 WEB | Read the Bible Online"
+title: "1 Corinthians 10"
 linkTitle: "10"
-description: >
-  Read 1 Corinthians 10 Online | Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea...
+description: "1 Corinthians 10 (WEB): Now I would not have you ignorant, brothers, that our fathers were all under the cloud, and all passed through the sea..."
 weight: 10
 ---
 

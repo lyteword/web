@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 13 WEB | Read the Bible Online"
+title: "2 Samuel 13"
 linkTitle: "13"
-description: >
-  Read 2 Samuel 13 Online | After this, Absalom the son of David had a beautiful sister, whose name was Tamar; and Amnon the son of David loved her...
+description: "2 Samuel 13 (WEB): After this, Absalom the son of David had a beautiful sister, whose name was Tamar; and Amnon the son of David loved her..."
 weight: 13
 ---
 

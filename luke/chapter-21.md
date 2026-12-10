@@ -1,8 +1,7 @@
 ---
-title: "Luke 21 WEB | Read the Bible Online"
+title: "Luke 21"
 linkTitle: "21"
-description: >
-  Read Luke 21 Online | He looked up and saw the rich people who were putting their gifts into the treasury...
+description: "Luke 21 (WEB): He looked up and saw the rich people who were putting their gifts into the treasury..."
 weight: 21
 ---
 

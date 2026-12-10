@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 14 WEB | Read the Bible Online"
+title: "2 Kings 14"
 linkTitle: "14"
-description: >
-  Read 2 Kings 14 Online | In the second year of Joash, son of Joahaz, king of Israel, Amaziah the son of Joash king of Judah began to reign...
+description: "2 Kings 14 (WEB): In the second year of Joash, son of Joahaz, king of Israel, Amaziah the son of Joash king of Judah began to reign..."
 weight: 14
 ---
 

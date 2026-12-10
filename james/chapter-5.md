@@ -1,8 +1,7 @@
 ---
-title: "James 5 WEB | Read the Bible Online"
+title: "James 5"
 linkTitle: "5"
-description: >
-  Read James 5 Online | Come now, you rich, weep and howl for your miseries that are coming on you...
+description: "James 5 (WEB): Come now, you rich, weep and howl for your miseries that are coming on you..."
 weight: 5
 ---
 

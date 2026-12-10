@@ -1,8 +1,7 @@
 ---
-title: "Exodus 2 WEB | Read the Bible Online"
+title: "Exodus 2"
 linkTitle: "2"
-description: >
-  Read Exodus 2 Online | A man of the house of Levi went and took a daughter of Levi as his wife...
+description: "Exodus 2 (WEB): A man of the house of Levi went and took a daughter of Levi as his wife..."
 weight: 2
 ---
 

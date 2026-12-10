@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 27 WEB | Read the Bible Online"
+title: "Isaiah 27"
 linkTitle: "27"
-description: >
-  Read Isaiah 27 Online | In that day, Yahweh with his hard and great and strong sword will punish leviathan, the fleeing serpent, and leviathan, the twisted serpent; and he will kill the dragon that is in the sea...
+description: "Isaiah 27 (WEB): In that day, Yahweh with his hard and great and strong sword will punish leviathan, the fleeing serpent, and leviathan, the twisted serpent; and he will kill the dragon that is in the sea..."
 weight: 27
 ---
 

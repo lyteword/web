@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 3 WEB | Read the Bible Online"
+title: "2 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 2 Timothy 3 Online | But know this: that in the last days, grievous times will come...
+description: "2 Timothy 3 (WEB): But know this: that in the last days, grievous times will come..."
 weight: 3
 ---
 

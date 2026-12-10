@@ -1,8 +1,7 @@
 ---
-title: "Psalm 143 WEB | Read the Bible Online"
+title: "Psalm 143"
 linkTitle: "143"
-description: >
-  Read Psalm 143 Online | Hear my prayer, Yahweh. Listen to my petitions. In your faithfulness and righteousness, relieve me...
+description: "Psalm 143 (WEB): Hear my prayer, Yahweh. Listen to my petitions. In your faithfulness and righteousness, relieve me..."
 weight: 143
 ---
 

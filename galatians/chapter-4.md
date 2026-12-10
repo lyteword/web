@@ -1,8 +1,7 @@
 ---
-title: "Galatians 4 WEB | Read the Bible Online"
+title: "Galatians 4"
 linkTitle: "4"
-description: >
-  Read Galatians 4 Online | But I say that so long as the heir is a child, he is no different from a bondservant, though he is lord of all...
+description: "Galatians 4 (WEB): But I say that so long as the heir is a child, he is no different from a bondservant, though he is lord of all..."
 weight: 4
 ---
 

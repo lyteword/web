@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 14 WEB | Read the Bible Online"
+title: "Deuteronomy 14"
 linkTitle: "14"
-description: >
-  Read Deuteronomy 14 Online | You are the children of Yahweh your God. You shall not cut yourselves, nor make any baldness between your eyes for the dead...
+description: "Deuteronomy 14 (WEB): You are the children of Yahweh your God. You shall not cut yourselves, nor make any baldness between your eyes for the dead..."
 weight: 14
 ---
 

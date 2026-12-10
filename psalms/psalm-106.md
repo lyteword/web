@@ -1,8 +1,7 @@
 ---
-title: "Psalm 106 WEB | Read the Bible Online"
+title: "Psalm 106"
 linkTitle: "106"
-description: >
-  Read Psalm 106 Online | Praise Yahweh! Give thanks to Yahweh, for he is good, for his loving kindness endures forever...
+description: "Psalm 106 (WEB): Praise Yahweh! Give thanks to Yahweh, for he is good, for his loving kindness endures forever..."
 weight: 106
 ---
 

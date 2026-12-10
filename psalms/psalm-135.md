@@ -1,8 +1,7 @@
 ---
-title: "Psalm 135 WEB | Read the Bible Online"
+title: "Psalm 135"
 linkTitle: "135"
-description: >
-  Read Psalm 135 Online | Praise Yah! Praise Yahweh’s name! Praise him, you servants of Yahweh...
+description: "Psalm 135 (WEB): Praise Yah! Praise Yahweh’s name! Praise him, you servants of Yahweh..."
 weight: 135
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 1 WEB | Read the Bible Online"
+title: "2 Chronicles 1"
 linkTitle: "1"
-description: >
-  Read 2 Chronicles 1 Online | Solomon the son of David was firmly established in his kingdom, and Yahweh his God was with him, and made him exceedingly great...
+description: "2 Chronicles 1 (WEB): Solomon the son of David was firmly established in his kingdom, and Yahweh his God was with him, and made him exceedingly great..."
 weight: 1
 ---
 

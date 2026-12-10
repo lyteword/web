@@ -1,8 +1,7 @@
 ---
-title: "Hosea 12 WEB | Read the Bible Online"
+title: "Hosea 12"
 linkTitle: "12"
-description: >
-  Read Hosea 12 Online | Ephraim feeds on wind, and chases the east wind. He continually multiplies lies and desolation. They make a covenant with Assyria, and oil is carried into Egypt...
+description: "Hosea 12 (WEB): Ephraim feeds on wind, and chases the east wind. He continually multiplies lies and desolation. They make a covenant with Assyria, and oil is carried into Egypt..."
 weight: 12
 ---
 

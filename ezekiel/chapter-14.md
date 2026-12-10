@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 14 WEB | Read the Bible Online"
+title: "Ezekiel 14"
 linkTitle: "14"
-description: >
-  Read Ezekiel 14 Online | Then some of the elders of Israel came to me and sat before me...
+description: "Ezekiel 14 (WEB): Then some of the elders of Israel came to me and sat before me..."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Revelation 17 WEB | Read the Bible Online"
+title: "Revelation 17"
 linkTitle: "17"
-description: >
-  Read Revelation 17 Online | One of the seven angels who had the seven bowls came and spoke with me, saying, “Come here. I will show you the judgment of the great prostitute who sits on many waters...
+description: "Revelation 17 (WEB): One of the seven angels who had the seven bowls came and spoke with me, saying, “Come here. I will show you the judgment of the great prostitute who sits on many waters..."
 weight: 17
 ---
 

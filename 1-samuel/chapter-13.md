@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 13 WEB | Read the Bible Online"
+title: "1 Samuel 13"
 linkTitle: "13"
-description: >
-  Read 1 Samuel 13 Online | Saul was thirty years old when he became king, and he reigned over Israel forty-two years.[^235...
+description: "1 Samuel 13 (WEB): Saul was thirty years old when he became king, and he reigned over Israel forty-two years.[^235..."
 weight: 13
 ---
 

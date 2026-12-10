@@ -1,8 +1,7 @@
 ---
-title: "Esther 1 WEB | Read the Bible Online"
+title: "Esther 1"
 linkTitle: "1"
-description: >
-  Read Esther 1 Online | Now in the days of Ahasuerus (this is Ahasuerus who reigned from India even to Ethiopia, over one hundred twenty-seven provinces)...
+description: "Esther 1 (WEB): Now in the days of Ahasuerus (this is Ahasuerus who reigned from India even to Ethiopia, over one hundred twenty-seven provinces)..."
 weight: 1
 ---
 

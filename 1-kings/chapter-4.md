@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 4 WEB | Read the Bible Online"
+title: "1 Kings 4"
 linkTitle: "4"
-description: >
-  Read 1 Kings 4 Online | King Solomon was king over all Israel...
+description: "1 Kings 4 (WEB): King Solomon was king over all Israel..."
 weight: 4
 ---
 

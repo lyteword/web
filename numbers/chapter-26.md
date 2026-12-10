@@ -1,8 +1,7 @@
 ---
-title: "Numbers 26 WEB | Read the Bible Online"
+title: "Numbers 26"
 linkTitle: "26"
-description: >
-  Read Numbers 26 Online | After the plague, Yahweh spoke to Moses and to Eleazar the son of Aaron the priest, saying...
+description: "Numbers 26 (WEB): After the plague, Yahweh spoke to Moses and to Eleazar the son of Aaron the priest, saying..."
 weight: 26
 ---
 

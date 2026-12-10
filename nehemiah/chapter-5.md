@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 WEB | Read the Bible Online"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Read Nehemiah 5 Online | Then there arose a great cry of the people and of their wives against their brothers the Jews...
+description: "Nehemiah 5 (WEB): Then there arose a great cry of the people and of their wives against their brothers the Jews..."
 weight: 5
 ---
 

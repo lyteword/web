@@ -1,8 +1,7 @@
 ---
-title: "Psalm 39 WEB | Read the Bible Online"
+title: "Psalm 39"
 linkTitle: "39"
-description: >
-  Read Psalm 39 Online | I said, “I will watch my ways, so that I don’t sin with my tongue. I will keep my mouth with a bridle while the wicked is before me....
+description: "Psalm 39 (WEB): I said, “I will watch my ways, so that I don’t sin with my tongue. I will keep my mouth with a bridle while the wicked is before me...."
 weight: 39
 ---
 

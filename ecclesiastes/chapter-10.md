@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 10 WEB | Read the Bible Online"
+title: "Ecclesiastes 10"
 linkTitle: "10"
-description: >
-  Read Ecclesiastes 10 Online | Dead flies cause the oil of the perfumer to produce an evil odor; so does a little folly outweigh wisdom and honor...
+description: "Ecclesiastes 10 (WEB): Dead flies cause the oil of the perfumer to produce an evil odor; so does a little folly outweigh wisdom and honor..."
 weight: 10
 ---
 

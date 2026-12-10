@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 30 WEB | Read the Bible Online"
+title: "1 Samuel 30"
 linkTitle: "30"
-description: >
-  Read 1 Samuel 30 Online | When David and his men had come to Ziklag on the third day, the Amalekites had made a raid on the South and on Ziklag, and had struck Ziklag and burned it with fire...
+description: "1 Samuel 30 (WEB): When David and his men had come to Ziklag on the third day, the Amalekites had made a raid on the South and on Ziklag, and had struck Ziklag and burned it with fire..."
 weight: 30
 ---
 

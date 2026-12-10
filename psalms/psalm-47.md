@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 WEB | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | Oh clap your hands, all you nations. Shout to God with the voice of triumph...
+description: "Psalm 47 (WEB): Oh clap your hands, all you nations. Shout to God with the voice of triumph..."
 weight: 47
 ---
 

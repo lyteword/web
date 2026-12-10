@@ -1,8 +1,7 @@
 ---
-title: "Job 26 WEB | Read the Bible Online"
+title: "Job 26"
 linkTitle: "26"
-description: >
-  Read Job 26 Online | Then Job answered...
+description: "Job 26 (WEB): Then Job answered..."
 weight: 26
 ---
 

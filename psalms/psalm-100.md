@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 WEB | Read the Bible Online"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Read Psalm 100 Online | Shout for joy to Yahweh, all you lands...
+description: "Psalm 100 (WEB): Shout for joy to Yahweh, all you lands..."
 weight: 100
 ---
 

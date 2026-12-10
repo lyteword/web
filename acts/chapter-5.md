@@ -1,8 +1,7 @@
 ---
-title: "Acts 5 WEB | Read the Bible Online"
+title: "Acts 5"
 linkTitle: "5"
-description: >
-  Read Acts 5 Online | But a certain man named Ananias, with Sapphira his wife, sold a possession...
+description: "Acts 5 (WEB): But a certain man named Ananias, with Sapphira his wife, sold a possession..."
 weight: 5
 ---
 

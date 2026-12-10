@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 2 WEB | Read the Bible Online"
+title: "Zephaniah 2"
 linkTitle: "2"
-description: >
-  Read Zephaniah 2 Online | Gather yourselves together, yes, gather together, you nation that has no shame...
+description: "Zephaniah 2 (WEB): Gather yourselves together, yes, gather together, you nation that has no shame..."
 weight: 2
 ---
 

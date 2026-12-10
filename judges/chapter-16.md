@@ -1,8 +1,7 @@
 ---
-title: "Judges 16 WEB | Read the Bible Online"
+title: "Judges 16"
 linkTitle: "16"
-description: >
-  Read Judges 16 Online | Samson went to Gaza, and saw there a prostitute, and went in to her...
+description: "Judges 16 (WEB): Samson went to Gaza, and saw there a prostitute, and went in to her..."
 weight: 16
 ---
 

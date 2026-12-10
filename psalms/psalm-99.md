@@ -1,8 +1,7 @@
 ---
-title: "Psalm 99 WEB | Read the Bible Online"
+title: "Psalm 99"
 linkTitle: "99"
-description: >
-  Read Psalm 99 Online | Yahweh reigns! Let the peoples tremble. He sits enthroned among the cherubim. Let the earth be moved...
+description: "Psalm 99 (WEB): Yahweh reigns! Let the peoples tremble. He sits enthroned among the cherubim. Let the earth be moved..."
 weight: 99
 ---
 

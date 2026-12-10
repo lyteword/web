@@ -1,8 +1,7 @@
 ---
-title: "Numbers 31 WEB | Read the Bible Online"
+title: "Numbers 31"
 linkTitle: "31"
-description: >
-  Read Numbers 31 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 31 (WEB): Yahweh spoke to Moses, saying..."
 weight: 31
 ---
 

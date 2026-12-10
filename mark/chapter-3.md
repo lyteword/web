@@ -1,8 +1,7 @@
 ---
-title: "Mark 3 WEB | Read the Bible Online"
+title: "Mark 3"
 linkTitle: "3"
-description: >
-  Read Mark 3 Online | He entered again into the synagogue, and there was a man there whose hand was withered...
+description: "Mark 3 (WEB): He entered again into the synagogue, and there was a man there whose hand was withered..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 6 WEB | Read the Bible Online"
+title: "Leviticus 6"
 linkTitle: "6"
-description: >
-  Read Leviticus 6 Online | Yahweh spoke to Moses, saying...
+description: "Leviticus 6 (WEB): Yahweh spoke to Moses, saying..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Joshua 14 WEB | Read the Bible Online"
+title: "Joshua 14"
 linkTitle: "14"
-description: >
-  Read Joshua 14 Online | These are the inheritances which the children of Israel took in the land of Canaan, which Eleazar the priest, Joshua the son of Nun, and the heads of the fathers’ houses of the tribes of the children of Israel, distributed to them...
+description: "Joshua 14 (WEB): These are the inheritances which the children of Israel took in the land of Canaan, which Eleazar the priest, Joshua the son of Nun, and the heads of the fathers’ houses of the tribes of the children of Israel, distributed to them..."
 weight: 14
 ---
 

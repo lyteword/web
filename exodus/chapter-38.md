@@ -1,8 +1,7 @@
 ---
-title: "Exodus 38 WEB | Read the Bible Online"
+title: "Exodus 38"
 linkTitle: "38"
-description: >
-  Read Exodus 38 Online | He made the altar of burnt offering of acacia wood. It was square. Its length was five cubits, its width was five cubits, and its height was three cubits...
+description: "Exodus 38 (WEB): He made the altar of burnt offering of acacia wood. It was square. Its length was five cubits, its width was five cubits, and its height was three cubits..."
 weight: 38
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 40 WEB | Read the Bible Online"
+title: "Psalm 40"
 linkTitle: "40"
-description: >
-  Read Psalm 40 Online | I waited patiently for Yahweh. He turned to me, and heard my cry...
+description: "Psalm 40 (WEB): I waited patiently for Yahweh. He turned to me, and heard my cry..."
 weight: 40
 ---
 

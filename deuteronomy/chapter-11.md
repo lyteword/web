@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 11 WEB | Read the Bible Online"
+title: "Deuteronomy 11"
 linkTitle: "11"
-description: >
-  Read Deuteronomy 11 Online | Therefore you shall love Yahweh your God, and keep his instructions, his statutes, his ordinances, and his commandments, always...
+description: "Deuteronomy 11 (WEB): Therefore you shall love Yahweh your God, and keep his instructions, his statutes, his ordinances, and his commandments, always..."
 weight: 11
 ---
 

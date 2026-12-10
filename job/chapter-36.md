@@ -1,8 +1,7 @@
 ---
-title: "Job 36 WEB | Read the Bible Online"
+title: "Job 36"
 linkTitle: "36"
-description: >
-  Read Job 36 Online | Elihu also continued, and said...
+description: "Job 36 (WEB): Elihu also continued, and said..."
 weight: 36
 ---
 

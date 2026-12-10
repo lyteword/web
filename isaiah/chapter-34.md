@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 34 WEB | Read the Bible Online"
+title: "Isaiah 34"
 linkTitle: "34"
-description: >
-  Read Isaiah 34 Online | Come near, you nations, to hear! Listen, you peoples. Let the earth and all it contains hear, the world, and everything that comes from it...
+description: "Isaiah 34 (WEB): Come near, you nations, to hear! Listen, you peoples. Let the earth and all it contains hear, the world, and everything that comes from it..."
 weight: 34
 ---
 

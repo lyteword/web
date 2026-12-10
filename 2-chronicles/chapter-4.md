@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 4 WEB | Read the Bible Online"
+title: "2 Chronicles 4"
 linkTitle: "4"
-description: >
-  Read 2 Chronicles 4 Online | Then he made an altar of bronze, twenty cubits long, twenty cubits wide, and ten cubits high...
+description: "2 Chronicles 4 (WEB): Then he made an altar of bronze, twenty cubits long, twenty cubits wide, and ten cubits high..."
 weight: 4
 ---
 

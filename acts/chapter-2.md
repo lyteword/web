@@ -1,8 +1,7 @@
 ---
-title: "Acts 2 WEB | Read the Bible Online"
+title: "Acts 2"
 linkTitle: "2"
-description: >
-  Read Acts 2 Online | Now when the day of Pentecost had come, they were all with one accord in one place...
+description: "Acts 2 (WEB): Now when the day of Pentecost had come, they were all with one accord in one place..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 9 WEB | Read the Bible Online"
+title: "Luke 9"
 linkTitle: "9"
-description: >
-  Read Luke 9 Online | He called the twelve together and gave them power and authority over all demons, and to cure diseases...
+description: "Luke 9 (WEB): He called the twelve together and gave them power and authority over all demons, and to cure diseases..."
 weight: 9
 ---
 

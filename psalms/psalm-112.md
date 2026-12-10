@@ -1,8 +1,7 @@
 ---
-title: "Psalm 112 WEB | Read the Bible Online"
+title: "Psalm 112"
 linkTitle: "112"
-description: >
-  Read Psalm 112 Online | Praise Yah! Blessed is the man who fears Yahweh, who delights greatly in his commandments...
+description: "Psalm 112 (WEB): Praise Yah! Blessed is the man who fears Yahweh, who delights greatly in his commandments..."
 weight: 112
 ---
 

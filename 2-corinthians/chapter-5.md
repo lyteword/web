@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 5 WEB | Read the Bible Online"
+title: "2 Corinthians 5"
 linkTitle: "5"
-description: >
-  Read 2 Corinthians 5 Online | For we know that if the earthly house of our tent is dissolved, we have a building from God, a house not made with hands, eternal, in the heavens...
+description: "2 Corinthians 5 (WEB): For we know that if the earthly house of our tent is dissolved, we have a building from God, a house not made with hands, eternal, in the heavens..."
 weight: 5
 ---
 

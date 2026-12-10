@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 WEB | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | I will sing of loving kindness and justice. To you, Yahweh, I will sing praises...
+description: "Psalm 101 (WEB): I will sing of loving kindness and justice. To you, Yahweh, I will sing praises..."
 weight: 101
 ---
 

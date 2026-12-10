@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 19 WEB | Read the Bible Online"
+title: "Proverbs 19"
 linkTitle: "19"
-description: >
-  Read Proverbs 19 Online | Better is the poor who walks in his integrity than he who is perverse in his lips and is a fool...
+description: "Proverbs 19 (WEB): Better is the poor who walks in his integrity than he who is perverse in his lips and is a fool..."
 weight: 19
 ---
 

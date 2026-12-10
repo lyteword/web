@@ -1,8 +1,7 @@
 ---
-title: "Numbers 11 WEB | Read the Bible Online"
+title: "Numbers 11"
 linkTitle: "11"
-description: >
-  Read Numbers 11 Online | The people were complaining in the ears of Yahweh. When Yahweh heard it, his anger burned; and Yahweh’s fire burned among them, and consumed some of the outskirts of the camp...
+description: "Numbers 11 (WEB): The people were complaining in the ears of Yahweh. When Yahweh heard it, his anger burned; and Yahweh’s fire burned among them, and consumed some of the outskirts of the camp..."
 weight: 11
 ---
 

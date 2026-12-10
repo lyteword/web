@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 2 WEB | Read the Bible Online"
+title: "2 Corinthians 2"
 linkTitle: "2"
-description: >
-  Read 2 Corinthians 2 Online | But I determined this for myself, that I would not come to you again in sorrow...
+description: "2 Corinthians 2 (WEB): But I determined this for myself, that I would not come to you again in sorrow..."
 weight: 2
 ---
 

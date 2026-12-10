@@ -1,8 +1,7 @@
 ---
-title: "Romans 7 WEB | Read the Bible Online"
+title: "Romans 7"
 linkTitle: "7"
-description: >
-  Read Romans 7 Online | Or don’t you know, brothers (for I speak to men who know the law), that the law has dominion over a man for as long as he lives...
+description: "Romans 7 (WEB): Or don’t you know, brothers (for I speak to men who know the law), that the law has dominion over a man for as long as he lives..."
 weight: 7
 ---
 

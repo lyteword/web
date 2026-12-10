@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 21 WEB | Read the Bible Online"
+title: "Deuteronomy 21"
 linkTitle: "21"
-description: >
-  Read Deuteronomy 21 Online | If someone is found slain in the land which Yahweh your God gives you to possess, lying in the field, and it isn’t known who has struck him...
+description: "Deuteronomy 21 (WEB): If someone is found slain in the land which Yahweh your God gives you to possess, lying in the field, and it isn’t known who has struck him..."
 weight: 21
 ---
 

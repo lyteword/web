@@ -1,8 +1,7 @@
 ---
-title: "Psalm 4 WEB | Read the Bible Online"
+title: "Psalm 4"
 linkTitle: "4"
-description: >
-  Read Psalm 4 Online | Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer...
+description: "Psalm 4 (WEB): Answer me when I call, God of my righteousness. Give me relief from my distress. Have mercy on me, and hear my prayer..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 9 WEB | Read the Bible Online"
+title: "2 Corinthians 9"
 linkTitle: "9"
-description: >
-  Read 2 Corinthians 9 Online | It is indeed unnecessary for me to write to you concerning the service to the saints...
+description: "2 Corinthians 9 (WEB): It is indeed unnecessary for me to write to you concerning the service to the saints..."
 weight: 9
 ---
 

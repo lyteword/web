@@ -1,8 +1,7 @@
 ---
-title: "Acts 12 WEB | Read the Bible Online"
+title: "Acts 12"
 linkTitle: "12"
-description: >
-  Read Acts 12 Online | Now about that time, King Herod stretched out his hands to oppress some of the assembly...
+description: "Acts 12 (WEB): Now about that time, King Herod stretched out his hands to oppress some of the assembly..."
 weight: 12
 ---
 

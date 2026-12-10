@@ -1,8 +1,7 @@
 ---
-title: "Acts 6 WEB | Read the Bible Online"
+title: "Acts 6"
 linkTitle: "6"
-description: >
-  Read Acts 6 Online | Now in those days, when the number of the disciples was multiplying, a complaint arose from the Hellenists against the Hebrews, because their widows were neglected in the daily service...
+description: "Acts 6 (WEB): Now in those days, when the number of the disciples was multiplying, a complaint arose from the Hellenists against the Hebrews, because their widows were neglected in the daily service..."
 weight: 6
 ---
 

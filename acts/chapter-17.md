@@ -1,8 +1,7 @@
 ---
-title: "Acts 17 WEB | Read the Bible Online"
+title: "Acts 17"
 linkTitle: "17"
-description: >
-  Read Acts 17 Online | Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue...
+description: "Acts 17 (WEB): Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a Jewish synagogue..."
 weight: 17
 ---
 

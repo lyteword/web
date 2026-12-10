@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 16 WEB | Read the Bible Online"
+title: "1 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 1 Chronicles 16 Online | They brought in God’s ark, and set it in the middle of the tent that David had pitched for it; and they offered burnt offerings and peace offerings before God...
+description: "1 Chronicles 16 (WEB): They brought in God’s ark, and set it in the middle of the tent that David had pitched for it; and they offered burnt offerings and peace offerings before God..."
 weight: 16
 ---
 

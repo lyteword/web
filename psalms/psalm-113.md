@@ -1,8 +1,7 @@
 ---
-title: "Psalm 113 WEB | Read the Bible Online"
+title: "Psalm 113"
 linkTitle: "113"
-description: >
-  Read Psalm 113 Online | Praise Yah! Praise, you servants of Yahweh, praise Yahweh’s name...
+description: "Psalm 113 (WEB): Praise Yah! Praise, you servants of Yahweh, praise Yahweh’s name..."
 weight: 113
 ---
 

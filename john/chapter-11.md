@@ -1,8 +1,7 @@
 ---
-title: "John 11 WEB | Read the Bible Online"
+title: "John 11"
 linkTitle: "11"
-description: >
-  Read John 11 Online | Now a certain man was sick, Lazarus from Bethany, of the village of Mary and her sister, Martha...
+description: "John 11 (WEB): Now a certain man was sick, Lazarus from Bethany, of the village of Mary and her sister, Martha..."
 weight: 11
 ---
 

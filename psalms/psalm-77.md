@@ -1,8 +1,7 @@
 ---
-title: "Psalm 77 WEB | Read the Bible Online"
+title: "Psalm 77"
 linkTitle: "77"
-description: >
-  Read Psalm 77 Online | My cry goes to God! Indeed, I cry to God for help, and for him to listen to me...
+description: "Psalm 77 (WEB): My cry goes to God! Indeed, I cry to God for help, and for him to listen to me..."
 weight: 77
 ---
 

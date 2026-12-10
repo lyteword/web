@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 1 WEB | Read the Bible Online"
+title: "2 Corinthians 1"
 linkTitle: "1"
-description: >
-  Read 2 Corinthians 1 Online | Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother, to the assembly of God which is at Corinth, with all the saints who are in the whole of Achaia...
+description: "2 Corinthians 1 (WEB): Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother, to the assembly of God which is at Corinth, with all the saints who are in the whole of Achaia..."
 weight: 1
 ---
 

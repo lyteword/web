@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 35 WEB | Read the Bible Online"
+title: "Ezekiel 35"
 linkTitle: "35"
-description: >
-  Read Ezekiel 35 Online | Moreover Yahweh’s word came to me, saying...
+description: "Ezekiel 35 (WEB): Moreover Yahweh’s word came to me, saying..."
 weight: 35
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 36 WEB | Read the Bible Online"
+title: "Isaiah 36"
 linkTitle: "36"
-description: >
-  Read Isaiah 36 Online | Now in the fourteenth year of King Hezekiah, Sennacherib king of Assyria attacked all of the fortified cities of Judah and captured them...
+description: "Isaiah 36 (WEB): Now in the fourteenth year of King Hezekiah, Sennacherib king of Assyria attacked all of the fortified cities of Judah and captured them..."
 weight: 36
 ---
 

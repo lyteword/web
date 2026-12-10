@@ -1,8 +1,7 @@
 ---
-title: "Luke 14 WEB | Read the Bible Online"
+title: "Luke 14"
 linkTitle: "14"
-description: >
-  Read Luke 14 Online | When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him...
+description: "Luke 14 (WEB): When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him..."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 15 WEB | Read the Bible Online"
+title: "Luke 15"
 linkTitle: "15"
-description: >
-  Read Luke 15 Online | Now all the tax collectors and sinners were coming close to him to hear him...
+description: "Luke 15 (WEB): Now all the tax collectors and sinners were coming close to him to hear him..."
 weight: 15
 ---
 

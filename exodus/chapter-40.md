@@ -1,8 +1,7 @@
 ---
-title: "Exodus 40 WEB | Read the Bible Online"
+title: "Exodus 40"
 linkTitle: "40"
-description: >
-  Read Exodus 40 Online | Yahweh spoke to Moses, saying...
+description: "Exodus 40 (WEB): Yahweh spoke to Moses, saying..."
 weight: 40
 ---
 

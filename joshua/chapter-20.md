@@ -1,8 +1,7 @@
 ---
-title: "Joshua 20 WEB | Read the Bible Online"
+title: "Joshua 20"
 linkTitle: "20"
-description: >
-  Read Joshua 20 Online | Yahweh spoke to Joshua, saying...
+description: "Joshua 20 (WEB): Yahweh spoke to Joshua, saying..."
 weight: 20
 ---
 

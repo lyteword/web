@@ -1,8 +1,7 @@
 ---
-title: "Joshua 4 WEB | Read the Bible Online"
+title: "Joshua 4"
 linkTitle: "4"
-description: >
-  Read Joshua 4 Online | When all the nation had completely crossed over the Jordan, Yahweh spoke to Joshua, saying...
+description: "Joshua 4 (WEB): When all the nation had completely crossed over the Jordan, Yahweh spoke to Joshua, saying..."
 weight: 4
 ---
 

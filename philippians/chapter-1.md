@@ -1,8 +1,7 @@
 ---
-title: "Philippians 1 WEB | Read the Bible Online"
+title: "Philippians 1"
 linkTitle: "1"
-description: >
-  Read Philippians 1 Online | Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus who are at Philippi, with the overseers and servants:[^1261...
+description: "Philippians 1 (WEB): Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus who are at Philippi, with the overseers and servants:[^1261..."
 weight: 1
 ---
 

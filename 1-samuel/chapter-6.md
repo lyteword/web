@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 6 WEB | Read the Bible Online"
+title: "1 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 1 Samuel 6 Online | Yahweh’s ark was in the country of the Philistines seven months...
+description: "1 Samuel 6 (WEB): Yahweh’s ark was in the country of the Philistines seven months..."
 weight: 6
 ---
 

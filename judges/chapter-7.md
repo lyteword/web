@@ -1,8 +1,7 @@
 ---
-title: "Judges 7 WEB | Read the Bible Online"
+title: "Judges 7"
 linkTitle: "7"
-description: >
-  Read Judges 7 Online | Then Jerubbaal, who is Gideon, and all the people who were with him, rose up early and encamped beside the spring of Harod. Midian’s camp was on the north side of them, by the hill of Moreh, in the valley...
+description: "Judges 7 (WEB): Then Jerubbaal, who is Gideon, and all the people who were with him, rose up early and encamped beside the spring of Harod. Midian’s camp was on the north side of them, by the hill of Moreh, in the valley..."
 weight: 7
 ---
 

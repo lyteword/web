@@ -1,8 +1,7 @@
 ---
-title: "Numbers 8 WEB | Read the Bible Online"
+title: "Numbers 8"
 linkTitle: "8"
-description: >
-  Read Numbers 8 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 8 (WEB): Yahweh spoke to Moses, saying..."
 weight: 8
 ---
 

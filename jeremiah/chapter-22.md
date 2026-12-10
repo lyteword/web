@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 22 WEB | Read the Bible Online"
+title: "Jeremiah 22"
 linkTitle: "22"
-description: >
-  Read Jeremiah 22 Online | Yahweh said, “Go down to the house of the king of Judah, and speak this word there...
+description: "Jeremiah 22 (WEB): Yahweh said, “Go down to the house of the king of Judah, and speak this word there..."
 weight: 22
 ---
 

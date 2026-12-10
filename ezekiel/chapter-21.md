@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 21 WEB | Read the Bible Online"
+title: "Ezekiel 21"
 linkTitle: "21"
-description: >
-  Read Ezekiel 21 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 21 (WEB): Yahweh’s word came to me, saying..."
 weight: 21
 ---
 

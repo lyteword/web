@@ -1,8 +1,7 @@
 ---
-title: "Romans 6 WEB | Read the Bible Online"
+title: "Romans 6"
 linkTitle: "6"
-description: >
-  Read Romans 6 Online | What shall we say then? Shall we continue in sin, that grace may abound...
+description: "Romans 6 (WEB): What shall we say then? Shall we continue in sin, that grace may abound..."
 weight: 6
 ---
 

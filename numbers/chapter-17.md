@@ -1,8 +1,7 @@
 ---
-title: "Numbers 17 WEB | Read the Bible Online"
+title: "Numbers 17"
 linkTitle: "17"
-description: >
-  Read Numbers 17 Online | Yahweh spoke to Moses, saying...
+description: "Numbers 17 (WEB): Yahweh spoke to Moses, saying..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 133 WEB | Read the Bible Online"
+title: "Psalm 133"
 linkTitle: "133"
-description: >
-  Read Psalm 133 Online | See how good and how pleasant it is for brothers to live together in unity...
+description: "Psalm 133 (WEB): See how good and how pleasant it is for brothers to live together in unity..."
 weight: 133
 ---
 

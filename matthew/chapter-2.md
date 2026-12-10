@@ -1,8 +1,7 @@
 ---
-title: "Matthew 2 WEB | Read the Bible Online"
+title: "Matthew 2"
 linkTitle: "2"
-description: >
-  Read Matthew 2 Online | Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying...
+description: "Matthew 2 (WEB): Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying..."
 weight: 2
 ---
 

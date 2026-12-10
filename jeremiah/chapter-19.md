@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 19 WEB | Read the Bible Online"
+title: "Jeremiah 19"
 linkTitle: "19"
-description: >
-  Read Jeremiah 19 Online | Thus said Yahweh, “Go, and buy a potter’s earthen container, and take some of the elders of the people and of the elders of the priests...
+description: "Jeremiah 19 (WEB): Thus said Yahweh, “Go, and buy a potter’s earthen container, and take some of the elders of the people and of the elders of the priests..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Thessalonians 2 WEB | Read the Bible Online"
+title: "2 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 2 Thessalonians 2 Online | Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you...
+description: "2 Thessalonians 2 (WEB): Now, brothers, concerning the coming of our Lord Jesus Christ and our gathering together to him, we ask you..."
 weight: 2
 ---
 

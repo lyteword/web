@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 10 WEB | Read the Bible Online"
+title: "2 Chronicles 10"
 linkTitle: "10"
-description: >
-  Read 2 Chronicles 10 Online | Rehoboam went to Shechem, for all Israel had come to Shechem to make him king...
+description: "2 Chronicles 10 (WEB): Rehoboam went to Shechem, for all Israel had come to Shechem to make him king..."
 weight: 10
 ---
 

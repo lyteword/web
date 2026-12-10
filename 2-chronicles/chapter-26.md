@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 26 WEB | Read the Bible Online"
+title: "2 Chronicles 26"
 linkTitle: "26"
-description: >
-  Read 2 Chronicles 26 Online | All the people of Judah took Uzziah, who was sixteen years old, and made him king in the place of his father Amaziah...
+description: "2 Chronicles 26 (WEB): All the people of Judah took Uzziah, who was sixteen years old, and made him king in the place of his father Amaziah..."
 weight: 26
 ---
 

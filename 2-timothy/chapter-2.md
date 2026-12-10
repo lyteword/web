@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 2 WEB | Read the Bible Online"
+title: "2 Timothy 2"
 linkTitle: "2"
-description: >
-  Read 2 Timothy 2 Online | You therefore, my child, be strengthened in the grace that is in Christ Jesus...
+description: "2 Timothy 2 (WEB): You therefore, my child, be strengthened in the grace that is in Christ Jesus..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 15 WEB | Read the Bible Online"
+title: "1 Chronicles 15"
 linkTitle: "15"
-description: >
-  Read 1 Chronicles 15 Online | David made himself houses in David’s city; and he prepared a place for God’s ark, and pitched a tent for it...
+description: "1 Chronicles 15 (WEB): David made himself houses in David’s city; and he prepared a place for God’s ark, and pitched a tent for it..."
 weight: 15
 ---
 

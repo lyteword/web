@@ -1,8 +1,7 @@
 ---
-title: "Psalm 141 WEB | Read the Bible Online"
+title: "Psalm 141"
 linkTitle: "141"
-description: >
-  Read Psalm 141 Online | Yahweh, I have called on you. Come to me quickly! Listen to my voice when I call to you...
+description: "Psalm 141 (WEB): Yahweh, I have called on you. Come to me quickly! Listen to my voice when I call to you..."
 weight: 141
 ---
 

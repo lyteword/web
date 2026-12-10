@@ -1,8 +1,7 @@
 ---
-title: "Acts 19 WEB | Read the Bible Online"
+title: "Acts 19"
 linkTitle: "19"
-description: >
-  Read Acts 19 Online | While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples...
+description: "Acts 19 (WEB): While Apollos was at Corinth, Paul, having passed through the upper country, came to Ephesus and found certain disciples..."
 weight: 19
 ---
 

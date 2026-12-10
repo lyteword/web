@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 16 WEB | Read the Bible Online"
+title: "2 Kings 16"
 linkTitle: "16"
-description: >
-  Read 2 Kings 16 Online | In the seventeenth year of Pekah the son of Remaliah, Ahaz the son of Jotham king of Judah began to reign...
+description: "2 Kings 16 (WEB): In the seventeenth year of Pekah the son of Remaliah, Ahaz the son of Jotham king of Judah began to reign..."
 weight: 16
 ---
 

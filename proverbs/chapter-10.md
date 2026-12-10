@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 10 WEB | Read the Bible Online"
+title: "Proverbs 10"
 linkTitle: "10"
-description: >
-  Read Proverbs 10 Online | The proverbs of Solomon. A wise son makes a glad father; but a foolish son brings grief to his mother...
+description: "Proverbs 10 (WEB): The proverbs of Solomon. A wise son makes a glad father; but a foolish son brings grief to his mother..."
 weight: 10
 ---
 

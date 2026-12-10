@@ -1,8 +1,7 @@
 ---
-title: "Job 33 WEB | Read the Bible Online"
+title: "Job 33"
 linkTitle: "33"
-description: >
-  Read Job 33 Online | “However, Job, please hear my speech, and listen to all my words...
+description: "Job 33 (WEB): “However, Job, please hear my speech, and listen to all my words..."
 weight: 33
 ---
 

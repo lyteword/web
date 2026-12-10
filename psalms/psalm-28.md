@@ -1,8 +1,7 @@
 ---
-title: "Psalm 28 WEB | Read the Bible Online"
+title: "Psalm 28"
 linkTitle: "28"
-description: >
-  Read Psalm 28 Online | To you, Yahweh, I call. My rock, don’t be deaf to me, lest, if you are silent to me, I would become like those who go down into the pit...
+description: "Psalm 28 (WEB): To you, Yahweh, I call. My rock, don’t be deaf to me, lest, if you are silent to me, I would become like those who go down into the pit..."
 weight: 28
 ---
 

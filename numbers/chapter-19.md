@@ -1,8 +1,7 @@
 ---
-title: "Numbers 19 WEB | Read the Bible Online"
+title: "Numbers 19"
 linkTitle: "19"
-description: >
-  Read Numbers 19 Online | Yahweh spoke to Moses and to Aaron, saying...
+description: "Numbers 19 (WEB): Yahweh spoke to Moses and to Aaron, saying..."
 weight: 19
 ---
 

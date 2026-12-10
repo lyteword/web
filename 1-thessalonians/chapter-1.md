@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 1 WEB | Read the Bible Online"
+title: "1 Thessalonians 1"
 linkTitle: "1"
-description: >
-  Read 1 Thessalonians 1 Online | Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ...
+description: "1 Thessalonians 1 (WEB): Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ..."
 weight: 1
 ---
 

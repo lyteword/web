@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 21 WEB | Read the Bible Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 1 Chronicles 21 Online | Satan stood up against Israel, and moved David to take a census of Israel...
+description: "1 Chronicles 21 (WEB): Satan stood up against Israel, and moved David to take a census of Israel..."
 weight: 21
 ---
 

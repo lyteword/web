@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 14 WEB | Read the Bible Online"
+title: "Isaiah 14"
 linkTitle: "14"
-description: >
-  Read Isaiah 14 Online | For Yahweh will have compassion on Jacob, and will yet choose Israel, and set them in their own land. The foreigner will join himself with them, and they will unite with the house of Jacob...
+description: "Isaiah 14 (WEB): For Yahweh will have compassion on Jacob, and will yet choose Israel, and set them in their own land. The foreigner will join himself with them, and they will unite with the house of Jacob..."
 weight: 14
 ---
 

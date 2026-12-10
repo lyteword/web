@@ -1,8 +1,7 @@
 ---
-title: "Ruth 4 WEB | Read the Bible Online"
+title: "Ruth 4"
 linkTitle: "4"
-description: >
-  Read Ruth 4 Online | Now Boaz went up to the gate and sat down there. Behold, the near kinsman of whom Boaz spoke came by. Boaz said to him, “Come over here, friend, and sit down!” He came over, and sat down...
+description: "Ruth 4 (WEB): Now Boaz went up to the gate and sat down there. Behold, the near kinsman of whom Boaz spoke came by. Boaz said to him, “Come over here, friend, and sit down!” He came over, and sat down..."
 weight: 4
 ---
 

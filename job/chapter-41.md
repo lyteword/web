@@ -1,8 +1,7 @@
 ---
-title: "Job 41 WEB | Read the Bible Online"
+title: "Job 41"
 linkTitle: "41"
-description: >
-  Read Job 41 Online | “Can you draw out Leviathan with a fish hook, or press down his tongue with a cord...
+description: "Job 41 (WEB): “Can you draw out Leviathan with a fish hook, or press down his tongue with a cord..."
 weight: 41
 ---
 

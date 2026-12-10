@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 3 WEB | Read the Bible Online"
+title: "1 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 1 Corinthians 3 Online | Brothers, I couldn’t speak to you as to spiritual, but as to fleshly, as to babies in Christ...
+description: "1 Corinthians 3 (WEB): Brothers, I couldn’t speak to you as to spiritual, but as to fleshly, as to babies in Christ..."
 weight: 3
 ---
 

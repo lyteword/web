@@ -1,8 +1,7 @@
 ---
-title: "Psalm 94 WEB | Read the Bible Online"
+title: "Psalm 94"
 linkTitle: "94"
-description: >
-  Read Psalm 94 Online | Yahweh, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out...
+description: "Psalm 94 (WEB): Yahweh, you God to whom vengeance belongs, you God to whom vengeance belongs, shine out..."
 weight: 94
 ---
 

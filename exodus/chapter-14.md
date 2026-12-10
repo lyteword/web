@@ -1,8 +1,7 @@
 ---
-title: "Exodus 14 WEB | Read the Bible Online"
+title: "Exodus 14"
 linkTitle: "14"
-description: >
-  Read Exodus 14 Online | Yahweh spoke to Moses, saying...
+description: "Exodus 14 (WEB): Yahweh spoke to Moses, saying..."
 weight: 14
 ---
 

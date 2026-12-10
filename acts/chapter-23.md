@@ -1,8 +1,7 @@
 ---
-title: "Acts 23 WEB | Read the Bible Online"
+title: "Acts 23"
 linkTitle: "23"
-description: >
-  Read Acts 23 Online | Paul, looking steadfastly at the council, said, “Brothers, I have lived before God in all good conscience until today....
+description: "Acts 23 (WEB): Paul, looking steadfastly at the council, said, “Brothers, I have lived before God in all good conscience until today...."
 weight: 23
 ---
 

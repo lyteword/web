@@ -1,8 +1,7 @@
 ---
-title: "Exodus 18 WEB | Read the Bible Online"
+title: "Exodus 18"
 linkTitle: "18"
-description: >
-  Read Exodus 18 Online | Now Jethro, the priest of Midian, Moses’ father-in-law, heard of all that God had done for Moses and for Israel his people, how Yahweh had brought Israel out of Egypt...
+description: "Exodus 18 (WEB): Now Jethro, the priest of Midian, Moses’ father-in-law, heard of all that God had done for Moses and for Israel his people, how Yahweh had brought Israel out of Egypt..."
 weight: 18
 ---
 

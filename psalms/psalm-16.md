@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 WEB | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | Preserve me, God, for I take refuge in you...
+description: "Psalm 16 (WEB): Preserve me, God, for I take refuge in you..."
 weight: 16
 ---
 

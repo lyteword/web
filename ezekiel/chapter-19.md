@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 19 WEB | Read the Bible Online"
+title: "Ezekiel 19"
 linkTitle: "19"
-description: >
-  Read Ezekiel 19 Online | “Moreover, take up a lamentation for the princes of Israel...
+description: "Ezekiel 19 (WEB): “Moreover, take up a lamentation for the princes of Israel..."
 weight: 19
 ---
 

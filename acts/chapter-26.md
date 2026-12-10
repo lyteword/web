@@ -1,8 +1,7 @@
 ---
-title: "Acts 26 WEB | Read the Bible Online"
+title: "Acts 26"
 linkTitle: "26"
-description: >
-  Read Acts 26 Online | Agrippa said to Paul, “You may speak for yourself.” Then Paul stretched out his hand, and made his defense...
+description: "Acts 26 (WEB): Agrippa said to Paul, “You may speak for yourself.” Then Paul stretched out his hand, and made his defense..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 142 WEB | Read the Bible Online"
+title: "Psalm 142"
 linkTitle: "142"
-description: >
-  Read Psalm 142 Online | I cry with my voice to Yahweh. With my voice, I ask Yahweh for mercy...
+description: "Psalm 142 (WEB): I cry with my voice to Yahweh. With my voice, I ask Yahweh for mercy..."
 weight: 142
 ---
 

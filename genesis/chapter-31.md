@@ -1,8 +1,7 @@
 ---
-title: "Genesis 31 WEB | Read the Bible Online"
+title: "Genesis 31"
 linkTitle: "31"
-description: >
-  Read Genesis 31 Online | Jacob heard Laban’s sons’ words, saying, “Jacob has taken away all that was our father’s. He has obtained all this wealth from that which was our father’s....
+description: "Genesis 31 (WEB): Jacob heard Laban’s sons’ words, saying, “Jacob has taken away all that was our father’s. He has obtained all this wealth from that which was our father’s...."
 weight: 31
 ---
 

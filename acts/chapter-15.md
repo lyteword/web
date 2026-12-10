@@ -1,8 +1,7 @@
 ---
-title: "Acts 15 WEB | Read the Bible Online"
+title: "Acts 15"
 linkTitle: "15"
-description: >
-  Read Acts 15 Online | Some men came down from Judea and taught the brothers, “Unless you are circumcised after the custom of Moses, you can’t be saved....
+description: "Acts 15 (WEB): Some men came down from Judea and taught the brothers, “Unless you are circumcised after the custom of Moses, you can’t be saved...."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "John 8 WEB | Read the Bible Online"
+title: "John 8"
 linkTitle: "8"
-description: >
-  Read John 8 Online | but Jesus went to the Mount of Olives...
+description: "John 8 (WEB): but Jesus went to the Mount of Olives..."
 weight: 8
 ---
 

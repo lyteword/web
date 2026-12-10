@@ -1,8 +1,7 @@
 ---
-title: "Job 2 WEB | Read the Bible Online"
+title: "Job 2"
 linkTitle: "2"
-description: >
-  Read Job 2 Online | Again, on the day when God’s sons came to present themselves before Yahweh, Satan came also among them to present himself before Yahweh...
+description: "Job 2 (WEB): Again, on the day when God’s sons came to present themselves before Yahweh, Satan came also among them to present himself before Yahweh..."
 weight: 2
 ---
 

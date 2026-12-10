@@ -1,8 +1,7 @@
 ---
-title: "Ezra 2 WEB | Read the Bible Online"
+title: "Ezra 2"
 linkTitle: "2"
-description: >
-  Read Ezra 2 Online | Now these are the children of the province who went up out of the captivity of those who had been carried away, whom Nebuchadnezzar the king of Babylon had carried away to Babylon, and who returned to Jerusalem and Judah, everyone to his city...
+description: "Ezra 2 (WEB): Now these are the children of the province who went up out of the captivity of those who had been carried away, whom Nebuchadnezzar the king of Babylon had carried away to Babylon, and who returned to Jerusalem and Judah, everyone to his city..."
 weight: 2
 ---
 

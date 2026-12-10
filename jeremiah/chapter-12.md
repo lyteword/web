@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 12 WEB | Read the Bible Online"
+title: "Jeremiah 12"
 linkTitle: "12"
-description: >
-  Read Jeremiah 12 Online | You are righteous, Yahweh, when I contend with you; yet I would like to plead a case with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously...
+description: "Jeremiah 12 (WEB): You are righteous, Yahweh, when I contend with you; yet I would like to plead a case with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously..."
 weight: 12
 ---
 

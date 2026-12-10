@@ -1,8 +1,7 @@
 ---
-title: "Psalm 85 WEB | Read the Bible Online"
+title: "Psalm 85"
 linkTitle: "85"
-description: >
-  Read Psalm 85 Online | Yahweh, you have been favorable to your land. You have restored the fortunes of Jacob...
+description: "Psalm 85 (WEB): Yahweh, you have been favorable to your land. You have restored the fortunes of Jacob..."
 weight: 85
 ---
 

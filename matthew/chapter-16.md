@@ -1,8 +1,7 @@
 ---
-title: "Matthew 16 WEB | Read the Bible Online"
+title: "Matthew 16"
 linkTitle: "16"
-description: >
-  Read Matthew 16 Online | The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven...
+description: "Matthew 16 (WEB): The Pharisees and Sadducees came, and testing him, asked him to show them a sign from heaven..."
 weight: 16
 ---
 

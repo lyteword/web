@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 3 WEB | Read the Bible Online"
+title: "Ephesians 3"
 linkTitle: "3"
-description: >
-  Read Ephesians 3 Online | For this cause I, Paul, am the prisoner of Christ Jesus on behalf of you Gentiles...
+description: "Ephesians 3 (WEB): For this cause I, Paul, am the prisoner of Christ Jesus on behalf of you Gentiles..."
 weight: 3
 ---
 

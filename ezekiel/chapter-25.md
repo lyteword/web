@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 25 WEB | Read the Bible Online"
+title: "Ezekiel 25"
 linkTitle: "25"
-description: >
-  Read Ezekiel 25 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 25 (WEB): Yahweh’s word came to me, saying..."
 weight: 25
 ---
 

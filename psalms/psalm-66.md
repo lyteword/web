@@ -1,8 +1,7 @@
 ---
-title: "Psalm 66 WEB | Read the Bible Online"
+title: "Psalm 66"
 linkTitle: "66"
-description: >
-  Read Psalm 66 Online | Make a joyful shout to God, all the earth...
+description: "Psalm 66 (WEB): Make a joyful shout to God, all the earth..."
 weight: 66
 ---
 

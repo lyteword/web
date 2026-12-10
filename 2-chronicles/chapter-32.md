@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 32 WEB | Read the Bible Online"
+title: "2 Chronicles 32"
 linkTitle: "32"
-description: >
-  Read 2 Chronicles 32 Online | After these things and this faithfulness, Sennacherib king of Assyria came, entered into Judah, encamped against the fortified cities, and intended to win them for himself...
+description: "2 Chronicles 32 (WEB): After these things and this faithfulness, Sennacherib king of Assyria came, entered into Judah, encamped against the fortified cities, and intended to win them for himself..."
 weight: 32
 ---
 

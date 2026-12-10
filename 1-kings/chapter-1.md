@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 1 WEB | Read the Bible Online"
+title: "1 Kings 1"
 linkTitle: "1"
-description: >
-  Read 1 Kings 1 Online | Now King David was old and advanced in years; and they covered him with clothes, but he couldn’t keep warm...
+description: "1 Kings 1 (WEB): Now King David was old and advanced in years; and they covered him with clothes, but he couldn’t keep warm..."
 weight: 1
 ---
 
