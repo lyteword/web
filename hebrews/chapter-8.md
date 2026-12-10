@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 8 WEB | Read the Bible Online"
+title: "Hebrews 8"
 linkTitle: "8"
-description: >
-  Read Hebrews 8 Online | Now in the things which we are saying, the main point is this: we have such a high priest, who sat down on the right hand of the throne of the Majesty in the heavens...
+description: "Hebrews 8 (WEB): Now in the things which we are saying, the main point is this: we have such a high priest, who sat down on the right hand of the throne of the Majesty in the heavens..."
 weight: 8
 ---
 

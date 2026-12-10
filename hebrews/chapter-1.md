@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 WEB | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | God, having in the past spoken to the fathers through the prophets at many times and in various ways...
+description: "Hebrews 1 (WEB): God, having in the past spoken to the fathers through the prophets at many times and in various ways..."
 weight: 1
 ---
 
