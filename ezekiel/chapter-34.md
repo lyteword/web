@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 34 WEB | Read the Bible Online"
+title: "Ezekiel 34"
 linkTitle: "34"
-description: >
-  Read Ezekiel 34 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 34 (WEB): Yahweh’s word came to me, saying..."
 weight: 34
 ---
 

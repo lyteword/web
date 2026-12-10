@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 16 WEB | Read the Bible Online"
+title: "Ezekiel 16"
 linkTitle: "16"
-description: >
-  Read Ezekiel 16 Online | Again Yahweh’s word came to me, saying...
+description: "Ezekiel 16 (WEB): Again Yahweh’s word came to me, saying..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 6 WEB | Read the Bible Online"
+title: "Ezekiel 6"
 linkTitle: "6"
-description: >
-  Read Ezekiel 6 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 6 (WEB): Yahweh’s word came to me, saying..."
 weight: 6
 ---
 

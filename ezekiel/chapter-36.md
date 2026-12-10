@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 36 WEB | Read the Bible Online"
+title: "Ezekiel 36"
 linkTitle: "36"
-description: >
-  Read Ezekiel 36 Online | You, son of man, prophesy to the mountains of Israel, and say, “You mountains of Israel, hear Yahweh’s word...
+description: "Ezekiel 36 (WEB): You, son of man, prophesy to the mountains of Israel, and say, “You mountains of Israel, hear Yahweh’s word..."
 weight: 36
 ---
 

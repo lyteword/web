@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 15 WEB | Read the Bible Online"
+title: "Ezekiel 15"
 linkTitle: "15"
-description: >
-  Read Ezekiel 15 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 15 (WEB): Yahweh’s word came to me, saying..."
 weight: 15
 ---
 

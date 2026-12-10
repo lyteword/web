@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 31 WEB | Read the Bible Online"
+title: "Ezekiel 31"
 linkTitle: "31"
-description: >
-  Read Ezekiel 31 Online | In the eleventh year, in the third month, in the first day of the month, Yahweh’s word came to me, saying...
+description: "Ezekiel 31 (WEB): In the eleventh year, in the third month, in the first day of the month, Yahweh’s word came to me, saying..."
 weight: 31
 ---
 

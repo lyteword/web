@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 28 WEB | Read the Bible Online"
+title: "Ezekiel 28"
 linkTitle: "28"
-description: >
-  Read Ezekiel 28 Online | Yahweh’s word came again to me, saying...
+description: "Ezekiel 28 (WEB): Yahweh’s word came again to me, saying..."
 weight: 28
 ---
 

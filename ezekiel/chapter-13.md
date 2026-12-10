@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 13 WEB | Read the Bible Online"
+title: "Ezekiel 13"
 linkTitle: "13"
-description: >
-  Read Ezekiel 13 Online | Yahweh’s word came to me, saying...
+description: "Ezekiel 13 (WEB): Yahweh’s word came to me, saying..."
 weight: 13
 ---
 
