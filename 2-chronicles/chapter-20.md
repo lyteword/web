@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 20 WEB | Read the Bible Online"
+title: "2 Chronicles 20"
 linkTitle: "20"
-description: >
-  Read 2 Chronicles 20 Online | After this, the children of Moab, the children of Ammon, and with them some of the Ammonites, came against Jehoshaphat to battle...
+description: "2 Chronicles 20 (WEB): After this, the children of Moab, the children of Ammon, and with them some of the Ammonites, came against Jehoshaphat to battle..."
 weight: 20
 ---
 

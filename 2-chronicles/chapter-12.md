@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 12 WEB | Read the Bible Online"
+title: "2 Chronicles 12"
 linkTitle: "12"
-description: >
-  Read 2 Chronicles 12 Online | When the kingdom of Rehoboam was established and he was strong, he abandoned Yahweh’s law, and all Israel with him...
+description: "2 Chronicles 12 (WEB): When the kingdom of Rehoboam was established and he was strong, he abandoned Yahweh’s law, and all Israel with him..."
 weight: 12
 ---
 

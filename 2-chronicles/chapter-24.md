@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 24 WEB | Read the Bible Online"
+title: "2 Chronicles 24"
 linkTitle: "24"
-description: >
-  Read 2 Chronicles 24 Online | Joash was seven years old when he began to reign, and he reigned forty years in Jerusalem. His mother’s name was Zibiah, of Beersheba...
+description: "2 Chronicles 24 (WEB): Joash was seven years old when he began to reign, and he reigned forty years in Jerusalem. His mother’s name was Zibiah, of Beersheba..."
 weight: 24
 ---
 

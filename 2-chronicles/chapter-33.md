@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 33 WEB | Read the Bible Online"
+title: "2 Chronicles 33"
 linkTitle: "33"
-description: >
-  Read 2 Chronicles 33 Online | Manasseh was twelve years old when he began to reign, and he reigned fifty-five years in Jerusalem...
+description: "2 Chronicles 33 (WEB): Manasseh was twelve years old when he began to reign, and he reigned fifty-five years in Jerusalem..."
 weight: 33
 ---
 

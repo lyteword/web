@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 34 WEB | Read the Bible Online"
+title: "2 Chronicles 34"
 linkTitle: "34"
-description: >
-  Read 2 Chronicles 34 Online | Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem...
+description: "2 Chronicles 34 (WEB): Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem..."
 weight: 34
 ---
 

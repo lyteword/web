@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 6 WEB | Read the Bible Online"
+title: "2 Chronicles 6"
 linkTitle: "6"
-description: >
-  Read 2 Chronicles 6 Online | Then Solomon said, “Yahweh has said that he would dwell in the thick darkness...
+description: "2 Chronicles 6 (WEB): Then Solomon said, “Yahweh has said that he would dwell in the thick darkness..."
 weight: 6
 ---
 
