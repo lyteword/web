@@ -1,8 +1,7 @@
 ---
-title: "Ruth 1 WEB | Read the Bible Online"
+title: "Ruth 1"
 linkTitle: "1"
-description: >
-  Read Ruth 1 Online | In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab with his wife and his two sons...
+description: "Ruth 1 (WEB): In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab with his wife and his two sons..."
 weight: 1
 ---
 
