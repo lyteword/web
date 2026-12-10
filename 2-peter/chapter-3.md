@@ -1,8 +1,7 @@
 ---
-title: "2 Peter 3 WEB | Read the Bible Online"
+title: "2 Peter 3"
 linkTitle: "3"
-description: >
-  Read 2 Peter 3 Online | This is now, beloved, the second letter that I have written to you; and in both of them I stir up your sincere mind by reminding you...
+description: "2 Peter 3 (WEB): This is now, beloved, the second letter that I have written to you; and in both of them I stir up your sincere mind by reminding you..."
 weight: 3
 ---
 
