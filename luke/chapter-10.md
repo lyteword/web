@@ -1,8 +1,7 @@
 ---
-title: "Luke 10 WEB | Read the Bible Online"
+title: "Luke 10"
 linkTitle: "10"
-description: >
-  Read Luke 10 Online | Now after these things, the Lord also appointed seventy others, and sent them two by two ahead of him into every city and place where he was about to come...
+description: "Luke 10 (WEB): Now after these things, the Lord also appointed seventy others, and sent them two by two ahead of him into every city and place where he was about to come..."
 weight: 10
 ---
 

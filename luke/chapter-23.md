@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 WEB | Read the Bible Online"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Read Luke 23 Online | The whole company of them rose up and brought him before Pilate...
+description: "Luke 23 (WEB): The whole company of them rose up and brought him before Pilate..."
 weight: 23
 ---
 

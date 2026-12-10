@@ -1,8 +1,7 @@
 ---
-title: "Luke 22 WEB | Read the Bible Online"
+title: "Luke 22"
 linkTitle: "22"
-description: >
-  Read Luke 22 Online | Now the feast of unleavened bread, which is called the Passover, was approaching...
+description: "Luke 22 (WEB): Now the feast of unleavened bread, which is called the Passover, was approaching..."
 weight: 22
 ---
 
