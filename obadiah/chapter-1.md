@@ -1,8 +1,7 @@
 ---
-title: "Obadiah 1 WEB | Read the Bible Online"
+title: "Obadiah 1"
 linkTitle: "1"
-description: >
-  Read Obadiah 1 Online | The vision of Obadiah. This is what the Lord Yahweh says about Edom. We have heard news from Yahweh, and an ambassador is sent among the nations, saying, “Arise, and let’s rise up against her in battle...
+description: "Obadiah 1 (WEB): The vision of Obadiah. This is what the Lord Yahweh says about Edom. We have heard news from Yahweh, and an ambassador is sent among the nations, saying, “Arise, and let’s rise up against her in battle..."
 weight: 1
 ---
 
