@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 2 WEB | Read the Bible Online"
+title: "Ephesians 2"
 linkTitle: "2"
-description: >
-  Read Ephesians 2 Online | You were made alive when you were dead in transgressions and sins...
+description: "Ephesians 2 (WEB): You were made alive when you were dead in transgressions and sins..."
 weight: 2
 ---
 

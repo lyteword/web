@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 4 WEB | Read the Bible Online"
+title: "Ephesians 4"
 linkTitle: "4"
-description: >
-  Read Ephesians 4 Online | I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called...
+description: "Ephesians 4 (WEB): I therefore, the prisoner in the Lord, beg you to walk worthily of the calling with which you were called..."
 weight: 4
 ---
 
