@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 4 WEB | Read the Bible Online"
+title: "1 Peter 4"
 linkTitle: "4"
-description: >
-  Read 1 Peter 4 Online | Therefore, since Christ suffered for us in the flesh, arm yourselves also with the same mind; for he who has suffered in the flesh has ceased from sin...
+description: "1 Peter 4 (WEB): Therefore, since Christ suffered for us in the flesh, arm yourselves also with the same mind; for he who has suffered in the flesh has ceased from sin..."
 weight: 4
 ---
 

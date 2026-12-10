@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 2 WEB | Read the Bible Online"
+title: "1 Peter 2"
 linkTitle: "2"
-description: >
-  Read 1 Peter 2 Online | Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking...
+description: "1 Peter 2 (WEB): Putting away therefore all wickedness, all deceit, hypocrisies, envies, and all evil speaking..."
 weight: 2
 ---
 
