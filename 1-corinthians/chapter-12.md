@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 12 WEB | Read the Bible Online"
+title: "1 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 1 Corinthians 12 Online | Now concerning spiritual things, brothers, I don’t want you to be ignorant...
+description: "1 Corinthians 12 (WEB): Now concerning spiritual things, brothers, I don’t want you to be ignorant..."
 weight: 12
 ---
 
