@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 11 WEB | Read the Bible Online"
+title: "Nehemiah 11"
 linkTitle: "11"
-description: >
-  Read Nehemiah 11 Online | The princes of the people lived in Jerusalem. The rest of the people also cast lots to bring one of ten to dwell in Jerusalem, the holy city, and nine parts in the other cities...
+description: "Nehemiah 11 (WEB): The princes of the people lived in Jerusalem. The rest of the people also cast lots to bring one of ten to dwell in Jerusalem, the holy city, and nine parts in the other cities..."
 weight: 11
 ---
 

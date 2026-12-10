@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 9 WEB | Read the Bible Online"
+title: "Nehemiah 9"
 linkTitle: "9"
-description: >
-  Read Nehemiah 9 Online | Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them...
+description: "Nehemiah 9 (WEB): Now in the twenty-fourth day of this month the children of Israel were assembled with fasting, with sackcloth, and dirt on them..."
 weight: 9
 ---
 
