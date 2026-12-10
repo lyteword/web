@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 4 WEB | Read the Bible Online"
+title: "2 Samuel 4"
 linkTitle: "4"
-description: >
-  Read 2 Samuel 4 Online | When Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled...
+description: "2 Samuel 4 (WEB): When Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled..."
 weight: 4
 ---
 

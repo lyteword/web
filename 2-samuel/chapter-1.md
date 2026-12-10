@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 1 WEB | Read the Bible Online"
+title: "2 Samuel 1"
 linkTitle: "1"
-description: >
-  Read 2 Samuel 1 Online | After the death of Saul, when David had returned from the slaughter of the Amalekites, and David had stayed two days in Ziklag...
+description: "2 Samuel 1 (WEB): After the death of Saul, when David had returned from the slaughter of the Amalekites, and David had stayed two days in Ziklag..."
 weight: 1
 ---
 

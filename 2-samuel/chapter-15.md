@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 15 WEB | Read the Bible Online"
+title: "2 Samuel 15"
 linkTitle: "15"
-description: >
-  Read 2 Samuel 15 Online | After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him...
+description: "2 Samuel 15 (WEB): After this, Absalom prepared a chariot and horses for himself, and fifty men to run before him..."
 weight: 15
 ---
 
