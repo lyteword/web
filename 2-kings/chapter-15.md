@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 15 WEB | Read the Bible Online"
+title: "2 Kings 15"
 linkTitle: "15"
-description: >
-  Read 2 Kings 15 Online | In the twenty-seventh year of Jeroboam king of Israel, Azariah son of Amaziah king of Judah began to reign...
+description: "2 Kings 15 (WEB): In the twenty-seventh year of Jeroboam king of Israel, Azariah son of Amaziah king of Judah began to reign..."
 weight: 15
 ---
 

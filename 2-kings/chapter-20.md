@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 20 WEB | Read the Bible Online"
+title: "2 Kings 20"
 linkTitle: "20"
-description: >
-  Read 2 Kings 20 Online | In those days Hezekiah was sick and dying. Isaiah the prophet the son of Amoz came to him, and said to him, “Yahweh says, ‘Set your house in order; for you will die, and not live.’...
+description: "2 Kings 20 (WEB): In those days Hezekiah was sick and dying. Isaiah the prophet the son of Amoz came to him, and said to him, “Yahweh says, ‘Set your house in order; for you will die, and not live.’..."
 weight: 20
 ---
 

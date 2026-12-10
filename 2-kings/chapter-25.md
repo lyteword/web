@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 25 WEB | Read the Bible Online"
+title: "2 Kings 25"
 linkTitle: "25"
-description: >
-  Read 2 Kings 25 Online | In the ninth year of his reign, in the tenth month, in the tenth day of the month, Nebuchadnezzar king of Babylon came, he and all his army, against Jerusalem, and encamped against it; and they built forts against it around it...
+description: "2 Kings 25 (WEB): In the ninth year of his reign, in the tenth month, in the tenth day of the month, Nebuchadnezzar king of Babylon came, he and all his army, against Jerusalem, and encamped against it; and they built forts against it around it..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 2 WEB | Read the Bible Online"
+title: "2 Kings 2"
 linkTitle: "2"
-description: >
-  Read 2 Kings 2 Online | When Yahweh was about to take Elijah up by a whirlwind into heaven, Elijah went with Elisha from Gilgal...
+description: "2 Kings 2 (WEB): When Yahweh was about to take Elijah up by a whirlwind into heaven, Elijah went with Elisha from Gilgal..."
 weight: 2
 ---
 
