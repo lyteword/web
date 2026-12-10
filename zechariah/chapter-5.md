@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 5 WEB | Read the Bible Online"
+title: "Zechariah 5"
 linkTitle: "5"
-description: >
-  Read Zechariah 5 Online | Then again I lifted up my eyes and saw, and behold, a flying scroll...
+description: "Zechariah 5 (WEB): Then again I lifted up my eyes and saw, and behold, a flying scroll..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 3 WEB | Read the Bible Online"
+title: "Zechariah 3"
 linkTitle: "3"
-description: >
-  Read Zechariah 3 Online | He showed me Joshua the high priest standing before Yahweh’s angel, and Satan standing at his right hand to be his adversary...
+description: "Zechariah 3 (WEB): He showed me Joshua the high priest standing before Yahweh’s angel, and Satan standing at his right hand to be his adversary..."
 weight: 3
 ---
 

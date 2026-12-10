@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 4 WEB | Read the Bible Online"
+title: "Zechariah 4"
 linkTitle: "4"
-description: >
-  Read Zechariah 4 Online | The angel who talked with me came again and wakened me, as a man who is wakened out of his sleep...
+description: "Zechariah 4 (WEB): The angel who talked with me came again and wakened me, as a man who is wakened out of his sleep..."
 weight: 4
 ---
 
