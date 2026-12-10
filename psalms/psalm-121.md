@@ -1,8 +1,7 @@
 ---
-title: "Psalm 121 WEB | Read the Bible Online"
+title: "Psalm 121"
 linkTitle: "121"
-description: >
-  Read Psalm 121 Online | I will lift up my eyes to the hills. Where does my help come from...
+description: "Psalm 121 (WEB): I will lift up my eyes to the hills. Where does my help come from..."
 weight: 121
 ---
 

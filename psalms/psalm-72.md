@@ -1,8 +1,7 @@
 ---
-title: "Psalm 72 WEB | Read the Bible Online"
+title: "Psalm 72"
 linkTitle: "72"
-description: >
-  Read Psalm 72 Online | God, give the king your justice; your righteousness to the royal son...
+description: "Psalm 72 (WEB): God, give the king your justice; your righteousness to the royal son..."
 weight: 72
 ---
 

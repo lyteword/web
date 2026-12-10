@@ -1,8 +1,7 @@
 ---
-title: "Psalm 75 WEB | Read the Bible Online"
+title: "Psalm 75"
 linkTitle: "75"
-description: >
-  Read Psalm 75 Online | We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works...
+description: "Psalm 75 (WEB): We give thanks to you, God. We give thanks, for your Name is near. Men tell about your wondrous works..."
 weight: 75
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 6 WEB | Read the Bible Online"
+title: "Psalm 6"
 linkTitle: "6"
-description: >
-  Read Psalm 6 Online | Yahweh, don’t rebuke me in your anger, neither discipline me in your wrath...
+description: "Psalm 6 (WEB): Yahweh, don’t rebuke me in your anger, neither discipline me in your wrath..."
 weight: 6
 ---
 

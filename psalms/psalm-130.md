@@ -1,8 +1,7 @@
 ---
-title: "Psalm 130 WEB | Read the Bible Online"
+title: "Psalm 130"
 linkTitle: "130"
-description: >
-  Read Psalm 130 Online | Out of the depths I have cried to you, Yahweh...
+description: "Psalm 130 (WEB): Out of the depths I have cried to you, Yahweh..."
 weight: 130
 ---
 

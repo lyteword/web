@@ -1,8 +1,7 @@
 ---
-title: "Psalm 91 WEB | Read the Bible Online"
+title: "Psalm 91"
 linkTitle: "91"
-description: >
-  Read Psalm 91 Online | He who dwells in the secret place of the Most High will rest in the shadow of the Almighty...
+description: "Psalm 91 (WEB): He who dwells in the secret place of the Most High will rest in the shadow of the Almighty..."
 weight: 91
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 20 WEB | Read the Bible Online"
+title: "Psalm 20"
 linkTitle: "20"
-description: >
-  Read Psalm 20 Online | May Yahweh answer you in the day of trouble. May the name of the God of Jacob set you up on high...
+description: "Psalm 20 (WEB): May Yahweh answer you in the day of trouble. May the name of the God of Jacob set you up on high..."
 weight: 20
 ---
 

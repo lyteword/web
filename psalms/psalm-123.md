@@ -1,8 +1,7 @@
 ---
-title: "Psalm 123 WEB | Read the Bible Online"
+title: "Psalm 123"
 linkTitle: "123"
-description: >
-  Read Psalm 123 Online | I lift up my eyes to you, you who sit in the heavens...
+description: "Psalm 123 (WEB): I lift up my eyes to you, you who sit in the heavens..."
 weight: 123
 ---
 

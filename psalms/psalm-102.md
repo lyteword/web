@@ -1,8 +1,7 @@
 ---
-title: "Psalm 102 WEB | Read the Bible Online"
+title: "Psalm 102"
 linkTitle: "102"
-description: >
-  Read Psalm 102 Online | Hear my prayer, Yahweh! Let my cry come to you...
+description: "Psalm 102 (WEB): Hear my prayer, Yahweh! Let my cry come to you..."
 weight: 102
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 12 WEB | Read the Bible Online"
+title: "Psalm 12"
 linkTitle: "12"
-description: >
-  Read Psalm 12 Online | Help, Yahweh; for the godly man ceases. For the faithful fail from among the children of men...
+description: "Psalm 12 (WEB): Help, Yahweh; for the godly man ceases. For the faithful fail from among the children of men..."
 weight: 12
 ---
 

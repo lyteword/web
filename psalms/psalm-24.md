@@ -1,8 +1,7 @@
 ---
-title: "Psalm 24 WEB | Read the Bible Online"
+title: "Psalm 24"
 linkTitle: "24"
-description: >
-  Read Psalm 24 Online | The earth is Yahweh’s, with its fullness; the world, and those who dwell in it...
+description: "Psalm 24 (WEB): The earth is Yahweh’s, with its fullness; the world, and those who dwell in it..."
 weight: 24
 ---
 

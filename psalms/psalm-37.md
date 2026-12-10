@@ -1,8 +1,7 @@
 ---
-title: "Psalm 37 WEB | Read the Bible Online"
+title: "Psalm 37"
 linkTitle: "37"
-description: >
-  Read Psalm 37 Online | Don’t fret because of evildoers, neither be envious against those who work unrighteousness...
+description: "Psalm 37 (WEB): Don’t fret because of evildoers, neither be envious against those who work unrighteousness..."
 weight: 37
 ---
 

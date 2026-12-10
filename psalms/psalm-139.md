@@ -1,8 +1,7 @@
 ---
-title: "Psalm 139 WEB | Read the Bible Online"
+title: "Psalm 139"
 linkTitle: "139"
-description: >
-  Read Psalm 139 Online | Yahweh, you have searched me, and you know me...
+description: "Psalm 139 (WEB): Yahweh, you have searched me, and you know me..."
 weight: 139
 ---
 

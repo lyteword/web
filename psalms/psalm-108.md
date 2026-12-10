@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 WEB | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | My heart is steadfast, God. I will sing and I will make music with my soul...
+description: "Psalm 108 (WEB): My heart is steadfast, God. I will sing and I will make music with my soul..."
 weight: 108
 ---
 

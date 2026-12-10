@@ -1,8 +1,7 @@
 ---
-title: "Psalm 103 WEB | Read the Bible Online"
+title: "Psalm 103"
 linkTitle: "103"
-description: >
-  Read Psalm 103 Online | Praise Yahweh, my soul! All that is within me, praise his holy name...
+description: "Psalm 103 (WEB): Praise Yahweh, my soul! All that is within me, praise his holy name..."
 weight: 103
 ---
 

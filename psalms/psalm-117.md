@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 WEB | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | Praise Yahweh, all you nations! Extol him, all you peoples...
+description: "Psalm 117 (WEB): Praise Yahweh, all you nations! Extol him, all you peoples..."
 weight: 117
 ---
 

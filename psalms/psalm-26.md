@@ -1,8 +1,7 @@
 ---
-title: "Psalm 26 WEB | Read the Bible Online"
+title: "Psalm 26"
 linkTitle: "26"
-description: >
-  Read Psalm 26 Online | Judge me, Yahweh, for I have walked in my integrity. I have trusted also in Yahweh without wavering...
+description: "Psalm 26 (WEB): Judge me, Yahweh, for I have walked in my integrity. I have trusted also in Yahweh without wavering..."
 weight: 26
 ---
 

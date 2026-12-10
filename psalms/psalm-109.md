@@ -1,8 +1,7 @@
 ---
-title: "Psalm 109 WEB | Read the Bible Online"
+title: "Psalm 109"
 linkTitle: "109"
-description: >
-  Read Psalm 109 Online | God of my praise, don’t remain silent...
+description: "Psalm 109 (WEB): God of my praise, don’t remain silent..."
 weight: 109
 ---
 

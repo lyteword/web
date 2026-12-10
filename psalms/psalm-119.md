@@ -1,8 +1,7 @@
 ---
-title: "Psalm 119 WEB | Read the Bible Online"
+title: "Psalm 119"
 linkTitle: "119"
-description: >
-  Read Psalm 119 Online | Blessed are those whose ways are blameless, who walk according to Yahweh’s law...
+description: "Psalm 119 (WEB): Blessed are those whose ways are blameless, who walk according to Yahweh’s law..."
 weight: 119
 ---
 
@@ -80,7 +79,7 @@ DALETH
 
 **³²** I run in the path of your commandments, for you have set my heart free.
 
-\w HE|strong="H3588"\w*
+HE
 
 **³³** Teach me, Yahweh, the way of your statutes. I will keep them to the end.
 
@@ -368,7 +367,7 @@ RESH
 
 **¹⁶⁰** All of your words are truth. Every one of your righteous ordinances endures forever.
 
-SIN \w AND|strong="H4941"\w* SHIN
+SIN AND SHIN
 
 **¹⁶¹** Princes have persecuted me without a cause, but my heart stands in awe of your words.
 

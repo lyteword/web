@@ -1,8 +1,7 @@
 ---
-title: "Psalm 128 WEB | Read the Bible Online"
+title: "Psalm 128"
 linkTitle: "128"
-description: >
-  Read Psalm 128 Online | Blessed is everyone who fears Yahweh, who walks in his ways...
+description: "Psalm 128 (WEB): Blessed is everyone who fears Yahweh, who walks in his ways..."
 weight: 128
 ---
 

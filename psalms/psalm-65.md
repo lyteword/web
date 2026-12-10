@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 WEB | Read the Bible Online"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Read Psalm 65 Online | Praise waits for you, God, in Zion. Vows shall be performed to you...
+description: "Psalm 65 (WEB): Praise waits for you, God, in Zion. Vows shall be performed to you..."
 weight: 65
 ---
 

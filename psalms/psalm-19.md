@@ -1,8 +1,7 @@
 ---
-title: "Psalm 19 WEB | Read the Bible Online"
+title: "Psalm 19"
 linkTitle: "19"
-description: >
-  Read Psalm 19 Online | The heavens declare the glory of God. The expanse shows his handiwork...
+description: "Psalm 19 (WEB): The heavens declare the glory of God. The expanse shows his handiwork..."
 weight: 19
 ---
 

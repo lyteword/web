@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 WEB | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | Give ear to my words, Yahweh. Consider my meditation...
+description: "Psalm 5 (WEB): Give ear to my words, Yahweh. Consider my meditation..."
 weight: 5
 ---
 

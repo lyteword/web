@@ -1,8 +1,7 @@
 ---
-title: "Psalm 71 WEB | Read the Bible Online"
+title: "Psalm 71"
 linkTitle: "71"
-description: >
-  Read Psalm 71 Online | In you, Yahweh, I take refuge. Never let me be disappointed...
+description: "Psalm 71 (WEB): In you, Yahweh, I take refuge. Never let me be disappointed..."
 weight: 71
 ---
 

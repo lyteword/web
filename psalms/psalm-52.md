@@ -1,8 +1,7 @@
 ---
-title: "Psalm 52 WEB | Read the Bible Online"
+title: "Psalm 52"
 linkTitle: "52"
-description: >
-  Read Psalm 52 Online | Why do you boast of mischief, mighty man? God’s loving kindness endures continually...
+description: "Psalm 52 (WEB): Why do you boast of mischief, mighty man? God’s loving kindness endures continually..."
 weight: 52
 ---
 

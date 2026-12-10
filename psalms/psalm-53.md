@@ -1,8 +1,7 @@
 ---
-title: "Psalm 53 WEB | Read the Bible Online"
+title: "Psalm 53"
 linkTitle: "53"
-description: >
-  Read Psalm 53 Online | The fool has said in his heart, “There is no God.” They are corrupt, and have done abominable iniquity. There is no one who does good...
+description: "Psalm 53 (WEB): The fool has said in his heart, “There is no God.” They are corrupt, and have done abominable iniquity. There is no one who does good..."
 weight: 53
 ---
 

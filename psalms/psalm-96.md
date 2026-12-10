@@ -1,8 +1,7 @@
 ---
-title: "Psalm 96 WEB | Read the Bible Online"
+title: "Psalm 96"
 linkTitle: "96"
-description: >
-  Read Psalm 96 Online | Sing to Yahweh a new song! Sing to Yahweh, all the earth...
+description: "Psalm 96 (WEB): Sing to Yahweh a new song! Sing to Yahweh, all the earth..."
 weight: 96
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 10 WEB | Read the Bible Online"
+title: "Psalm 10"
 linkTitle: "10"
-description: >
-  Read Psalm 10 Online | Why do you stand far off, Yahweh? Why do you hide yourself in times of trouble...
+description: "Psalm 10 (WEB): Why do you stand far off, Yahweh? Why do you hide yourself in times of trouble..."
 weight: 10
 ---
 

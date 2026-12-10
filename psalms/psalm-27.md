@@ -1,8 +1,7 @@
 ---
-title: "Psalm 27 WEB | Read the Bible Online"
+title: "Psalm 27"
 linkTitle: "27"
-description: >
-  Read Psalm 27 Online | Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid...
+description: "Psalm 27 (WEB): Yahweh is my light and my salvation. Whom shall I fear? Yahweh is the strength of my life. Of whom shall I be afraid..."
 weight: 27
 ---
 

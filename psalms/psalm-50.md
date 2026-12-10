@@ -1,8 +1,7 @@
 ---
-title: "Psalm 50 WEB | Read the Bible Online"
+title: "Psalm 50"
 linkTitle: "50"
-description: >
-  Read Psalm 50 Online | The Mighty One, God, Yahweh, speaks, and calls the earth from sunrise to sunset...
+description: "Psalm 50 (WEB): The Mighty One, God, Yahweh, speaks, and calls the earth from sunrise to sunset..."
 weight: 50
 ---
 

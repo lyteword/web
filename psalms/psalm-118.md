@@ -1,8 +1,7 @@
 ---
-title: "Psalm 118 WEB | Read the Bible Online"
+title: "Psalm 118"
 linkTitle: "118"
-description: >
-  Read Psalm 118 Online | Give thanks to Yahweh, for he is good, for his loving kindness endures forever...
+description: "Psalm 118 (WEB): Give thanks to Yahweh, for he is good, for his loving kindness endures forever..."
 weight: 118
 ---
 

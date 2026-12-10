@@ -1,8 +1,7 @@
 ---
-title: "Psalm 134 WEB | Read the Bible Online"
+title: "Psalm 134"
 linkTitle: "134"
-description: >
-  Read Psalm 134 Online | Look! Praise Yahweh, all you servants of Yahweh, who stand by night in Yahweh’s house...
+description: "Psalm 134 (WEB): Look! Praise Yahweh, all you servants of Yahweh, who stand by night in Yahweh’s house..."
 weight: 134
 ---
 

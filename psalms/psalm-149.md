@@ -1,8 +1,7 @@
 ---
-title: "Psalm 149 WEB | Read the Bible Online"
+title: "Psalm 149"
 linkTitle: "149"
-description: >
-  Read Psalm 149 Online | Praise Yahweh! Sing to Yahweh a new song, his praise in the assembly of the saints...
+description: "Psalm 149 (WEB): Praise Yahweh! Sing to Yahweh a new song, his praise in the assembly of the saints..."
 weight: 149
 ---
 

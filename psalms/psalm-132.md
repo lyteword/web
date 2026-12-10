@@ -1,8 +1,7 @@
 ---
-title: "Psalm 132 WEB | Read the Bible Online"
+title: "Psalm 132"
 linkTitle: "132"
-description: >
-  Read Psalm 132 Online | Yahweh, remember David and all his affliction...
+description: "Psalm 132 (WEB): Yahweh, remember David and all his affliction..."
 weight: 132
 ---
 

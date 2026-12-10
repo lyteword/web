@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 WEB | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | How lovely are your dwellings, Yahweh of Armies...
+description: "Psalm 84 (WEB): How lovely are your dwellings, Yahweh of Armies..."
 weight: 84
 ---
 

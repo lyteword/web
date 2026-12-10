@@ -1,8 +1,7 @@
 ---
-title: "Psalm 21 WEB | Read the Bible Online"
+title: "Psalm 21"
 linkTitle: "21"
-description: >
-  Read Psalm 21 Online | The king rejoices in your strength, Yahweh! How greatly he rejoices in your salvation...
+description: "Psalm 21 (WEB): The king rejoices in your strength, Yahweh! How greatly he rejoices in your salvation..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 93 WEB | Read the Bible Online"
+title: "Psalm 93"
 linkTitle: "93"
-description: >
-  Read Psalm 93 Online | Yahweh reigns! He is clothed with majesty! Yahweh is armed with strength. The world also is established. It can’t be moved...
+description: "Psalm 93 (WEB): Yahweh reigns! He is clothed with majesty! Yahweh is armed with strength. The world also is established. It can’t be moved..."
 weight: 93
 ---
 

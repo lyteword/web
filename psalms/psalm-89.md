@@ -1,8 +1,7 @@
 ---
-title: "Psalm 89 WEB | Read the Bible Online"
+title: "Psalm 89"
 linkTitle: "89"
-description: >
-  Read Psalm 89 Online | I will sing of the loving kindness of Yahweh forever. With my mouth, I will make known your faithfulness to all generations...
+description: "Psalm 89 (WEB): I will sing of the loving kindness of Yahweh forever. With my mouth, I will make known your faithfulness to all generations..."
 weight: 89
 ---
 

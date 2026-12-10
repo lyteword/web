@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 WEB | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | I was glad when they said to me, “Let’s go to Yahweh’s house!...
+description: "Psalm 122 (WEB): I was glad when they said to me, “Let’s go to Yahweh’s house!..."
 weight: 122
 ---
 

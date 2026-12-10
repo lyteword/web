@@ -1,8 +1,7 @@
 ---
-title: "Psalm 41 WEB | Read the Bible Online"
+title: "Psalm 41"
 linkTitle: "41"
-description: >
-  Read Psalm 41 Online | Blessed is he who considers the poor. Yahweh will deliver him in the day of evil...
+description: "Psalm 41 (WEB): Blessed is he who considers the poor. Yahweh will deliver him in the day of evil..."
 weight: 41
 ---
 

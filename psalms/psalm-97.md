@@ -1,8 +1,7 @@
 ---
-title: "Psalm 97 WEB | Read the Bible Online"
+title: "Psalm 97"
 linkTitle: "97"
-description: >
-  Read Psalm 97 Online | Yahweh reigns! Let the earth rejoice! Let the multitude of islands be glad...
+description: "Psalm 97 (WEB): Yahweh reigns! Let the earth rejoice! Let the multitude of islands be glad..."
 weight: 97
 ---
 

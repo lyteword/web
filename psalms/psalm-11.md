@@ -1,8 +1,7 @@
 ---
-title: "Psalm 11 WEB | Read the Bible Online"
+title: "Psalm 11"
 linkTitle: "11"
-description: >
-  Read Psalm 11 Online | In Yahweh, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”...
+description: "Psalm 11 (WEB): In Yahweh, I take refuge. How can you say to my soul, “Flee as a bird to your mountain”..."
 weight: 11
 ---
 

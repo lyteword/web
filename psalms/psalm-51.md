@@ -1,8 +1,7 @@
 ---
-title: "Psalm 51 WEB | Read the Bible Online"
+title: "Psalm 51"
 linkTitle: "51"
-description: >
-  Read Psalm 51 Online | Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions...
+description: "Psalm 51 (WEB): Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions..."
 weight: 51
 ---
 

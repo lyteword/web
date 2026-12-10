@@ -1,8 +1,7 @@
 ---
-title: "Psalm 78 WEB | Read the Bible Online"
+title: "Psalm 78"
 linkTitle: "78"
-description: >
-  Read Psalm 78 Online | Hear my teaching, my people. Turn your ears to the words of my mouth...
+description: "Psalm 78 (WEB): Hear my teaching, my people. Turn your ears to the words of my mouth..."
 weight: 78
 ---
 

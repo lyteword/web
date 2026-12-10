@@ -1,8 +1,7 @@
 ---
-title: "Psalm 115 WEB | Read the Bible Online"
+title: "Psalm 115"
 linkTitle: "115"
-description: >
-  Read Psalm 115 Online | Not to us, Yahweh, not to us, but to your name give glory, for your loving kindness, and for your truth’s sake...
+description: "Psalm 115 (WEB): Not to us, Yahweh, not to us, but to your name give glory, for your loving kindness, and for your truth’s sake..."
 weight: 115
 ---
 
