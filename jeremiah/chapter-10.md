@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 WEB | Read the Bible Online"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Read Jeremiah 10 Online | Hear the word which Yahweh speaks to you, house of Israel...
+description: "Jeremiah 10 (WEB): Hear the word which Yahweh speaks to you, house of Israel..."
 weight: 10
 ---
 

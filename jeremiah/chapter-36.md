@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 36 WEB | Read the Bible Online"
+title: "Jeremiah 36"
 linkTitle: "36"
-description: >
-  Read Jeremiah 36 Online | In the fourth year of Jehoiakim the son of Josiah, king of Judah, this word came to Jeremiah from Yahweh, saying...
+description: "Jeremiah 36 (WEB): In the fourth year of Jehoiakim the son of Josiah, king of Judah, this word came to Jeremiah from Yahweh, saying..."
 weight: 36
 ---
 

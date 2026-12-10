@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 18 WEB | Read the Bible Online"
+title: "Jeremiah 18"
 linkTitle: "18"
-description: >
-  Read Jeremiah 18 Online | The word which came to Jeremiah from Yahweh, saying...
+description: "Jeremiah 18 (WEB): The word which came to Jeremiah from Yahweh, saying..."
 weight: 18
 ---
 

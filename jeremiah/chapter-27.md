@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 27 WEB | Read the Bible Online"
+title: "Jeremiah 27"
 linkTitle: "27"
-description: >
-  Read Jeremiah 27 Online | In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, this word came to Jeremiah from Yahweh, saying...
+description: "Jeremiah 27 (WEB): In the beginning of the reign of Jehoiakim the son of Josiah, king of Judah, this word came to Jeremiah from Yahweh, saying..."
 weight: 27
 ---
 

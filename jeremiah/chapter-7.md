@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 7 WEB | Read the Bible Online"
+title: "Jeremiah 7"
 linkTitle: "7"
-description: >
-  Read Jeremiah 7 Online | The word that came to Jeremiah from Yahweh, saying...
+description: "Jeremiah 7 (WEB): The word that came to Jeremiah from Yahweh, saying..."
 weight: 7
 ---
 

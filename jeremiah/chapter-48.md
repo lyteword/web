@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 48 WEB | Read the Bible Online"
+title: "Jeremiah 48"
 linkTitle: "48"
-description: >
-  Read Jeremiah 48 Online | Of Moab. Yahweh of Armies, the God of Israel, says: “Woe to Nebo! For it is laid waste. Kiriathaim is disappointed. It is taken. Misgab is put to shame and broken down...
+description: "Jeremiah 48 (WEB): Of Moab. Yahweh of Armies, the God of Israel, says: “Woe to Nebo! For it is laid waste. Kiriathaim is disappointed. It is taken. Misgab is put to shame and broken down..."
 weight: 48
 ---
 

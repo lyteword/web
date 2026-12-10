@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 30 WEB | Read the Bible Online"
+title: "Jeremiah 30"
 linkTitle: "30"
-description: >
-  Read Jeremiah 30 Online | The word that came to Jeremiah from Yahweh, saying...
+description: "Jeremiah 30 (WEB): The word that came to Jeremiah from Yahweh, saying..."
 weight: 30
 ---
 

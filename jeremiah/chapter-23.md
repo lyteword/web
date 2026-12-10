@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 23 WEB | Read the Bible Online"
+title: "Jeremiah 23"
 linkTitle: "23"
-description: >
-  Read Jeremiah 23 Online | “Woe to the shepherds who destroy and scatter the sheep of my pasture!” says Yahweh...
+description: "Jeremiah 23 (WEB): “Woe to the shepherds who destroy and scatter the sheep of my pasture!” says Yahweh..."
 weight: 23
 ---
 

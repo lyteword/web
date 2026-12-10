@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 47 WEB | Read the Bible Online"
+title: "Jeremiah 47"
 linkTitle: "47"
-description: >
-  Read Jeremiah 47 Online | Yahweh’s word that came to Jeremiah the prophet concerning the Philistines, before Pharaoh struck Gaza...
+description: "Jeremiah 47 (WEB): Yahweh’s word that came to Jeremiah the prophet concerning the Philistines, before Pharaoh struck Gaza..."
 weight: 47
 ---
 

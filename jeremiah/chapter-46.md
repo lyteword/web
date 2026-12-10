@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 46 WEB | Read the Bible Online"
+title: "Jeremiah 46"
 linkTitle: "46"
-description: >
-  Read Jeremiah 46 Online | Yahweh’s word which came to Jeremiah the prophet concerning the nations...
+description: "Jeremiah 46 (WEB): Yahweh’s word which came to Jeremiah the prophet concerning the nations..."
 weight: 46
 ---
 
