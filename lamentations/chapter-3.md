@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 3 WEB | Read the Bible Online"
+title: "Lamentations 3"
 linkTitle: "3"
-description: >
-  Read Lamentations 3 Online | I am the man who has seen affliction by the rod of his wrath...
+description: "Lamentations 3 (WEB): I am the man who has seen affliction by the rod of his wrath..."
 weight: 3
 ---
 
