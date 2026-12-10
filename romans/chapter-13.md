@@ -1,8 +1,7 @@
 ---
-title: "Romans 13 WEB | Read the Bible Online"
+title: "Romans 13"
 linkTitle: "13"
-description: >
-  Read Romans 13 Online | Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God...
+description: "Romans 13 (WEB): Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God..."
 weight: 13
 ---
 

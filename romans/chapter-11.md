@@ -1,8 +1,7 @@
 ---
-title: "Romans 11 WEB | Read the Bible Online"
+title: "Romans 11"
 linkTitle: "11"
-description: >
-  Read Romans 11 Online | I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin...
+description: "Romans 11 (WEB): I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Romans 16 WEB | Read the Bible Online"
+title: "Romans 16"
 linkTitle: "16"
-description: >
-  Read Romans 16 Online | I commend to you Phoebe, our sister, who is a servant of the assembly that is at Cenchreae...
+description: "Romans 16 (WEB): I commend to you Phoebe, our sister, who is a servant of the assembly that is at Cenchreae..."
 weight: 16
 ---
 
