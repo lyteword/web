@@ -1,8 +1,7 @@
 ---
-title: "Genesis 41 WEB | Read the Bible Online"
+title: "Genesis 41"
 linkTitle: "41"
-description: >
-  Read Genesis 41 Online | At the end of two full years, Pharaoh dreamed, and behold, he stood by the river...
+description: "Genesis 41 (WEB): At the end of two full years, Pharaoh dreamed, and behold, he stood by the river..."
 weight: 41
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 17 WEB | Read the Bible Online"
+title: "Genesis 17"
 linkTitle: "17"
-description: >
-  Read Genesis 17 Online | When Abram was ninety-nine years old, Yahweh appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless...
+description: "Genesis 17 (WEB): When Abram was ninety-nine years old, Yahweh appeared to Abram and said to him, “I am God Almighty. Walk before me and be blameless..."
 weight: 17
 ---
 

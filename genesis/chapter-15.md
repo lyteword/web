@@ -1,8 +1,7 @@
 ---
-title: "Genesis 15 WEB | Read the Bible Online"
+title: "Genesis 15"
 linkTitle: "15"
-description: >
-  Read Genesis 15 Online | After these things Yahweh’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward....
+description: "Genesis 15 (WEB): After these things Yahweh’s word came to Abram in a vision, saying, “Don’t be afraid, Abram. I am your shield, your exceedingly great reward...."
 weight: 15
 ---
 

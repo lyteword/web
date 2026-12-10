@@ -1,8 +1,7 @@
 ---
-title: "Genesis 10 WEB | Read the Bible Online"
+title: "Genesis 10"
 linkTitle: "10"
-description: >
-  Read Genesis 10 Online | Now this is the history of the generations of the sons of Noah and of Shem, Ham, and Japheth. Sons were born to them after the flood...
+description: "Genesis 10 (WEB): Now this is the history of the generations of the sons of Noah and of Shem, Ham, and Japheth. Sons were born to them after the flood..."
 weight: 10
 ---
 

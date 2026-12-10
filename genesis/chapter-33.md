@@ -1,8 +1,7 @@
 ---
-title: "Genesis 33 WEB | Read the Bible Online"
+title: "Genesis 33"
 linkTitle: "33"
-description: >
-  Read Genesis 33 Online | Jacob lifted up his eyes, and looked, and, behold, Esau was coming, and with him four hundred men. He divided the children between Leah, Rachel, and the two servants...
+description: "Genesis 33 (WEB): Jacob lifted up his eyes, and looked, and, behold, Esau was coming, and with him four hundred men. He divided the children between Leah, Rachel, and the two servants..."
 weight: 33
 ---
 

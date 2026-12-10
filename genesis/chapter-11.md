@@ -1,8 +1,7 @@
 ---
-title: "Genesis 11 WEB | Read the Bible Online"
+title: "Genesis 11"
 linkTitle: "11"
-description: >
-  Read Genesis 11 Online | The whole earth was of one language and of one speech...
+description: "Genesis 11 (WEB): The whole earth was of one language and of one speech..."
 weight: 11
 ---
 

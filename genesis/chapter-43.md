@@ -1,8 +1,7 @@
 ---
-title: "Genesis 43 WEB | Read the Bible Online"
+title: "Genesis 43"
 linkTitle: "43"
-description: >
-  Read Genesis 43 Online | The famine was severe in the land...
+description: "Genesis 43 (WEB): The famine was severe in the land..."
 weight: 43
 ---
 

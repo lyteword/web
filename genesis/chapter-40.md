@@ -1,8 +1,7 @@
 ---
-title: "Genesis 40 WEB | Read the Bible Online"
+title: "Genesis 40"
 linkTitle: "40"
-description: >
-  Read Genesis 40 Online | After these things, the butler of the king of Egypt and his baker offended their lord, the king of Egypt...
+description: "Genesis 40 (WEB): After these things, the butler of the king of Egypt and his baker offended their lord, the king of Egypt..."
 weight: 40
 ---
 

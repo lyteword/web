@@ -1,8 +1,7 @@
 ---
-title: "Genesis 4 WEB | Read the Bible Online"
+title: "Genesis 4"
 linkTitle: "4"
-description: >
-  Read Genesis 4 Online | The man knew Eve his wife. She conceived, and gave birth to Cain, and said, “I have gotten a man with Yahweh’s help....
+description: "Genesis 4 (WEB): The man knew Eve his wife. She conceived, and gave birth to Cain, and said, “I have gotten a man with Yahweh’s help...."
 weight: 4
 ---
 

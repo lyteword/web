@@ -1,8 +1,7 @@
 ---
-title: "Genesis 6 WEB | Read the Bible Online"
+title: "Genesis 6"
 linkTitle: "6"
-description: >
-  Read Genesis 6 Online | When men began to multiply on the surface of the ground, and daughters were born to them...
+description: "Genesis 6 (WEB): When men began to multiply on the surface of the ground, and daughters were born to them..."
 weight: 6
 ---
 

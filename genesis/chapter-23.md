@@ -1,8 +1,7 @@
 ---
-title: "Genesis 23 WEB | Read the Bible Online"
+title: "Genesis 23"
 linkTitle: "23"
-description: >
-  Read Genesis 23 Online | Sarah lived one hundred twenty-seven years. This was the length of Sarah’s life...
+description: "Genesis 23 (WEB): Sarah lived one hundred twenty-seven years. This was the length of Sarah’s life..."
 weight: 23
 ---
 
