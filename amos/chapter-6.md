@@ -1,8 +1,7 @@
 ---
-title: "Amos 6 WEB | Read the Bible Online"
+title: "Amos 6"
 linkTitle: "6"
-description: >
-  Read Amos 6 Online | Woe to those who are at ease in Zion, and to those who are secure on the mountain of Samaria, the notable men of the chief of the nations, to whom the house of Israel come...
+description: "Amos 6 (WEB): Woe to those who are at ease in Zion, and to those who are secure on the mountain of Samaria, the notable men of the chief of the nations, to whom the house of Israel come..."
 weight: 6
 ---
 
