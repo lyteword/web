@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 1 WEB | Read the Bible Online"
+title: "Ecclesiastes 1"
 linkTitle: "1"
-description: >
-  Read Ecclesiastes 1 Online | The words of the Preacher, the son of David, king in Jerusalem...
+description: "Ecclesiastes 1 (WEB): The words of the Preacher, the son of David, king in Jerusalem..."
 weight: 1
 ---
 

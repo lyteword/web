@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 8 WEB | Read the Bible Online"
+title: "Ecclesiastes 8"
 linkTitle: "8"
-description: >
-  Read Ecclesiastes 8 Online | Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face shine, and the hardness of his face is changed...
+description: "Ecclesiastes 8 (WEB): Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face shine, and the hardness of his face is changed..."
 weight: 8
 ---
 
