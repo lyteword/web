@@ -1,8 +1,7 @@
 ---
-title: "Job 1 WEB | Read the Bible Online"
+title: "Job 1"
 linkTitle: "1"
-description: >
-  Read Job 1 Online | There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil...
+description: "Job 1 (WEB): There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 18 WEB | Read the Bible Online"
+title: "Job 18"
 linkTitle: "18"
-description: >
-  Read Job 18 Online | Then Bildad the Shuhite answered...
+description: "Job 18 (WEB): Then Bildad the Shuhite answered..."
 weight: 18
 ---
 

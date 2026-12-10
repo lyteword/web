@@ -1,8 +1,7 @@
 ---
-title: "Job 7 WEB | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | “Isn’t a man forced to labor on earth? Aren’t his days like the days of a hired hand...
+description: "Job 7 (WEB): “Isn’t a man forced to labor on earth? Aren’t his days like the days of a hired hand..."
 weight: 7
 ---
 

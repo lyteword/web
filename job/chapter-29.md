@@ -1,8 +1,7 @@
 ---
-title: "Job 29 WEB | Read the Bible Online"
+title: "Job 29"
 linkTitle: "29"
-description: >
-  Read Job 29 Online | Job again took up his parable, and said...
+description: "Job 29 (WEB): Job again took up his parable, and said..."
 weight: 29
 ---
 

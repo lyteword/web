@@ -1,8 +1,7 @@
 ---
-title: "Job 31 WEB | Read the Bible Online"
+title: "Job 31"
 linkTitle: "31"
-description: >
-  Read Job 31 Online | “I made a covenant with my eyes; how then should I look lustfully at a young woman...
+description: "Job 31 (WEB): “I made a covenant with my eyes; how then should I look lustfully at a young woman..."
 weight: 31
 ---
 

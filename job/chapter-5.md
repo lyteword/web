@@ -1,8 +1,7 @@
 ---
-title: "Job 5 WEB | Read the Bible Online"
+title: "Job 5"
 linkTitle: "5"
-description: >
-  Read Job 5 Online | “Call now; is there any who will answer you? To which of the holy ones will you turn...
+description: "Job 5 (WEB): “Call now; is there any who will answer you? To which of the holy ones will you turn..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 24 WEB | Read the Bible Online"
+title: "Job 24"
 linkTitle: "24"
-description: >
-  Read Job 24 Online | “Why aren’t times laid up by the Almighty? Why don’t those who know him see his days...
+description: "Job 24 (WEB): “Why aren’t times laid up by the Almighty? Why don’t those who know him see his days..."
 weight: 24
 ---
 

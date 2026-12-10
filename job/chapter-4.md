@@ -1,8 +1,7 @@
 ---
-title: "Job 4 WEB | Read the Bible Online"
+title: "Job 4"
 linkTitle: "4"
-description: >
-  Read Job 4 Online | Then Eliphaz the Temanite answered...
+description: "Job 4 (WEB): Then Eliphaz the Temanite answered..."
 weight: 4
 ---
 

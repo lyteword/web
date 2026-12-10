@@ -1,8 +1,7 @@
 ---
-title: "Job 17 WEB | Read the Bible Online"
+title: "Job 17"
 linkTitle: "17"
-description: >
-  Read Job 17 Online | “My spirit is consumed. My days are extinct and the grave is ready for me...
+description: "Job 17 (WEB): “My spirit is consumed. My days are extinct and the grave is ready for me..."
 weight: 17
 ---
 

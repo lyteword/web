@@ -1,8 +1,7 @@
 ---
-title: "Job 35 WEB | Read the Bible Online"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Read Job 35 Online | Moreover Elihu answered...
+description: "Job 35 (WEB): Moreover Elihu answered..."
 weight: 35
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 15 WEB | Read the Bible Online"
+title: "Job 15"
 linkTitle: "15"
-description: >
-  Read Job 15 Online | Then Eliphaz the Temanite answered...
+description: "Job 15 (WEB): Then Eliphaz the Temanite answered..."
 weight: 15
 ---
 
