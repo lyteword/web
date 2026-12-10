@@ -1,8 +1,7 @@
 ---
-title: "1 John 1 WEB | Read the Bible Online"
+title: "1 John 1"
 linkTitle: "1"
-description: >
-  Read 1 John 1 Online | That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life...
+description: "1 John 1 (WEB): That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life..."
 weight: 1
 ---
 

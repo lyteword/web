@@ -1,8 +1,7 @@
 ---
-title: "1 John 4 WEB | Read the Bible Online"
+title: "1 John 4"
 linkTitle: "4"
-description: >
-  Read 1 John 4 Online | Beloved, don’t believe every spirit, but test the spirits, whether they are of God, because many false prophets have gone out into the world...
+description: "1 John 4 (WEB): Beloved, don’t believe every spirit, but test the spirits, whether they are of God, because many false prophets have gone out into the world..."
 weight: 4
 ---
 
