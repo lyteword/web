@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 WEB | Read the Bible Online"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Read Acts 28 Online | When we had escaped, then they learned that the island was called Malta...
+description: "Acts 28 (WEB): When we had escaped, then they learned that the island was called Malta..."
 weight: 28
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 10 WEB | Read the Bible Online"
+title: "Acts 10"
 linkTitle: "10"
-description: >
-  Read Acts 10 Online | Now there was a certain man in Caesarea, Cornelius by name, a centurion of what was called the Italian Regiment...
+description: "Acts 10 (WEB): Now there was a certain man in Caesarea, Cornelius by name, a centurion of what was called the Italian Regiment..."
 weight: 10
 ---
 
