@@ -1,8 +1,7 @@
 ---
-title: "Titus 2 WEB | Read the Bible Online"
+title: "Titus 2"
 linkTitle: "2"
-description: >
-  Read Titus 2 Online | But say the things which fit sound doctrine...
+description: "Titus 2 (WEB): But say the things which fit sound doctrine..."
 weight: 2
 ---
 
