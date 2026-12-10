@@ -1,8 +1,7 @@
 ---
-title: "John 16 WEB | Read the Bible Online"
+title: "John 16"
 linkTitle: "16"
-description: >
-  Read John 16 Online | “I have said these things to you so that you wouldn’t be caused to stumble...
+description: "John 16 (WEB): “I have said these things to you so that you wouldn’t be caused to stumble..."
 weight: 16
 ---
 

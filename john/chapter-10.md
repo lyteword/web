@@ -1,8 +1,7 @@
 ---
-title: "John 10 WEB | Read the Bible Online"
+title: "John 10"
 linkTitle: "10"
-description: >
-  Read John 10 Online | “Most certainly, I tell you, one who doesn’t enter by the door into the sheep fold, but climbs up some other way, is a thief and a robber...
+description: "John 10 (WEB): “Most certainly, I tell you, one who doesn’t enter by the door into the sheep fold, but climbs up some other way, is a thief and a robber..."
 weight: 10
 ---
 

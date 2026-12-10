@@ -1,8 +1,7 @@
 ---
-title: "John 21 WEB | Read the Bible Online"
+title: "John 21"
 linkTitle: "21"
-description: >
-  Read John 21 Online | After these things, Jesus revealed himself again to the disciples at the sea of Tiberias. He revealed himself this way...
+description: "John 21 (WEB): After these things, Jesus revealed himself again to the disciples at the sea of Tiberias. He revealed himself this way..."
 weight: 21
 ---
 

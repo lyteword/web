@@ -1,8 +1,7 @@
 ---
-title: "John 3 WEB | Read the Bible Online"
+title: "John 3"
 linkTitle: "3"
-description: >
-  Read John 3 Online | Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews...
+description: "John 3 (WEB): Now there was a man of the Pharisees named Nicodemus, a ruler of the Jews..."
 weight: 3
 ---
 
