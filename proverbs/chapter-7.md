@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 7 WEB | Read the Bible Online"
+title: "Proverbs 7"
 linkTitle: "7"
-description: >
-  Read Proverbs 7 Online | My son, keep my words. Lay up my commandments within you...
+description: "Proverbs 7 (WEB): My son, keep my words. Lay up my commandments within you..."
 weight: 7
 ---
 

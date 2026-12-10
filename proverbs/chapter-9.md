@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 9 WEB | Read the Bible Online"
+title: "Proverbs 9"
 linkTitle: "9"
-description: >
-  Read Proverbs 9 Online | Wisdom has built her house. She has carved out her seven pillars...
+description: "Proverbs 9 (WEB): Wisdom has built her house. She has carved out her seven pillars..."
 weight: 9
 ---
 

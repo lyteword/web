@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 27 WEB | Read the Bible Online"
+title: "Proverbs 27"
 linkTitle: "27"
-description: >
-  Read Proverbs 27 Online | Don’t boast about tomorrow; for you don’t know what a day may bring...
+description: "Proverbs 27 (WEB): Don’t boast about tomorrow; for you don’t know what a day may bring..."
 weight: 27
 ---
 

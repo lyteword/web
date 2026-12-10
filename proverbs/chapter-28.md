@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 28 WEB | Read the Bible Online"
+title: "Proverbs 28"
 linkTitle: "28"
-description: >
-  Read Proverbs 28 Online | The wicked flee when no one pursues; but the righteous are as bold as a lion...
+description: "Proverbs 28 (WEB): The wicked flee when no one pursues; but the righteous are as bold as a lion..."
 weight: 28
 ---
 

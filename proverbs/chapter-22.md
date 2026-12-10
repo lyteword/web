@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 22 WEB | Read the Bible Online"
+title: "Proverbs 22"
 linkTitle: "22"
-description: >
-  Read Proverbs 22 Online | A good name is more desirable than great riches, and loving favor is better than silver and gold...
+description: "Proverbs 22 (WEB): A good name is more desirable than great riches, and loving favor is better than silver and gold..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 16 WEB | Read the Bible Online"
+title: "Proverbs 16"
 linkTitle: "16"
-description: >
-  Read Proverbs 16 Online | The plans of the heart belong to man, but the answer of the tongue is from Yahweh...
+description: "Proverbs 16 (WEB): The plans of the heart belong to man, but the answer of the tongue is from Yahweh..."
 weight: 16
 ---
 

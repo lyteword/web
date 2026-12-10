@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 30 WEB | Read the Bible Online"
+title: "Proverbs 30"
 linkTitle: "30"
-description: >
-  Read Proverbs 30 Online | The words of Agur the son of Jakeh, the revelation: the man says to Ithiel, to Ithiel and Ucal...
+description: "Proverbs 30 (WEB): The words of Agur the son of Jakeh, the revelation: the man says to Ithiel, to Ithiel and Ucal..."
 weight: 30
 ---
 

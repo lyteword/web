@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 6 WEB | Read the Bible Online"
+title: "Proverbs 6"
 linkTitle: "6"
-description: >
-  Read Proverbs 6 Online | My son, if you have become collateral for your neighbor, if you have struck your hands in pledge for a stranger...
+description: "Proverbs 6 (WEB): My son, if you have become collateral for your neighbor, if you have struck your hands in pledge for a stranger..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 23 WEB | Read the Bible Online"
+title: "Proverbs 23"
 linkTitle: "23"
-description: >
-  Read Proverbs 23 Online | When you sit to eat with a ruler, consider diligently what is before you...
+description: "Proverbs 23 (WEB): When you sit to eat with a ruler, consider diligently what is before you..."
 weight: 23
 ---
 

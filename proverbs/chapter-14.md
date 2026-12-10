@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 14 WEB | Read the Bible Online"
+title: "Proverbs 14"
 linkTitle: "14"
-description: >
-  Read Proverbs 14 Online | Every wise woman builds her house, but the foolish one tears it down with her own hands...
+description: "Proverbs 14 (WEB): Every wise woman builds her house, but the foolish one tears it down with her own hands..."
 weight: 14
 ---
 
