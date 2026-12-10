@@ -1,8 +1,7 @@
 ---
-title: "Hosea 14 WEB | Read the Bible Online"
+title: "Hosea 14"
 linkTitle: "14"
-description: >
-  Read Hosea 14 Online | Israel, return to Yahweh your God; for you have fallen because of your sin...
+description: "Hosea 14 (WEB): Israel, return to Yahweh your God; for you have fallen because of your sin..."
 weight: 14
 ---
 

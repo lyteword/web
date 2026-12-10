@@ -1,8 +1,7 @@
 ---
-title: "Hosea 7 WEB | Read the Bible Online"
+title: "Hosea 7"
 linkTitle: "7"
-description: >
-  Read Hosea 7 Online | When I would heal Israel, then the iniquity of Ephraim is uncovered, also the wickedness of Samaria; for they commit falsehood, and the thief enters in, and the gang of robbers ravages outside...
+description: "Hosea 7 (WEB): When I would heal Israel, then the iniquity of Ephraim is uncovered, also the wickedness of Samaria; for they commit falsehood, and the thief enters in, and the gang of robbers ravages outside..."
 weight: 7
 ---
 

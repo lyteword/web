@@ -1,8 +1,7 @@
 ---
-title: "Hosea 2 WEB | Read the Bible Online"
+title: "Hosea 2"
 linkTitle: "2"
-description: >
-  Read Hosea 2 Online | “Say to your brothers, ‘My people!’ and to your sisters, ‘My loved one!’[^586...
+description: "Hosea 2 (WEB): “Say to your brothers, ‘My people!’ and to your sisters, ‘My loved one!’[^586..."
 weight: 2
 ---
 

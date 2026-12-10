@@ -1,8 +1,7 @@
 ---
-title: "Hosea 8 WEB | Read the Bible Online"
+title: "Hosea 8"
 linkTitle: "8"
-description: >
-  Read Hosea 8 Online | “Put the trumpet to your lips! Something like an eagle is over Yahweh’s house, because they have broken my covenant and rebelled against my law...
+description: "Hosea 8 (WEB): “Put the trumpet to your lips! Something like an eagle is over Yahweh’s house, because they have broken my covenant and rebelled against my law..."
 weight: 8
 ---
 

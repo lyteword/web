@@ -1,8 +1,7 @@
 ---
-title: "Hosea 1 WEB | Read the Bible Online"
+title: "Hosea 1"
 linkTitle: "1"
-description: >
-  Read Hosea 1 Online | Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel...
+description: "Hosea 1 (WEB): Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel..."
 weight: 1
 ---
 
