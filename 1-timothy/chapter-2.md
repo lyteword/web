@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 2 WEB | Read the Bible Online"
+title: "1 Timothy 2"
 linkTitle: "2"
-description: >
-  Read 1 Timothy 2 Online | I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men...
+description: "1 Timothy 2 (WEB): I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men..."
 weight: 2
 ---
 
