@@ -1,17 +1,8 @@
 ---
-title: "Malachi WEB | Read the Bible Online"
+title: "Malachi"
 linkTitle: "Malachi"
+description: "Read Malachi in the World English Bible (WEB)."
+group: "Old Testament"
 weight: 39
-description: >
-  Read Malachi from the World English Bible (WEB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Malachi
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< card link="./chapter-4" title="Chapter 4" icon="book-open" >}}
-{{< /cards >}}
