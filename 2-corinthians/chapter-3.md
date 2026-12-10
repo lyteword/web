@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 3 WEB | Read the Bible Online"
+title: "2 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 2 Corinthians 3 Online | Are we beginning again to commend ourselves? Or do we need, as do some, letters of commendation to you or from you...
+description: "2 Corinthians 3 (WEB): Are we beginning again to commend ourselves? Or do we need, as do some, letters of commendation to you or from you..."
 weight: 3
 ---
 
