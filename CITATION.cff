@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying source edition using these metadata."
+type: dataset
+title: "The Holy Bible: World English Bible (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/web"
+url: "https://github.com/lyteword/web"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - world-english-bible
+  - web
+  - markdown
+  - public-domain
+references:
+  - type: data
+    title: "World English Bible (2020 Edition)"
+    authors:
+      - name: "eBible.org"
+      - family-names: "Johnson"
+        given-names: "Michael Paul"
+    year: 2020
+    publisher:
+      name: "Internet Archive"
+    url: "https://archive.org/details/world-english-bible-2020"
+    notes: "Archival release cited in lieu of a historical print edition. Modern English public-domain update of the 1901 American Standard Version aligned to the Greek Majority Text New Testament (66-book Protestant canon, excluding Apocrypha). 'World English Bible' is a trademark of eBible.org."
+  - type: data
+    title: "World English Bible Updated (engwebp)"
+    authors:
+      - name: "eBible.org"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=engwebp"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions (2020 stable text edition, protocanon only)."
